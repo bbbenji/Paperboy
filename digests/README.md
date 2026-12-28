@@ -4,4 +4,4 @@ Daily curated digests ordered newest first.
 
 | Date | Items | Top themes |
 | --- | ---: | --- |
-| [2026-12-29](2026-12-29.md) | 50 | `self-hosted`, `hardware`, `open-source`, `ai-local`, `webdev`, `gaming` |
+| [2026-12-29](2026-12-29.md) | 50 | `hardware`, `self-hosted`, `webdev`, `linux`, `ai-local`, `open-source` |

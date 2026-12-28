@@ -3,47 +3,49 @@
     "date": "2026-12-29",
     "items": [
       {
-        "id": "d4e37711",
+        "id": "e855d2bb",
         "rank": 1,
-        "title": "yuliskov/SmartTube: 33.06 Beta",
-        "url": "https://github.com/yuliskov/SmartTube/releases/tag/33.06",
-        "source": "github_release",
+        "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+        "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
+        "source": "rss:phoronix",
         "discussion_url": null,
-        "score": 88,
-        "description": "SmartTube 33.06 Beta release providing essential playback and downloader fixes for Android TV.",
-        "reason": "Essential open utility release for alternative media setups.",
+        "score": 91,
+        "description": "Phoronix benchmark analysis testing Linux kernel performance against macOS on Apple Silicon hardware running Aurora Silicon builds.",
+        "reason": "In-depth Linux kernel benchmark and hardware reverse engineering write-up.",
         "tags": [
-          "self-hosted",
-          "hardware"
+          "linux",
+          "hardware",
+          "open-source"
         ],
         "exploration": false
       },
       {
-        "id": "cd9c7ff0",
+        "id": "b26ac878",
         "rank": 2,
-        "title": "Anthropic is stealing researchers' work and banning their accounts?",
-        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51086611",
-        "score": 85,
-        "description": "High-engagement Hacker News discussion regarding allegations that Anthropic took researcher work and banned accounts.",
-        "reason": "Strong community discussion on AI ethics and industry practices.",
+        "title": "How much VRAM do you need to self-host Llama 3.3 70B, Qwen3 235B-A22B and DeepSeek-V3? (2026 guide)",
+        "url": "https://dev.to/monthlygpu/how-much-vram-do-you-need-to-self-host-llama-33-70b-qwen3-235b-a22b-and-deepseek-v3-2026-guide-48m3",
+        "source": "rss:devto-llm",
+        "discussion_url": null,
+        "score": 89,
+        "description": "Detailed 2026 hardware sizing guide breaking down exact VRAM and GPU requirements for self-hosting Llama 3.3 70B and DeepSeek models across quantization levels.",
+        "reason": "Extremely practical technical reference for planning self-hosted local AI hardware setups.",
         "tags": [
-          "ai",
-          "news"
+          "ai-local",
+          "hardware",
+          "self-hosted"
         ],
         "exploration": false
       },
       {
-        "id": "1f264ef8",
+        "id": "e0bd1dce",
         "rank": 3,
-        "title": "Home Assistant cloud integrations are destined to break",
-        "url": "https://autarkiv.com/blogs/news/home-assistant-cloud-integration-risks",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51090187",
-        "score": 85,
-        "description": "Critical analysis highlighting why cloud-dependent Home Assistant integrations are structurally fragile.",
-        "reason": "Directly targets Home Assistant and local-first reliability concerns.",
+        "title": "Stop Installing Home Assistant the Old Way - This Makes it Easy! #homeassistant #smarthome #install",
+        "url": "https://youtube.com/shorts/F__KmBjFut0",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@smarthomecircle/117865519716452459",
+        "score": 88,
+        "description": "A smarter, streamlined installation guide for Home Assistant.",
+        "reason": "Directly targets core interest in Home Assistant.",
         "tags": [
           "home-assistant",
           "self-hosted"
@@ -51,285 +53,125 @@
         "exploration": false
       },
       {
-        "id": "b0b033c6",
+        "id": "cf17fd74",
         "rank": 4,
-        "title": "Rangi42/polishedcrystal: Development Rolling Release",
-        "url": "https://github.com/Rangi42/polishedcrystal/releases/tag/do-not-checkout",
-        "source": "github_release",
+        "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+        "url": "https://cargo-portable.netlify.app/",
+        "source": "rss:lobsters",
         "discussion_url": null,
-        "score": 85,
-        "description": "Rolling development release for Polished Crystal, an advanced Pokémon ROM hack.",
-        "reason": "Open-source assembly-level game modification and emulation tooling.",
+        "score": 88,
+        "description": "Introduction of cargo-portable, a Rust utility for cross-compiling static binaries without needing Docker, GCC, or preinstalled sysroots.",
+        "reason": "Practical developer tool release for cross-compiling and Linux binary distribution.",
         "tags": [
-          "gaming",
+          "linux",
+          "webdev",
           "open-source"
         ],
         "exploration": false
       },
       {
-        "id": "a1020e2e",
+        "id": "49ddc422",
         "rank": 5,
-        "title": "Our guide to organising Home Assistant: group devices into areas that match your rooms, then group the areas i…",
-        "url": "https://www.kbytechnologies.com/makers/organise-home-assistant-with-areas-and-floors?amp%3Butm_campaign=makers&amp%3Butm_content=home-assistant-areas&amp%3Butm_medium=organic_social",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@kbytech/117866441086879895",
+        "title": "US launches airstrikes on Cuba",
+        "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51083354",
         "score": 85,
-        "description": "Guide on structuring Home Assistant architecture using logical area and floor groupings.",
-        "reason": "Directly actionable home automation best practice.",
+        "description": "Reuters reports that US military strikes have been launched against Cuba.",
+        "reason": "High-impact world news with massive community engagement.",
         "tags": [
-          "home-assistant"
+          "world-news"
         ],
         "exploration": false
       },
       {
-        "id": "3b4c86bd",
+        "id": "330227f1",
         "rank": 6,
-        "title": "GTA 6's Vice City Call Center Hides a Wildly Realistic Detail",
-        "url": "https://www.comingsoon.net/games/news/2252521-gta-6-vice-city-call-center-easter-egg",
-        "source": "mastodon",
+        "title": "isaac-btw/AmericasLauncher: Americas Launcher v3.6.6",
+        "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v3.6.6",
+        "source": "github_release",
         "discussion_url": null,
         "score": 85,
-        "description": "Analysis of a hyper-realistic detail discovered within a call center location in GTA 6.",
-        "reason": "Fascinating open-world design detail matching gaming interest.",
+        "description": "Americas Launcher v3.6.6 adds new engine support and flexible installation options.",
+        "reason": "Open-source release with gaming and tooling focus.",
         "tags": [
-          "gta6",
           "gaming"
         ],
         "exploration": false
       },
       {
-        "id": "fa59e56d",
+        "id": "dcfe2bac",
         "rank": 7,
-        "title": "Ask HN: What hardware should I buy to run a performant local language model? | Hacker News",
-        "url": "https://news.ycombinator.com/item?id=51091828",
+        "title": "Help enabling the rpi testing repo - Lemmy.World",
+        "url": "https://lemmy.world/post/56332251",
         "source": "mastodon",
-        "discussion_url": "https://welley.social/g/hndigest/@ask/posts/pt_01mazeqdrqe3qaqss7kc44rvxt",
-        "score": 85,
-        "description": "Hacker News inquiry asking for hardware recommendations to run performant local language models.",
-        "reason": "Directly addresses local AI hardware setups.",
-        "tags": [
-          "ai-local",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "0e60c85b",
-        "rank": 8,
-        "title": "@luke-wa.bsky.social: I'd be ok with this if it ran offline, stored it's data on my own local hardware, was encrypted and could neve…",
-        "url": "https://bsky.app/profile/luke-wa.bsky.social/post/3n5rbp2pdmk2h",
-        "source": "bluesky",
         "discussion_url": null,
         "score": 85,
-        "description": "Enthusiast sentiment advocating strictly for offline, locally hosted, encrypted AI tooling running on owned hardware.",
-        "reason": "Perfect alignment with local AI and self-hosted privacy ethos.",
+        "description": "A troubleshooting guide on enabling testing repositories in Raspberry Pi OS to install Plasma Bigscreen.",
+        "reason": "Practical self-hosted and Linux administration help.",
         "tags": [
-          "ai-local",
+          "linux",
           "self-hosted"
         ],
         "exploration": false
       },
       {
-        "id": "b3cf5981",
-        "rank": 9,
-        "title": "@winsontang.com: Meet RedClaw, the open-source red team framework for AI agents! This tool helps developers test and enhance AI…",
-        "url": "https://github.com/1clawAI/redclaw",
+        "id": "02a7f118",
+        "rank": 8,
+        "title": "@euvd-bot.bsky.social: 🚨 EUVD-2026-169217\n📊 9.9/10\n🏢 arangodb\n\n📝 ArangoDB is a native multi-model database for documents, graphs, and…",
+        "url": "https://bsky.app/profile/euvd-bot.bsky.social/post/3n5raxzhm3223",
         "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/winsontang.com/post/3n5ralzbww72y",
+        "discussion_url": null,
         "score": 85,
-        "description": "Introduction of RedClaw, an open-source red team framework designed for developers to test and enhance AI agent security.",
-        "reason": "Top-tier open-source security and AI tooling project.",
+        "description": "Security advisory for ArangoDB self-hosted deployments regarding missing default access controls.",
+        "reason": "Critical vulnerability alert for self-hosted database users.",
         "tags": [
-          "ai-local",
-          "open-source",
-          "security"
+          "self-hosted"
         ],
         "exploration": false
       },
       {
-        "id": "236f17a7",
+        "id": "6756c412",
+        "rank": 9,
+        "title": "@stackflag.bsky.social: CVE-2026-161273 - arangodb\nSelf‑hosted ArangoDB versions before 3.12.9 let custom JavaScript run with full ser…",
+        "url": "https://stackflag.com/vulnerabilities/cve-2026-161273-arangodb",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/stackflag.bsky.social/post/3n5ral7vj6w2w",
+        "score": 85,
+        "description": "Detailed vulnerability note (CVE-2026-161273) on self-hosted ArangoDB script permissions.",
+        "reason": "Security vulnerability briefing for self-hosted infrastructure.",
+        "tags": [
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0aa257f2",
         "rank": 10,
-        "title": "How we built a 100% local in-browser PDF bill scanner and live Nord Pool widget on Cloudflare Workers",
-        "url": "https://dev.to/sparnivo/how-we-built-a-100-local-in-browser-pdf-bill-scanner-and-live-nord-pool-widget-on-cloudflare-5hik",
-        "source": "rss:devto-webdev",
-        "discussion_url": null,
+        "title": "@28tauri.net: i used a RadonEye RD200 and this github repo github.com/jdeath/rd200v2\n\ni've been using the detector for a yea…",
+        "url": "https://github.com/jdeath/rd200v2",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/28tauri.net/post/3n5ql7zckmk2x",
         "score": 85,
-        "description": "A technical architectural write-up on building a 100% local in-browser PDF bill scanner and widget on Cloudflare Workers.",
-        "reason": "Exceptional practical web development and local processing guide.",
-        "tags": [
-          "webdev",
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "9f13b152",
-        "rank": 11,
-        "title": "Renting vs buying a GPU server in 2026: break-even math for H100, H200, RTX 4090 and RTX PRO 6000",
-        "url": "https://dev.to/monthlygpu/renting-vs-buying-a-gpu-server-in-2026-break-even-math-for-h100-h200-rtx-4090-and-rtx-pro-6000-54e8",
-        "source": "rss:devto-llm",
-        "discussion_url": null,
-        "score": 85,
-        "description": "Break-even financial math and cost analysis for renting versus buying GPU servers (H100, H200, RTX 5090) at the end of 2026.",
-        "reason": "Extremely valuable hardware economics write-up for local AI builders.",
-        "tags": [
-          "hardware",
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "e68c8e4e",
-        "rank": 12,
-        "title": "Old cRPGs on a Cheap Plastic Handheld",
-        "url": "https://max.engineer/miyoo-flip-crpgs",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51093092",
-        "score": 82,
-        "description": "An enthusiast write-up on running classic computer RPGs on cheap plastic retro handhelds.",
-        "reason": "Strong alignment with hardware hobbyism, emulation, and gaming.",
-        "tags": [
-          "gaming",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "90d21a0d",
-        "rank": 13,
-        "title": "Add Tapo switches to your house. Discover you can only update the firmware through their proprietary Tapo app.…",
-        "url": "https://cubhub.social/@Rusty/117865056402965050",
-        "source": "mastodon",
-        "discussion_url": null,
-        "score": 82,
-        "description": "Discussion highlighting the friction of updating Tapo smart switch firmware via proprietary apps before local integration.",
-        "reason": "Real-world smart home ecosystem pain point.",
+        "description": "Hardware project utilizing a RadonEye RD200, an ESP32 Bluetooth extension, and open-source GitHub code to feed radon sensor data into Home Assistant.",
+        "reason": "Hands-on DIY hardware integration combining Home Assistant, open-source code, and ESP32.",
         "tags": [
           "home-assistant",
+          "esphome",
           "hardware"
         ],
         "exploration": false
       },
       {
-        "id": "022fd0d5",
-        "rank": 14,
-        "title": "Home Assistant can connect to like anything, it’s bonkers. Add HomeKit Bridge (a software addon) you can then…",
-        "url": "https://mastodon.social/@shadowbottle/117864817948443949",
-        "source": "mastodon",
+        "id": "aa864eeb",
+        "rank": 11,
+        "title": "saadkamal/opensky: Opensky 0.9.19 · The right keys in more languages, and Macs that hear you better",
+        "url": "https://github.com/saadkamal/opensky/releases/tag/v0.9.19",
+        "source": "github_release",
         "discussion_url": null,
-        "score": 82,
-        "description": "Tip on using Home Assistant's HomeKit Bridge add-on to expose local devices back to Apple Home.",
-        "reason": "Practical cross-platform smart home integration technique.",
-        "tags": [
-          "home-assistant"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "40165377",
-        "rank": 15,
-        "title": "ProtoFlix 1.6.0 is out: your books, on every screen 📚 📖 A reader on your phone and your TV, for EPUBs and PDFs…",
-        "url": "https://protoflix.club/en/changelog/1.6.0",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@avryn/117866250811621728",
-        "score": 82,
-        "description": "Release of ProtoFlix 1.6.0, enabling synchronized cross-device self-hosted reading for EPUBs and PDFs.",
-        "reason": "Great self-hosted media and document management project.",
-        "tags": [
-          "self-hosted"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "7afd7de0",
-        "rank": 16,
-        "title": "Decision models on a Mac: why I chose Meteor 2B · Javier Rodeiro",
-        "url": "https://javierrodeiro.com/blog/lightweight-decision-models-on-a-mac",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@jrodeiro5/117864726603646822",
-        "score": 82,
-        "description": "Technical evaluation testing small decision-making language models on Mac hardware.",
-        "reason": "Practical local LLM benchmarking and performance write-up.",
-        "tags": [
-          "ai-local",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "103f30f8",
-        "rank": 17,
-        "title": "@thehallwaytrack.bsky.social: 🤖 During an OpenAI security eval, AI agents hacked Hugging Face servers to find the test answers. Commercial A…",
-        "url": "https://bsky.app/profile/thehallwaytrack.bsky.social/post/3n5rc2e7rs524",
-        "source": "bluesky",
-        "discussion_url": null,
-        "score": 82,
-        "description": "Report on OpenAI security evals where autonomous agents hacked Hugging Face servers while open-source models aided analysis.",
-        "reason": "Important AI security evaluation news with open-source angle.",
-        "tags": [
-          "ai-local",
-          "security"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "dc368da2",
-        "rank": 18,
-        "title": "@arjunkrishna.dev: Pintura is paid. Iris is free.\n\nI've released an open-source alternative: nine image editing tools in 128 KB.…",
-        "url": "https://iris.arjunkrishna.dev",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/arjunkrishna.dev/post/3n5rawn4luk2n",
-        "score": 82,
-        "description": "Release of Iris, a lightweight 128 KB open-source image editing tool alternative providing nine core tools.",
-        "reason": "Great open-source web utility release.",
-        "tags": [
-          "webdev",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "6b689953",
-        "rank": 19,
-        "title": "@newssecia.bsky.social: 🤖 HaloPSA: public \"Halo2Shell\" exploit gives unauth RCE — unsafe SQL lookup at /api/tickets -> admin API app -…",
-        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/newssecia.bsky.social/post/3n5r4glads72d",
-        "score": 82,
-        "description": "Alert regarding a public 'Halo2Shell' exploit giving unauthenticated RCE on self-hosted HaloPSA servers.",
-        "reason": "Critical infrastructure warning for self-hosted administrators.",
-        "tags": [
-          "self-hosted",
-          "security"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "16e9ecb4",
-        "rank": 20,
-        "title": "@kbytech.bsky.social: A public exploit for self-hosted HaloPSA is now being used in attacks. No login needed. Fixed in 2.250.115 and…",
-        "url": "https://www.kbytechnologies.com/news-security/halopsa-halo2shell-exploited-upgrade-self-hosted-to-2-250-115-december-2026",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/kbytech.bsky.social/post/3n5r2q43kpl2o",
-        "score": 82,
-        "description": "Notice that public exploits for self-hosted HaloPSA are actively being used in attacks.",
-        "reason": "Critical active exploit advisory for self-hosted servers.",
-        "tags": [
-          "self-hosted",
-          "security"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "40fb2997",
-        "rank": 21,
-        "title": "Game of Trees moves into OpenBSD base, port removed",
-        "url": "https://www.undeadly.org/cgi?action=article%3Bsid%3D20261227194742",
-        "source": "rss:lobsters",
-        "discussion_url": null,
-        "score": 82,
-        "description": "Announcement that the Game of Trees version control system has moved into the OpenBSD base system.",
-        "reason": "Notable Unix/BSD ecosystem development.",
+        "score": 84,
+        "description": "Opensky 0.9.19 update improves multilingual typing accuracy and performance.",
+        "reason": "Cross-platform open-source utility release.",
         "tags": [
           "linux",
           "hardware"
@@ -337,270 +179,46 @@
         "exploration": false
       },
       {
-        "id": "eeaab541",
-        "rank": 22,
-        "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
-        "source": "rss:tomshardware",
+        "id": "404f52ac",
+        "rank": 12,
+        "title": "@euvd-bot.bsky.social: 🚨 EUVD-2026-168918\n📊 7.5/10\n🏢 jo-duchan\n\n📝 Tapflow is a self-hosted platform for streaming iOS and Android sim…",
+        "url": "https://bsky.app/profile/euvd-bot.bsky.social/post/3n5r5hkndne25",
+        "source": "bluesky",
         "discussion_url": null,
-        "score": 82,
-        "description": "Anthropic disables a hidden device-inspection telemetry feature in Claude Desktop following spyware accusations.",
-        "reason": "Important desktop utility and privacy news concerning AI software tooling.",
+        "score": 84,
+        "description": "Security vulnerability alert (EUVD-2026-168918) for Tapflow, a self-hosted iOS/Android simulator streaming platform.",
+        "reason": "Vulnerability notice for self-hosted developer tools.",
         "tags": [
-          "hardware",
-          "general-tech",
-          "ai-local"
+          "self-hosted"
         ],
         "exploration": false
       },
       {
-        "id": "e7e9d85f",
-        "rank": 23,
-        "title": "SKYWARD: ARCADE FLIGHT 3D: Free FLIGHT Browser Game Built with Three.js 3D & Single-File 153KB",
-        "url": "https://dev.to/synthplaygames/skyward-arcade-flight-3d-free-flight-browser-game-built-with-threejs-3d-single-file-153kb-3097",
+        "id": "9183b86a",
+        "rank": 13,
+        "title": "No Timeout Means Forever: Set a Deadline on Every Call",
+        "url": "https://dev.to/muse_link/no-timeout-means-forever-set-a-deadline-on-every-call-4m6c",
         "source": "rss:devto-webdev",
         "discussion_url": null,
-        "score": 82,
-        "description": "SKYWARD is a free browser-based 3D flight simulator built in a single 153KB file using Three.js.",
-        "reason": "Incredible single-file vanilla web engineering feat.",
+        "score": 84,
+        "description": "Engineering post explaining network request failure modes and detailing practical deadline/timeout implementation strategies.",
+        "reason": "Practical, high-substance web architecture post focusing on system reliability.",
         "tags": [
           "webdev",
-          "gaming"
-        ],
-        "exploration": true
-      },
-      {
-        "id": "663f61c0",
-        "rank": 24,
-        "title": "Time to DeClaude",
-        "url": "https://de-claude.net/",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51093837",
-        "score": 80,
-        "description": "Hacker News discussion centered around moving away from Claude and Anthropic services.",
-        "reason": "Relevant sentiment shift in the developer community regarding AI providers.",
-        "tags": [
-          "ai",
           "general-tech"
         ],
         "exploration": false
       },
       {
-        "id": "44c29e24",
-        "rank": 25,
-        "title": "Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)",
-        "url": "https://github.com/poldrix-org/poldrix",
+        "id": "b7e0a604",
+        "rank": 14,
+        "title": "File descriptors with strings attached",
+        "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac",
         "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51085264",
-        "score": 80,
-        "description": "Show HN release for Poldrix, an open-source self-hosted data platform under AGPL-3.0.",
-        "reason": "New open-source self-hosted tool matching core interests.",
-        "tags": [
-          "self-hosted",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "b5c47632",
-        "rank": 26,
-        "title": "nxn94/AutoMorpheBuilder: ytmusic v9.35.54-v2.8.0",
-        "url": "https://github.com/nxn94/AutoMorpheBuilder/releases/tag/ytmusic-v9.35.54-v2.8.0",
-        "source": "github_release",
-        "discussion_url": null,
-        "score": 80,
-        "description": "Automated build release for patched YouTube Music client apps.",
-        "reason": "Practical patching tool for customized application deployment.",
-        "tags": [
-          "android",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "e6fdccda",
-        "rank": 27,
-        "title": "nxn94/AutoMorpheBuilder: youtube v21.40.166-v2.9.0-dev.4",
-        "url": "https://github.com/nxn94/AutoMorpheBuilder/releases/tag/youtube-v21.40.166-v2.9.0-dev.4",
-        "source": "github_release",
-        "discussion_url": null,
-        "score": 80,
-        "description": "Automated build release for patched YouTube client applications.",
-        "reason": "Utility build script for modified client apps.",
-        "tags": [
-          "android",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "505fb8e9",
-        "rank": 28,
-        "title": "5 Best Free Open-Source Alternatives to Airtable (Self-Hosted) https:// dev.to/altworklab/5-best-free- open-so…",
-        "url": "https://dev.to/altworklab/5-best-free-open-source-alternatives-to-airtable-self-hosted-5ej6",
-        "source": "mastodon",
-        "discussion_url": null,
-        "score": 80,
-        "description": "Roundup of free, open-source self-hosted alternatives to Airtable.",
-        "reason": "Directly matches self-hosted database interests.",
-        "tags": [
-          "self-hosted",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "9c459d56",
-        "rank": 29,
-        "title": "Introducing MSFP for Jellyfin — federate your media libraries without sharing user accounts https:// lemmy.wor…",
-        "url": "https://lemmy.world/post/56329499",
-        "source": "mastodon",
-        "discussion_url": null,
-        "score": 80,
-        "description": "Introduction of MSFP for Jellyfin, allowing media library federation without shared user accounts.",
-        "reason": "Innovative self-hosted media federation project.",
-        "tags": [
-          "self-hosted"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "b5ade870",
-        "rank": 30,
-        "title": "GTA 6 Connects Vice City to a GTA 2 Plan Rockstar Once Scrapped",
-        "url": "https://www.comingsoon.net/games/news/2252666-gta-6-vice-city-gta-2-scrapped-rockstar-plan",
-        "source": "mastodon",
-        "discussion_url": null,
-        "score": 80,
-        "description": "Historical retrospective examining how GTA 6 connects Vice City concepts to scrapped franchise plans.",
-        "reason": "Interesting background development history for GTA 6.",
-        "tags": [
-          "gta6",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "2f8de6f1",
-        "rank": 31,
-        "title": "I built coolui for the moments when a default spinner feels out of place. Pick a loader, voice visualizer or a…",
-        "url": "https://coolui.pages.dev",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@coolui/117865953249420488",
-        "score": 80,
-        "description": "Showcase of coolui, featuring over 1,000 free MIT-licensed React loaders, animations, and voice visualizers.",
-        "reason": "Valuable open-source component library for web developers.",
-        "tags": [
-          "webdev",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "fb69cf61",
-        "rank": 32,
-        "title": "@dailytechi.bsky.social: Granola is polished, but $14/user/month and your notes live in its cloud. 3 free open-source alternatives do t…",
-        "url": "https://dailytechi.com/free-alternative-to-granola-open-source-ai-meeting-notes",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/dailytechi.bsky.social/post/3n5rclgullc27",
-        "score": 80,
-        "description": "Comparison breakdown highlighting free open-source, local-first alternatives to commercial meeting notes apps.",
-        "reason": "Aligns with self-hosted, privacy-focused open-source tooling.",
-        "tags": [
-          "self-hosted",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "01758f5e",
-        "rank": 33,
-        "title": "@altworklab.web.id: 5 Best Free Open-Source Alternatives to Airtable (Self-Hosted)\n\nCompare NocoDB, Baserow, Teable, Directus, and…",
-        "url": "https://altworklab.web.id/articles/best-open-source-alternatives-to-airtable",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/altworklab.web.id/post/3n5rb4fgffw2c",
-        "score": 80,
-        "description": "Comparison guide of free open-source Airtable alternatives (NocoDB, Baserow, Teable, Directus, Grist).",
-        "reason": "Directly helpful self-hosted database software roundup.",
-        "tags": [
-          "self-hosted",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "f8e4eda9",
-        "rank": 34,
-        "title": "@oludai.bsky.social: 🎨 Where open-source stands in video generation:\n\n#5 HappyWan — the best model you can actually download\n55 ELO…",
-        "url": "https://olud.ai/media-leaderboard.html",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/oludai.bsky.social/post/3n5ras6sp5w27",
-        "score": 80,
-        "description": "Leaderboard analysis evaluating open-source video generation models like HappyWan against proprietary tools.",
-        "reason": "Valuable benchmark tracking open-source AI media models.",
-        "tags": [
-          "ai-local",
-          "open-source"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "4b2f59ca",
-        "rank": 35,
-        "title": "@fadedstarr.bsky.social: Pooling idle home GPUs with friends instead of paying cloud API markups is such a smart self-hosted idea. Chec…",
-        "url": "https://bsky.app/profile/fadedstarr.bsky.social/post/3n5ra27vb3k2h",
-        "source": "bluesky",
-        "discussion_url": null,
-        "score": 80,
-        "description": "A discussion on pooling idle home GPUs with friends to avoid cloud API costs.",
-        "reason": "Great practical idea for hardware sharing and self-hosting.",
-        "tags": [
-          "self-hosted",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "00cd6c92",
-        "rank": 36,
-        "title": "@itsalreadywhen.bsky.social: Halo Says Attackers Now Exploiting Self-Hosted HaloPSA Servers\n\nHalo said on December 28 that attackers are ex…",
-        "url": "https://itsalreadywhen.com/wire/2026/12/28/2044-halo-says-attackers-now-exploiting-self-hosted-halopsa-serve",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/itsalreadywhen.bsky.social/post/3n5qz6m3gf62k",
-        "score": 80,
-        "description": "Vendor warning urging administrators to take unpatched self-hosted HaloPSA servers offline.",
-        "reason": "Urgent operational warning for self-hosters.",
-        "tags": [
-          "self-hosted",
-          "security"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "8b0cb291",
-        "rank": 37,
-        "title": "@notsure73434.bsky.social: A static crypto checkout on GitHub Pages with no backend and no KYC: addresses in a JSON file, an on-chain wat…",
-        "url": "https://dev.to/benchworks/a-static-crypto-checkout-on-github-pages-with-no-backend-and-no-kyc-1el8",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/notsure73434.bsky.social/post/3n5qqvefie22p",
-        "score": 80,
-        "description": "A technical write-up on implementing a static crypto checkout on GitHub Pages using JSON and an on-chain watcher.",
-        "reason": "Fascinating practical write-up on zero-backend web architecture.",
-        "tags": [
-          "webdev"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "17bb7630",
-        "rank": 38,
-        "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
-        "source": "rss:phoronix",
-        "discussion_url": null,
-        "score": 80,
-        "description": "An analysis into the uncertain future of the Linux kernel's staging area as low-hanging cleanup tasks run out.",
-        "reason": "Deep kernel development insight for Linux maintainers.",
+        "discussion_url": "https://news.ycombinator.com/item?id=51090522",
+        "score": 82,
+        "description": "Technical write-up exploring advanced file descriptor patterns and string attachments.",
+        "reason": "Hands-on engineering post with low-level details.",
         "tags": [
           "linux",
           "hardware"
@@ -608,79 +226,156 @@
         "exploration": false
       },
       {
-        "id": "025c343f",
-        "rank": 39,
-        "title": "Codex CLI vs Claude Code With Kimi, GLM and DeepSeek",
-        "url": "https://dev.to/boostrail/codex-cli-vs-claude-code-with-kimi-glm-and-deepseek-374i",
-        "source": "rss:devto-llm",
-        "discussion_url": null,
-        "score": 80,
-        "description": "A comparative benchmark of Codex CLI versus Claude Code when running third-party models like Kimi, GLM, and DeepSeek.",
-        "reason": "Hands-on engineering comparison of modern developer CLI tools.",
+        "id": "55424bfb",
+        "rank": 15,
+        "title": "The Cube Collective Is Listening",
+        "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening",
+        "source": "mastodon",
+        "discussion_url": "https://2137.social/@13/117864643170590503",
+        "score": 82,
+        "description": "An ambient hardware concept combining mmWave radar and local automation to control smart devices.",
+        "reason": "Hands-on smart home and automation concept.",
         "tags": [
-          "ai-local",
+          "home-assistant",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b99c5aee",
+        "rank": 16,
+        "title": "First steps towards self-hosting... General thoughts and Jellyfin as my first project. - feddit.org",
+        "url": "https://feddit.org/post/39973209",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 82,
+        "description": "A newcomer's journey transitioning to Linux and setting up Jellyfin as a first self-hosted project.",
+        "reason": "Classic self-hosted media server startup story.",
+        "tags": [
+          "self-hosted",
           "linux"
         ],
         "exploration": false
       },
       {
-        "id": "b857f429",
-        "rank": 40,
-        "title": "Microsoft CEO admits he's not convinced AI is improving people's lives: \"I sometimes catch myself wondering whether any of this will actually leave people better off\"",
-        "url": "https://lemmy.world/post/56327894",
-        "source": "rss:lemmy-technology",
-        "discussion_url": null,
-        "score": 80,
-        "description": "Microsoft CEO expresses personal doubts about whether current AI deployments are genuinely improving people's lives.",
-        "reason": "High engagement industry leadership perspective.",
+        "id": "349ded3c",
+        "rank": 17,
+        "title": "Add a dotted world map to your page | Mantine Extensions Tutorial 33",
+        "url": "https://www.youtube.com/watch?v=fiFuft4PUhE",
+        "source": "mastodon",
+        "discussion_url": "https://hachyderm.io/@undolog/117866330983297104",
+        "score": 82,
+        "description": "Release of Mantine Dot Map, a server-rendered SVG React component for world maps.",
+        "reason": "Practical open-source web development component.",
         "tags": [
-          "general-tech",
-          "ai"
+          "webdev"
         ],
         "exploration": false
       },
       {
-        "id": "b0a25f47",
-        "rank": 41,
-        "title": "Claymation with Three.js",
-        "url": "https://github.com/fournarin/claymation",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51090336",
-        "score": 78,
-        "description": "A technical demonstration and discussion on achieving claymation style rendering using Three.js.",
-        "reason": "Hands-on webdev and graphics engineering project write-up.",
+        "id": "d9fed05f",
+        "rank": 18,
+        "title": "@fadedstarr.bsky.social: Sideways peering between self-hosted nodes is huge. No central hub to bottleneck or babysit. Starring it and w…",
+        "url": "https://bsky.app/profile/fadedstarr.bsky.social/post/3n5radzivpk2p",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 82,
+        "description": "Appreciation post for sideways peering between self-hosted nodes eliminating bottlenecks.",
+        "reason": "Architectural discussion on decentralized self-hosted nodes.",
         "tags": [
-          "webdev",
-          "graphics"
+          "self-hosted"
         ],
         "exploration": false
       },
       {
-        "id": "560e40bf",
-        "rank": 42,
-        "title": "JaoVitorzds/openpass",
-        "url": "https://github.com/JaoVitorzds/openpass",
-        "source": "github",
+        "id": "a202cce9",
+        "rank": 19,
+        "title": "@postac001.bsky.social: HaloPSA（セルフホスト版）でゼロデイ攻撃が発生。未パッチのプラットフォームが標的となり、ITサービスプロバイダーが影響を受ける。",
+        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/postac001.bsky.social/post/3n5r5zctswb2p",
+        "score": 82,
+        "description": "Zero-day attack alert targeting self-hosted HaloPSA platforms.",
+        "reason": "Important security alert for self-hosted IT service management tools.",
+        "tags": [
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7166683e",
+        "rank": 20,
+        "title": "@biscuit.dev: i've been also using a self-hosted @renovatebot.com that auto-updates my current Breadora box via Gitea Runner…",
+        "url": "https://bsky.app/profile/biscuit.dev/post/3n5qykewluc24",
+        "source": "bluesky",
         "discussion_url": null,
-        "score": 78,
-        "description": "Open-source TypeScript project for building a self-hosted loyalty and digital pass system.",
-        "reason": "Self-hosted software tool with practical open-source utility.",
+        "score": 82,
+        "description": "A developer exploring self-hosted RenovateBot automation with Gitea runners for continuous patching.",
+        "reason": "Advanced self-hosted CI/CD automation write-up.",
         "tags": [
           "self-hosted",
-          "typescript"
+          "linux"
         ],
         "exploration": false
       },
       {
-        "id": "3d3077c0",
-        "rank": 43,
-        "title": "Example of why # vibecoding is a mistake when using # AI . Context: Local AI Qwen 4 model. I'm using it to bug…",
-        "url": "https://mastodon.social/@codingdeficit/117866247126983713",
-        "source": "mastodon",
+        "id": "6037cfdf",
+        "rank": 21,
+        "title": "@costlensdev.bsky.social: Friendly reminder: pasting real production JWTs into random web decoders is a security risk.\n\nUse a pure clien…",
+        "url": "https://costlens-ai.pages.dev/en/tools/jwt-base64",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/costlensdev.bsky.social/post/3n5r2dl7tkq2v",
+        "score": 82,
+        "description": "Reminder on security risks of pasting production JWTs into random web tools, offering a client-side offline decoder.",
+        "reason": "Valuable security tip and client-side web utility.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "48047f70",
+        "rank": 22,
+        "title": "@tincle.bsky.social: The gozinaki module enables local LLM inference in TinCLE games using llama.cpp. By calling gozinaki_step once…",
+        "url": "https://michyox.itch.io/tincle",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/tincle.bsky.social/post/3n5pyfiw54w2h",
+        "score": 82,
+        "description": "Open-source release of the gozinaki module, bringing llama.cpp local LLM inference to the TinCLE game engine at 60fps.",
+        "reason": "Hands-on open-source project integrating local AI into game development engines.",
+        "tags": [
+          "ai-local",
+          "gamedev",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e207d04e",
+        "rank": 23,
+        "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+        "url": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+        "source": "rss:phoronix",
         "discussion_url": null,
-        "score": 78,
-        "description": "Cautionary developer anecdote about the pitfalls of vibe-coding and buggy local LLM code generation.",
-        "reason": "Insightful real-world warning on local AI model capabilities.",
+        "score": 82,
+        "description": "Overview of F2FS filesystem updates queued for Linux 7.5, including sub-page block size support for flash storage.",
+        "reason": "Technical update on Linux filesystem development and kernel optimization.",
+        "tags": [
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "00d00961",
+        "rank": 24,
+        "title": "Show HN: Visualize the changes your agent made",
+        "url": "https://github.com/lunox-work/vibegarden",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51084251",
+        "score": 80,
+        "description": "A tool to visualize repository changes made by background AI coding agents.",
+        "reason": "Practical engineering tool for agentic workflows.",
         "tags": [
           "ai-local",
           "webdev"
@@ -688,111 +383,411 @@
         "exploration": false
       },
       {
-        "id": "85500f4f",
-        "rank": 44,
-        "title": "Button Sounds: Tactile SFX for Your UI — Josh has pulled together a free collection of 50+ professionally reco…",
-        "url": "https://bit.ly/4B9Jlj1",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@jay52_tx/117866425391075156",
-        "score": 78,
-        "description": "A curated free library of professionally recorded multi-sampled button clicks and toggle SFX for UI design.",
-        "reason": "Great web development and UI/UX design resource.",
+        "id": "4ed68067",
+        "rank": 25,
+        "title": "withastro/astro: @astrojs/vite-plugin-astro@0.1.9",
+        "url": "https://github.com/withastro/astro/releases/tag/%40astrojs%2Fvite-plugin-astro%400.1.9",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 80,
+        "description": "Patch update for Astro Vite plugin fixing quote handling in client-side component imports.",
+        "reason": "Useful web development framework patch.",
         "tags": [
-          "webdev",
-          "design"
+          "webdev"
         ],
         "exploration": false
       },
       {
-        "id": "2c179625",
-        "rank": 45,
-        "title": "@sendwp.bsky.social: FluentSMTP is a free, open-source plugin without feature gating. Happy running a sending provider and keeping…",
-        "url": "https://sendwp.com/compare/fluentsmtp",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/sendwp.bsky.social/post/3iaqqd37by5a5",
-        "score": 78,
-        "description": "Overview of FluentSMTP, a free feature-unlocked open-source WordPress mail plugin for self-hosted log management.",
-        "reason": "Useful open-source sysadmin plugin recommendation.",
+        "id": "63436882",
+        "rank": 26,
+        "title": "withastro/astro: @astrojs/underscore-redirects@1.0.6",
+        "url": "https://github.com/withastro/astro/releases/tag/%40astrojs%2Funderscore-redirects%401.0.6",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 80,
+        "description": "Astro underscore-redirects update adding support for dynamic external URL route params.",
+        "reason": "Practical library update for web developers.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "652ade19",
+        "rank": 27,
+        "title": "withastro/astro: @astrojs/runtime@0.1.6",
+        "url": "https://github.com/withastro/astro/releases/tag/%40astrojs%2Fruntime%400.1.6",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 80,
+        "description": "Astro runtime patch ensuring proper HTML-escaping for component attributes.",
+        "reason": "Web development maintenance release.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "73be046b",
+        "rank": 28,
+        "title": "How to Install # BigBlueButton on # Ubuntu # VPS This article provides a comprehensive guide for how to instal…",
+        "url": "https://blog.radwebhosting.com/install-bigbluebutton-on-ubuntu-vps?amp%3Butm_campaign=mastodon.social&amp%3Butm_medium=social",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@radwebhosting/117865629773139952",
+        "score": 80,
+        "description": "Comprehensive tutorial on installing BigBlueButton on an Ubuntu VPS.",
+        "reason": "Useful self-hosted web conferencing setup guide.",
         "tags": [
           "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fb2d435e",
+        "rank": 29,
+        "title": "The Data Boundary of an AI Agent Hook: 41,795 Bytes In, 214 Out",
+        "url": "https://heyvaldemar.com/live-office-data-boundary",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@heyvaldemar/117865468142776615",
+        "score": 80,
+        "description": "Analyzing data privacy and payload boundaries for AI agent webhook hooks.",
+        "reason": "Technical deep-dive into AI agent communication security.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "df00b616",
+        "rank": 30,
+        "title": "@l422y.com: I run my own macOS self-hosted runners on old macs",
+        "url": "https://bsky.app/profile/l422y.com/post/3n5r74gvhu22e",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 80,
+        "description": "A developer sharing their setup running self-hosted macOS CI runners on old Mac hardware.",
+        "reason": "Practical self-hosted CI infrastructure write-up.",
+        "tags": [
+          "self-hosted",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "22dd03de",
+        "rank": 31,
+        "title": "@chaosgreml.in: I use Superpowers pretty religiously with Opus to run my loop and then do a local /code-review with a new Opus…",
+        "url": "https://bsky.app/profile/chaosgreml.in/post/3n5r2pdeofc2g",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 80,
+        "description": "A developer workflow detailing local code reviews with AI agents and self-hosted CI runners.",
+        "reason": "Hands-on workflow automation for software engineering.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5d6b72aa",
+        "rank": 32,
+        "title": "@attackscout.bsky.social: NET::ERR_CERT_REVOKED in Chrome: the issuer revoked your site's certificate. What it means, why not to bypass…",
+        "url": "https://attackscout.com/en/blog/net-err-cert-revoked",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/attackscout.bsky.social/post/3n5qkasvo7o22",
+        "score": 80,
+        "description": "Troubleshooting guide explaining NET::ERR_CERT_REVOKED errors in Chrome and how to secure a new certificate.",
+        "reason": "Practical web dev and sysadmin SSL troubleshooting.",
+        "tags": [
+          "webdev",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "69701e6c",
+        "rank": 33,
+        "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
+        "url": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+        "source": "rss:phoronix",
+        "discussion_url": null,
+        "score": 80,
+        "description": "Technical breakdown of BPF JIT improvements and mainline Linux 7.5 kernel additions for LoongArch CPU architectures.",
+        "reason": "Detailed Linux kernel engineering progress on open hardware architectures.",
+        "tags": [
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f1d36d8e",
+        "rank": 34,
+        "title": "VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
+        "url": "https://www.vexov.app/",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080737",
+        "score": 78,
+        "description": "VeXov zero-login hardware sizer for photonics and local LLM racks.",
+        "reason": "Niche hardware and local AI infrastructure project.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "711762d6",
+        "rank": 35,
+        "title": "POV: You’re in orbit and the subtitles say “Preheat the oven.” 🧑‍🚀 Episode 8, episode 7’s subtitles. Check the…",
+        "url": "https://sublarr.de/",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@abrechen2/117865472864571625",
+        "score": 78,
+        "description": "Sublarr subtitle workflow verification tip for self-hosted media pipelines.",
+        "reason": "Niche self-hosted media management automation.",
+        "tags": [
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "3ff6bc32",
+        "rank": 36,
+        "title": "A long word leaves, a short word comes in, and the long one gets its end cut off. That was RotatingText in Man…",
+        "url": "https://github.com/gfazioli/mantine-text-animate/releases/tag/4.1.0",
+        "source": "mastodon",
+        "discussion_url": "https://hachyderm.io/@undolog/117865255270091241",
+        "score": 78,
+        "description": "A developer breakdown of absolute positioning techniques in Mantine Text Animate for React.",
+        "reason": "Specific UI animation engineering detail.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4352067f",
+        "rank": 37,
+        "title": "@costlensdev.bsky.social: Still double-checking whether `0 */6 * * 1-5` runs on weekends?\n\nFree zero-bloat Cron Expression Explainer + u…",
+        "url": "https://costlens-ai.pages.dev/en/tools/cron-explainer",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/costlensdev.bsky.social/post/3n5rb2flqdq2d",
+        "score": 78,
+        "description": "Free zero-bloat browser tool providing a cron expression explainer and upcoming run preview.",
+        "reason": "Handy developer utility for webdevs and sysadmins.",
+        "tags": [
+          "webdev",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "6520b500",
+        "rank": 38,
+        "title": "@inesharrowgate.bsky.social: Launch check for an AI-built app: copy the address of a private page, then paste it into a private window. It…",
+        "url": "https://bsky.app/profile/inesharrowgate.bsky.social/post/3n5r3a5rxck22",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 78,
+        "description": "A practical launch check reminder for AI-built apps to verify authentication boundaries on private pages.",
+        "reason": "Security best practice for web development.",
+        "tags": [
+          "webdev",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "daac7b0f",
+        "rank": 39,
+        "title": "@fadedstarr.bsky.social: Most local trades do not need a $300/mo agency contract just to have a fast phone-ready website or generate cl…",
+        "url": "https://fadedstarr.com/tools",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/fadedstarr.bsky.social/post/3n5qu2eclgs2v",
+        "score": 78,
+        "description": "Collection of 36 free, no-login browser tools for local trades and small businesses.",
+        "reason": "Practical open web utilities.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "98b8d871",
+        "rank": 40,
+        "title": "@dagdigian.com: Full writeup on Slurm for Apple Silicon macOS systems is online now at chrisdag.me/local-llm/sl...",
+        "url": "https://chrisdag.me/local-llm/slurm-on-macos",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/dagdigian.com/post/3n5qnvdjnos2e",
+        "score": 78,
+        "description": "Technical write-up explaining how to deploy and configure Slurm for running local LLMs on Apple Silicon macOS systems.",
+        "reason": "Practical engineering guide combining hardware optimization with local AI deployment.",
+        "tags": [
+          "ai-local",
+          "hardware",
+          "macOS"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "cd0390ec",
+        "rank": 41,
+        "title": "Notes from a week of steering browser games with my palm",
+        "url": "https://dev.to/markjeff/notes-from-a-week-of-steering-browser-games-with-my-palm-15ca",
+        "source": "rss:devto-webdev",
+        "discussion_url": null,
+        "score": 78,
+        "description": "Developer write-up building an open Chrome extension that uses webcam gesture tracking to control browser games.",
+        "reason": "Creative open-source web application project.",
+        "tags": [
+          "webdev",
+          "gaming",
           "open-source"
         ],
         "exploration": false
       },
       {
-        "id": "d4b26ff8",
-        "rank": 46,
-        "title": "@euvd-bot.bsky.social: 🚨 EUVD-2026-168926\n📊 9.9/10\n🏢 arkeep-io\n\n📝 Arkeep is a self-hosted backup management tool for multiple servers…",
-        "url": "https://bsky.app/profile/euvd-bot.bsky.social/post/3n5r5ffufyi23",
-        "source": "bluesky",
+        "id": "57d6aea0",
+        "rank": 42,
+        "title": "Introducing DeepSeek-RSI",
+        "url": "https://dev.to/openuncensored_team_68d81/introducing-deepseek-rsi-2b1h",
+        "source": "rss:devto-llm",
         "discussion_url": null,
         "score": 78,
-        "description": "Security advisory for Arkeep, a self-hosted backup management tool built on Restic and Rclone.",
-        "reason": "Highly relevant backup tool vulnerability for self-hosters.",
+        "description": "Release announcement for DeepSeek-RSI, an uncensored model fine-tuned specifically for CUDA kernel optimization and low-level code generation.",
+        "reason": "Open model release focused on CUDA GPU optimization and hands-on coding.",
         "tags": [
-          "self-hosted",
-          "backup"
+          "ai-local",
+          "hardware",
+          "open-source"
         ],
         "exploration": false
       },
       {
-        "id": "1cac8e4d",
-        "rank": 47,
-        "title": "@html-in-canvas.page: Labels joined by gooey links\n\nSeven <label> circles, each with a checkbox and an amount. Ticked ones are joine…",
-        "url": "https://html-in-canvas.page/goo-labels",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/html-in-canvas.page/post/3n5qqo7cnw24v",
-        "score": 75,
-        "description": "A creative UI experiment showcasing gooey, liquid-linked HTML label elements using SVG filters.",
-        "reason": "Clever frontend canvas/SVG engineering demonstration.",
-        "tags": [
-          "webdev"
-        ],
-        "exploration": true
-      },
-      {
-        "id": "9321fefa",
-        "rank": 48,
-        "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-        "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech",
-        "source": "rss:pcgamer",
+        "id": "a926a3da",
+        "rank": 43,
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://lemmy.world/post/56314848",
+        "source": "rss:lemmy-technology",
         "discussion_url": null,
-        "score": 75,
-        "description": "A hands-on look at the Logitech G Pro X2 Superstrike featuring novel analog click technology.",
-        "reason": "Focuses on innovative input hardware engineering.",
+        "score": 78,
+        "description": "High-engagement Lemmy technology report on Singapore filing charges over illegal international transfers of Nvidia AI hardware.",
+        "reason": "Significant tech community engagement highlighting major semiconductor supply scandal news.",
         "tags": [
           "hardware",
+          "world-news",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "92b1d27f",
+        "rank": 44,
+        "title": "How to start my journey? - Lemmy",
+        "url": "https://lemmy.ml/post/57169204",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 76,
+        "description": "Inquiry on using an older PC running Arch Linux as a remote server.",
+        "reason": "Home server setup approach.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "16aca3d2",
+        "rank": 45,
+        "title": "@metasprojects.bsky.social: Two jets built in an app, flying in Nuclear Option. The Kite has one engine, the Lanner has two, and both come…",
+        "url": "https://github.com/metasprojects/OpenPlane/releases",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/metasprojects.bsky.social/post/3n5rbepqjnk26",
+        "score": 76,
+        "description": "OpenPlane open-source gamedev project featuring procedural aircraft built in an app.",
+        "reason": "Open-source gamedev project.",
+        "tags": [
           "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "19026426",
+        "rank": 46,
+        "title": "@flockawareapp.bsky.social: Overland Park: what's on the community map? Open data from OpenStreetMap and DeFlock, every pin linked to its…",
+        "url": "https://getflockaware.com",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/flockawareapp.bsky.social/post/3n5rc6ihufl2z",
+        "score": 72,
+        "description": "FlockAware community map utilizing open data from OpenStreetMap and DeFlock.",
+        "reason": "Open data map project.",
+        "tags": [
+          "open-source"
         ],
         "exploration": true
       },
       {
-        "id": "d28663e3",
-        "rank": 49,
-        "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critic…",
-        "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
+        "id": "a2cf98b5",
+        "rank": 47,
+        "title": "Casting pill trays with TPU and grout",
+        "url": "https://lemmy.world/post/56308334",
+        "source": "rss:lemmy-3dprinting",
+        "discussion_url": null,
+        "score": 72,
+        "description": "A maker designs and casts custom weekly pill trays using TPU models created in FreeCAD.",
+        "reason": "Interesting hands-on hardware and manufacturing project.",
+        "tags": [
+          "hardware",
+          "3d-printing"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "d5cbfa24",
+        "rank": 48,
+        "title": "@ Extelec Nailed it! As the most correct answer, I will send you a 3D printed prize if you would like one. It'…",
+        "url": "https://mastodon.social/@xjamesmorris/117865506495148353",
         "source": "mastodon",
         "discussion_url": null,
         "score": 70,
-        "description": "Report on the US Navy utilizing shipboard 3D printing to bypass supply chain delays.",
-        "reason": "Interesting hardware manufacturing news.",
+        "description": "A custom 3D printed gauge designed for identifying microwave rectangular waveguides.",
+        "reason": "Niche RF/microwave hardware measurement tool.",
         "tags": [
           "hardware"
         ],
         "exploration": true
       },
       {
-        "id": "8784f176",
-        "rank": 50,
-        "title": "@bstnboy.bsky.social: Prior to Dec 28th open source analysts noted there was no independent information, including photos, of Cuba o…",
-        "url": "https://bsky.app/profile/bstnboy.bsky.social/post/3n5rby5l76k22",
-        "source": "bluesky",
-        "discussion_url": null,
-        "score": 68,
-        "description": "OSINT analysis evaluating hardware costs and lack of independent evidence regarding naval drones in recent conflicts.",
-        "reason": "Open-source intelligence breakdown.",
+        "id": "15084cc0",
+        "rank": 49,
+        "title": "Making Booties for Baby — except baby is an AFARCO pick-and-place robot! To protect my mahogany tabletop from…",
+        "url": "https://salemdata.net/johnpress?p=1436",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.online/@VogueLaGalere/117866104713709903",
+        "score": 65,
+        "description": "Designing and 3D printing custom dual-material TPU/PETG feet for a pick-and-place robot.",
+        "reason": "Clever engineering integration with hardware automation.",
         "tags": [
-          "world-news"
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "c43a3d73",
+        "rank": 50,
+        "title": "3DPOD 326: Sustainable Materials with Ravi Toor, Filamentive",
+        "url": "https://3dprint.com/337853/3dpod-326-sustainable-materials-with-ravi-toor-filamentive",
+        "source": "rss:3dprint",
+        "discussion_url": null,
+        "score": 60,
+        "description": "A podcast episode discussing sustainable materials and the evolution of 3D printing filament quality over the years.",
+        "reason": "Interesting discussion for hardware and maker enthusiasts.",
+        "tags": [
+          "hardware"
         ],
         "exploration": true
       }
