@@ -1,0 +1,815 @@
+[
+  {
+    "date": "2026-12-29",
+    "items": [
+      {
+        "id": "d5180b65",
+        "rank": 1,
+        "title": "Hoard: game save backup tool released in version 2.0.0",
+        "url": "https://playingtux.com/en/articles/2026/12/hoard-v200-released",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@playingtux/117865848822477812",
+        "score": 95,
+        "description": "Hoard version 2.0.0 has been released, providing automated game save backups and syncing across devices and emulators.",
+        "reason": "Open-source utility release tailored for gaming and hardware setups.",
+        "tags": [
+          "self-hosted",
+          "gaming",
+          "opensource"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "35cba165",
+        "rank": 2,
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080837",
+        "score": 90,
+        "description": "An Anthropic engineer confirms a trojan vulnerability was introduced into Claude Desktop.",
+        "reason": "High-impact security and AI development news.",
+        "tags": [
+          "ai-local",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "28868b6b",
+        "rank": 3,
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086990",
+        "score": 90,
+        "description": "A technical deep dive into hardware hacking and reversing the Starlink user terminal.",
+        "reason": "Hands-on hardware hacking and low-level reverse engineering.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5248c063",
+        "rank": 4,
+        "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+        "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51095170",
+        "score": 90,
+        "description": "A video demonstration of breaking AES encryption using inexpensive DIY side-channel power analysis hardware.",
+        "reason": "Exceptional hands-on hardware hacking and cryptography project.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e46246ea",
+        "rank": 5,
+        "title": "From Silicon to Spectrum: Reverse Engineering DJI's Drone Security Stack [video]",
+        "url": "https://media.ccc.de/v/40c3-3212-from-silicon-to-spectrum-reverse-engineering-dji-s-drone-security-stack",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51095177",
+        "score": 90,
+        "description": "A video presentation detailing the reverse engineering of DJI's drone security architecture.",
+        "reason": "Top-tier hardware and firmware reverse engineering write-up.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f3d39543",
+        "rank": 6,
+        "title": "skitzellez/xbox-game-vault: Game Vault 0.16.1.4281",
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4281",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Game Vault 0.16.1 update for Xbox Series X|S Dev Mode and related emulators.",
+        "reason": "Matches strongly liked pattern for console dev mode and emulation tooling.",
+        "tags": [
+          "gaming",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7672d504",
+        "rank": 7,
+        "title": "Which local model actually answers better? CrawlLama has a Model Arena for A/B evaluation of live answers, wit…",
+        "url": "https://arn-c0de.de/projects/crawllama",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@arn_c0de/117864073036480461",
+        "score": 90,
+        "description": "CrawlLama introduces a Model Arena for A/B evaluation of live answers using local models with an LLM judge step.",
+        "reason": "Great open-source tool for comparing local AI models.",
+        "tags": [
+          "ai-local",
+          "opensource",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2e1fe45d",
+        "rank": 8,
+        "title": "Self-Hosted Visual Bug-Report Widget (Marker.io & Usersnap Alternative) | SnapApp",
+        "url": "https://snapapp.im/annotate/bug-report-widget",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.world/@snapapp/117866165361689001",
+        "score": 90,
+        "description": "SnapApp is a self-hosted visual bug-reporting widget that routes screenshots and annotations directly to issue trackers without third-party cloud dependencies.",
+        "reason": "Useful open-source/self-hosted developer tool alternative.",
+        "tags": [
+          "self-hosted",
+          "webdev",
+          "opensource"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "01d765f3",
+        "rank": 9,
+        "title": "Cookieless web analytics in 2026: how to add privacy-first stats to any site (and self-host it)",
+        "url": "https://dev.to/ashely_replogle/cookieless-web-analytics-in-2026-how-to-add-privacy-first-stats-to-any-site-and-self-host-it-6p6",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A comprehensive guide on implementing cookieless, privacy-first web analytics and self-hosting them.",
+        "reason": "Fantastic self-hosted privacy project guide.",
+        "tags": [
+          "self-hosted",
+          "privacy",
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "00b2e409",
+        "rank": 10,
+        "title": "Gemma 4 26B-A4B Quantization & VRAM Matrix: Q3 vs Q4 vs Q8 vs FP16 on 16GB, 24GB & 32GB GPUs",
+        "url": "https://dev.to/woojinlim530/gemma-4-26b-a4b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus-3eao",
+        "source": "rss:devto-llm",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A comprehensive VRAM and quantization performance breakdown of Gemma 4 across various GPU memory tiers.",
+        "reason": "Invaluable practical guide for local hardware and LLM optimization.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "61a019d1",
+        "rank": 11,
+        "title": "OpenSSH 10.7",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51087429",
+        "score": 85,
+        "description": "OpenSSH 10.7 has been released with new features and fixes.",
+        "reason": "Essential systems administration and Linux tooling update.",
+        "tags": [
+          "linux",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0032b466",
+        "rank": 12,
+        "title": "Check if Claude's trojan ran on your device",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093851",
+        "score": 85,
+        "description": "A utility and check procedure to determine if the Claude trojan executed on local devices.",
+        "reason": "Practical engineering and security check for developers.",
+        "tags": [
+          "linux",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a534b5eb",
+        "rank": 13,
+        "title": "The recovery of the Morris Worm's original source code, after 38 years",
+        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51095312",
+        "score": 85,
+        "description": "The recovery and historical breakdown of the original Morris Worm source code after 38 years.",
+        "reason": "Fascinating historical computer science and cybersecurity deep dive.",
+        "tags": [
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "779ae1cb",
+        "rank": 14,
+        "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+        "url": "https://noricli.dev",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51095488",
+        "score": 85,
+        "description": "A Rust-based TUI tool designed to orchestrate various AI coding agents without vendor lock-in.",
+        "reason": "Practical open-source utility for self-hosted developer workflows.",
+        "tags": [
+          "self-hosted",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "3fb1b52c",
+        "rank": 15,
+        "title": "tylerscott-scott/nodehq",
+        "url": "https://github.com/tylerscott-scott/nodehq",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "NodeHQ is a glass-styled dashboard for monitoring Tailscale devices, local AI servers, and terminals.",
+        "reason": "Excellent self-hosted homelab management tool.",
+        "tags": [
+          "self-hosted",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "805eec0d",
+        "rank": 16,
+        "title": "XxxX0MZ/XI-MOD",
+        "url": "https://github.com/XxxX0MZ/XI-MOD",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "XI-MOD is a powerful mod manager designed for GTA VI ports and general library game management.",
+        "reason": "Directly matches gaming and GTA VI interests.",
+        "tags": [
+          "gaming",
+          "gta6"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "bcc96702",
+        "rank": 17,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.76.0",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.76.0",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 85,
+        "description": "SolidCraft is an open-source parametric 3D CAD tool written in Rust with MCP AI agent integration.",
+        "reason": "Exceptional Rust project combining CAD and AI tooling.",
+        "tags": [
+          "hardware",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d1a80013",
+        "rank": 18,
+        "title": "MaxGramser/homeassistant_espscreen: Tessera 0.4.135 · firmware 0.83.0",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.135",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Tessera 0.4.135 firmware release adds console controls and flexible screen support for Home Assistant setups.",
+        "reason": "Directly targets Home Assistant and ESP hardware dashboards.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fe0b5692",
+        "rank": 19,
+        "title": "Release 2026.12.4 · home-assistant/core",
+        "url": "https://github.com/home-assistant/core/releases/tag/2026.12.4",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@huizebruin/117865828462181120",
+        "score": 85,
+        "description": "Home Assistant core 2026.12.4 release with Hue link button progress tasks and bug fixes.",
+        "reason": "Core release for Home Assistant users.",
+        "tags": [
+          "home-assistant"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d3c1a498",
+        "rank": 20,
+        "title": "Spook for Home Assistant comes to VS Code 👻 Spook 6.2 is out. Enter the address of your home, sign in, and edi…",
+        "url": "https://spook.boo/blog/home-assistant-vs-code",
+        "source": "mastodon",
+        "discussion_url": "https://fosstodon.org/@frenck/117864733370060631",
+        "score": 85,
+        "description": "Spook 6.2 brings Home Assistant integration directly into VS Code for editing configurations.",
+        "reason": "Fantastic developer workflow upgrade for Home Assistant.",
+        "tags": [
+          "home-assistant"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "dbf66c02",
+        "rank": 21,
+        "title": "261-line Python script checks your ESPHome fleet against a baseline to catch nodes silently stuck on old firmw…",
+        "url": "https://www.valtersit.com/python/esphome-firmware-version-drift-and-ota-failure-detector",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@hugovalters/117866260610829056",
+        "score": 85,
+        "description": "A Python script that audits an ESPHome node fleet against a baseline to detect failed OTAs.",
+        "reason": "Excellent practical engineering script for ESPHome fleet management.",
+        "tags": [
+          "esphome",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0203425d",
+        "rank": 22,
+        "title": "Just shipped Deskix v0.3.0: open-source fleet management for NixOS workstations (Apache-2.0) In this 30s demo:…",
+        "url": "https://github.com/deskix/deskix",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@deskix/117865459171626043",
+        "score": 85,
+        "description": "Deskix v0.3.0 released, offering open-source zero-password fleet management for NixOS workstations.",
+        "reason": "Fantastic declarative self-hosted systems administration tool.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d58dab91",
+        "rank": 23,
+        "title": "Five Holiday Projects That Show What Claude Code Plus Local",
+        "url": "https://mlhub.blog/news/five-holiday-projects-that-show-what-claude-code-p-l46fjqoh",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@mlhub/117864690195186007",
+        "score": 85,
+        "description": "A holiday project guide pairing Claude Code with local models like Ollama and LM Studio.",
+        "reason": "Hands-on local AI developer project guide.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "01ac9380",
+        "rank": 24,
+        "title": "Hackerman, the greatest hacker of 1985, is waiting for you at # 40C3 . 100% fantasy hacking, 0% real exploits.…",
+        "url": "https://events.ccc.de/congress/2026/hub/event/talk-to-hackerman-1985-then-build-your-own-ai-game-for-education-andor-fun-chatgamelab",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ulrich1000/117864628733092121",
+        "score": 85,
+        "description": "An open-source kit from 40C3 for fantasy hacking and building AI games without complex coding.",
+        "reason": "Open-source creative project.",
+        "tags": [
+          "ai-local",
+          "opensource",
+          "gamedev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "bddf8138",
+        "rank": 25,
+        "title": "Qwen4-35B-A3B: How to Get 300+ tok/s on RTX 4060 Ti 16 GB | Stellar Insights Lab",
+        "url": "https://stellar-insights.com/labs/basalt-ada-rtx4060ti-speed-benchmark",
+        "source": "mastodon",
+        "discussion_url": "https://welley.social/g/hndigest/@best/posts/pt_01maykst85efqve0s8adb134jg",
+        "score": 85,
+        "description": "A technical benchmark achieving high token throughput with a MoE model on an RTX 4060 Ti 16GB.",
+        "reason": "Hardware optimization for local LLM inference.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "54da5822",
+        "rank": 26,
+        "title": "Eolian: publish and edit your website from Claude over MCP",
+        "url": "https://eolian.app/",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@eolianoff/117865060836332801",
+        "score": 85,
+        "description": "Eolian is a headless website CMS and hosting platform that lets you publish and edit sites directly via Claude over MCP.",
+        "reason": "Innovative workflow utilizing Model Context Protocol for web management.",
+        "tags": [
+          "webdev",
+          "ai",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e829261a",
+        "rank": 27,
+        "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+        "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A high-voltage engineering project detailing how a Marx generator is fired using a laser-triggered spark gap.",
+        "reason": "Incredible hardcore hardware engineering teardown.",
+        "tags": [
+          "hardware",
+          "electronics"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "44c9f48a",
+        "rank": 28,
+        "title": "Open-Source Laser Powder Bed Fusion Machine",
+        "url": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An overview of an open-source laser powder bed fusion metal 3D printing machine project.",
+        "reason": "Fascinating open-source hardware manufacturing project.",
+        "tags": [
+          "hardware",
+          "opensource",
+          "3d-printing"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "45204f61",
+        "rank": 29,
+        "title": "Floptini: USB Floppy Controller on a Pico 2",
+        "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Floptini is an open-source USB floppy controller built on a Raspberry Pi Pico 2 to connect legacy 34-pin floppy drives as mass storage.",
+        "reason": "Brilliant microcontroller hardware interfacing project.",
+        "tags": [
+          "hardware",
+          "opensource",
+          "raspberrypi"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "77a73eaf",
+        "rank": 30,
+        "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console",
+        "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An upcoming homebrew project aims to bring PC games via Linux and Windows compatibility layers to the unreleased Nintendo Switch 2.",
+        "reason": "Exciting console homebrew and emulation project.",
+        "tags": [
+          "hardware",
+          "gaming",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c752ab06",
+        "rank": 31,
+        "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
+        "url": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+        "source": "rss:phoronix",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A Microsoft engineer optimizes the Linux kernel boot process on many-core systems with a minimal patch.",
+        "reason": "Fascinating kernel performance engineering optimization.",
+        "tags": [
+          "linux",
+          "kernel"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2a240282",
+        "rank": 32,
+        "title": "How I Built a Zero-Server-Load 2K Video Downloader with In-Browser FFmpeg & iOS Codec Detection",
+        "url": "https://dev.to/crypto_dinelka/how-i-built-a-zero-server-load-2k-video-downloader-with-in-browser-ffmpeg-ios-codec-detection-2233",
+        "source": "rss:devto-webdev",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A technical write-up on building a zero-server-load video downloader utilizing in-browser FFmpeg and WebCodecs.",
+        "reason": "Clever client-side browser engineering project.",
+        "tags": [
+          "webdev",
+          "javascript"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d3391904",
+        "rank": 33,
+        "title": "Rsync for your home server: dry-run, trailing slash and --delete",
+        "url": "https://dev.to/max_homelab/rsync-for-your-home-server-dry-run-trailing-slash-and-delete-dja",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A practical guide on using rsync efficiently with dry-runs, trailing slashes, and delete flags for home servers.",
+        "reason": "Excellent practical sysadmin write-up for self-hosters.",
+        "tags": [
+          "self-hosted",
+          "linux",
+          "backup"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1f815a41",
+        "rank": 34,
+        "title": "Open-source Trello alternatives: WeKan, Kan and Paca compared",
+        "url": "https://dev.to/ididmyown/open-source-trello-alternatives-wekan-kan-and-paca-compared-29n8",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A comparison of open-source, self-hosted Trello alternatives like WeKan and Kan for project tracking.",
+        "reason": "Great self-hosted alternative software roundup.",
+        "tags": [
+          "self-hosted",
+          "opensource"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "59ec44bd",
+        "rank": 35,
+        "title": "Why Coding Agents Skip Repo Rules Even When Tests Pass: Testing a 9-Line Root Index Across 3 Providers and 6 Models",
+        "url": "https://dev.to/sagasa/why-coding-agents-skip-repo-rules-even-when-tests-pass-testing-a-9-line-root-index-across-3-3edm",
+        "source": "rss:devto-llm",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An empirical test investigating why coding agents skip repository-specific rules during multi-stage tasks across models.",
+        "reason": "Deep technical evaluation of AI coding agent reliability.",
+        "tags": [
+          "ai-local",
+          "programming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4c2f55ff",
+        "rank": 36,
+        "title": "Preventing Rogue Agent Actions: Lessons from My agent scored all 10 jobs, then submit",
+        "url": "https://dev.to/carlos_eduardoagentgate_/preventing-rogue-agent-actions-lessons-from-my-agent-scored-all-10-jobs-then-submit-4l9l",
+        "source": "rss:devto-llm",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An architectural write-up on preventing rogue agent behaviors by introducing human-in-the-loop checkpoints before destructive tool execution.",
+        "reason": "Practical hands-on AI workflow engineering pattern.",
+        "tags": [
+          "ai-local",
+          "architecture"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e2b35d6b",
+        "rank": 37,
+        "title": "Ansible Galaxy Shut Down After Compromise",
+        "url": "https://lemmy.world/post/56334586",
+        "source": "rss:lemmy-selfhosted",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Ansible Galaxy has been shut down following a security compromise.",
+        "reason": "Critical infrastructure news for self-hosters and automation engineers.",
+        "tags": [
+          "self-hosted",
+          "linux",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f5eefd52",
+        "rank": 38,
+        "title": "Infrastructure as Code for the home lab",
+        "url": "https://lemmy.world/post/56328725",
+        "source": "rss:lemmy-selfhosted",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Practical guide and community discussion on implementing Infrastructure as Code for home lab environments.",
+        "reason": "Core self-hosted engineering interest.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ff621046",
+        "rank": 39,
+        "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+        "url": "https://lemmy.world/post/56300020",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Mistral security disclosure reveals an unauthorized third party accessed Vibe sandboxes, potentially exposing source code and session histories.",
+        "reason": "Critical AI platform security breach alert.",
+        "tags": [
+          "ai-local",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "37875950",
+        "rank": 40,
+        "title": "Linux man-pages are no longer maintained due to lack of funding",
+        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093501",
+        "score": 80,
+        "description": "Linux core man-pages face a lack of maintenance due to funding shortages.",
+        "reason": "Critical concern for the Linux ecosystem and open source.",
+        "tags": [
+          "linux",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5b0c9ef2",
+        "rank": 41,
+        "title": "Major breach of Ansible's official registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51090466",
+        "score": 80,
+        "description": "A major security breach reported on Ansible's official registry.",
+        "reason": "Directly impacts self-hosted infrastructure and automation security.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0e554cc8",
+        "rank": 42,
+        "title": "FastAPI now supports MCP (powered by FastMCP)",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086720",
+        "score": 80,
+        "description": "FastAPI adds native support for the Model Context Protocol (MCP) powered by FastMCP.",
+        "reason": "Highly practical update for Python web developers and AI tool builders.",
+        "tags": [
+          "webdev",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "faf2b867",
+        "rank": 43,
+        "title": "Beyond the Git bottleneck: scaling Git on any server",
+        "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093845",
+        "score": 80,
+        "description": "Strategies and architecture for scaling Git server instances beyond standard bottlenecks.",
+        "reason": "Practical engineering write-up for self-hosted developer infrastructure.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1a2eaa6f",
+        "rank": 44,
+        "title": "Ask HN: What does your local LLM setup look like?",
+        "url": "https://news.ycombinator.com/item?id=51081027",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51081027",
+        "score": 80,
+        "description": "An Ask HN thread collecting community setups for local large language models.",
+        "reason": "Great resource for local AI hardware and software configurations.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f041cc3d",
+        "rank": 45,
+        "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/anycua/kalino",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093831",
+        "score": 80,
+        "description": "Kalino is a lightweight 10MB open-source alternative to proprietary enterprise observability tools.",
+        "reason": "Great lightweight self-hosted utility release.",
+        "tags": [
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "09821482",
+        "rank": 46,
+        "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+        "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 75,
+        "description": "A video teardown and analysis examining the everyday software environments used by North Korean IT workers.",
+        "reason": "Unique technical exploration of niche software stacks.",
+        "tags": [
+          "self-hosted",
+          "security"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "e1c75c5b",
+        "rank": 47,
+        "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+        "url": "https://yacht-simulator.up.railway.app",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093827",
+        "score": 70,
+        "description": "A Show HN project combining theory and 3D simulations for yacht crewing and skippering.",
+        "reason": "Neat interactive simulation software project.",
+        "tags": [
+          "webdev",
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "8f7e0ee9",
+        "rank": 48,
+        "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
+        "url": "https://liljedue.dk/blog/maximum-subarray-sum-2",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 70,
+        "description": "A deep algorithmic dive into optimizing parallel maximum subarray sum computations.",
+        "reason": "Strong computer science optimization write-up.",
+        "tags": [
+          "programming",
+          "general-tech"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "d9e63a49",
+        "rank": 49,
+        "title": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems",
+        "url": "https://kuanyui.github.io/qkiss",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51089699",
+        "score": 65,
+        "description": "A project enabling 1990s KiSS digital paper doll formats to run on modern systems.",
+        "reason": "Fun retro software preservation project.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "76cf9b60",
+        "rank": 50,
+        "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 60,
+        "description": "A discussion on security findings regarding RSA keys in specific passport-issuing certificates.",
+        "reason": "Cryptographic security analysis.",
+        "tags": [
+          "security",
+          "general-tech"
+        ],
+        "exploration": true
+      }
+    ]
+  }
+]

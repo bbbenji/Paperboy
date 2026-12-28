@@ -1,0 +1,17 @@
+{
+  "collapsed_dupes": 10,
+  "dropped_muted": 0,
+  "dropped_stale": 639,
+  "errors": {},
+  "kept_fresh": 334,
+  "sources": {
+    "bluesky": 0,
+    "github": 42,
+    "github_starred": 92,
+    "hacker_news": 48,
+    "mastodon": 128,
+    "rss": 696,
+    "x": 0
+  },
+  "updated_at": "2026-12-28T23:24:05Z"
+}
