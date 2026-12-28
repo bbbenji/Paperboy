@@ -1,0 +1,86 @@
+name: Paperboy Instant Feedback
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: paperboy-daily-digest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    if: >-
+      contains(github.event.issue.labels.*.name, vars.FEEDBACK_LABEL || 'paperboy-feedback') &&
+      github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Load state from paperboy-state branch
+        run: |
+          if git rev-parse --verify origin/paperboy-state >/dev/null 2>&1; then
+            git checkout origin/paperboy-state -- data/ 2>/dev/null || true
+            git reset HEAD data/ >/dev/null 2>&1 || true
+          else
+            echo "No paperboy-state branch yet."
+          fi
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Paperboy
+        run: pip install .
+
+      - name: Ingest feedback
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          FEEDBACK_LABEL: ${{ vars.FEEDBACK_LABEL }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_FALLBACK_MODELS: ${{ vars.LLM_FALLBACK_MODELS }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_TEMPERATURE: ${{ vars.LLM_TEMPERATURE }}
+        run: paperboy --feedback-only
+
+      - name: Push updated state to paperboy-state branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          cp -r data/ /tmp/pb-data
+          rm -rf data/
+          git checkout -- data/ 2>/dev/null || true
+
+          if git rev-parse --verify origin/paperboy-state >/dev/null 2>&1; then
+            git checkout paperboy-state
+          else
+            git checkout --orphan paperboy-state
+            git rm -rf . 2>/dev/null || true
+          fi
+
+          rm -rf data
+          mkdir -p data
+          cp -r /tmp/pb-data/* data/ 2>/dev/null || true
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No feedback state changes to push."
+          else
+            git commit -m "chore: ingest Paperboy feedback (#${{ github.event.issue.number }})"
+            git push origin paperboy-state
+          fi
+          git checkout master

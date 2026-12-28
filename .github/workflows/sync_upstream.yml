@@ -1,0 +1,53 @@
+name: Sync Fork With Upstream
+
+on:
+  schedule:
+    # Weekly on Sundays at 03:00 UTC
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    if: github.event.repository.fork == true
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout fork
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check upstream changes
+        id: check
+        env:
+          UPSTREAM_REPO: ${{ vars.UPSTREAM_REPO || 'bbbenji/Paperboy' }}
+        run: |
+          git remote add upstream "https://github.com/${UPSTREAM_REPO}.git"
+          git fetch upstream master
+          BEHIND="$(git rev-list --count HEAD..upstream/master)"
+          echo "Commits behind upstream/master: $BEHIND"
+          echo "behind=$BEHIND" >> "$GITHUB_OUTPUT"
+
+      - name: Open sync pull request
+        if: steps.check.outputs.behind != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="chore/sync-upstream-$(date +%Y%m%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          if git merge --no-edit upstream/master; then
+            git push origin "$BRANCH"
+            gh pr create \
+              --title "chore: sync with upstream master" \
+              --body "Automated weekly sync from upstream. Personal state lives on \`paperboy-state\`, so merging keeps your data intact." \
+              --base master \
+              --head "$BRANCH" || true
+          else
+            echo "::warning::Merge conflict while syncing upstream/master; resolve manually."
+            git merge --abort || true
+          fi

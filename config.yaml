@@ -1,0 +1,159 @@
+# Paperboy starter configuration.
+# All settings below can be overridden via GitHub Repository Variables/Secrets
+# so forks can rebase cleanly without modifying this file. See README.md.
+
+timezone: "UTC"
+
+digest:
+  min_items: 30
+  max_items: 50
+  exploration_ratio: 0.10
+  seen_retention_days: 45
+  max_age_hours: 24
+  view: "balanced" # compact | balanced | detailed
+
+issues:
+  label: "paperboy-digest"
+  feedback_label: "paperboy-feedback"
+  create_daily_issue: false
+  lookback_days: 14
+  auto_close_after_days: 7
+
+llm:
+  model: "gemini-3.5-flash-lite"
+  fallback_models:
+    - "gemini-3.5-flash"
+    - "gemini-3.8-flash"
+    - "gemini-2.5-flash-preview-05-20"
+  max_candidates_per_batch: 120
+  temperature: 0.2
+
+notifications:
+  ntfy_url: "https://ntfy.sh"
+  ntfy_topic: null
+
+topics:
+  - webdev
+  - open-source
+  - ai
+  - self-hosted
+  - linux
+  - world-news
+  - fpv-drones
+  - rc-cars
+  - gaming
+  - jailbreak
+  - pets
+  - chery-tiggo
+
+sources:
+  hacker_news:
+    enabled: true
+    front_page_limit: 30
+    lookback_hours: 24
+    per_query_limit: 15
+    queries:
+      - "open source"
+      - "webdev"
+      - "self-hosted"
+      - "local llm"
+      - "fpv drone"
+      - "jailbreak"
+      - "android root"
+  github:
+    enabled: true
+    lookback_days: 1
+    min_stars: 2
+    per_query_limit: 20
+    queries:
+      - "topic:webdev"
+      - "topic:self-hosted"
+      - "topic:open-source"
+      - "topic:fpv"
+      - "topic:betaflight"
+      - "topic:jailbreak"
+  github_starred:
+    enabled: true
+    username: null # defaults to repo owner
+    max_repos: 40
+  mastodon:
+    enabled: true
+    instance_url: "https://mastodon.social"
+    per_tag_limit: 15
+    languages:
+      - en
+    hashtags:
+      - webdev
+      - selfhosted
+      - linux
+      - opensource
+      - fpv
+      - fpvdrone
+      - staffordshirebullterrier
+      - staffy
+  reddit:
+    enabled: false # requires official Reddit OAuth credentials
+    user_agent: "paperboy-curator/0.1 (personal GitHub Actions digest)"
+    per_subreddit_limit: 25
+    subreddits:
+      - programming
+      - selfhosted
+      - webdev
+      - fpv
+      - Multicopter
+      - rccars
+      - StaffordBullTerriers
+      - jailbreak
+      - XboxSeriesX
+      - PS5
+      - androidroot
+  x:
+    enabled: false # requires X API Bearer token (Basic tier or higher)
+    per_query_limit: 20
+    per_user_limit: 10
+    queries: []
+    usernames: []
+  bluesky:
+    enabled: true # zero auth — public AT Protocol API
+    per_query_limit: 20
+    per_handle_limit: 10
+    queries:
+      - "open source"
+      - "self-hosted"
+      - "webdev"
+    handles: []
+  rss:
+    enabled: true
+    user_agent: "paperboy-curator/0.1 (personal GitHub Actions digest)"
+    per_feed_limit: 20
+    feeds:
+      - name: "ars-technica"
+        url: "https://feeds.arstechnica.com/arstechnica/index"
+        tags: ["tech", "world-news"]
+      - name: "the-verge"
+        url: "https://www.theverge.com/rss/index.xml"
+        tags: ["tech"]
+      - name: "bbc-world"
+        url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+        tags: ["world-news"]
+      - name: "lobsters"
+        url: "https://lobste.rs/rss"
+        tags: ["tech", "webdev"]
+      - name: "simonwillison"
+        url: "https://simonwillison.net/atom/everything/"
+        tags: ["ai", "webdev"]
+      - name: "huggingface-blog"
+        url: "https://huggingface.co/blog/feed.xml"
+        tags: ["ai"]
+      - name: "selfh-st"
+        url: "https://selfh.st/rss/"
+        tags: ["self-hosted"]
+      - name: "devto-webdev"
+        url: "https://dev.to/feed/tag/webdev"
+        tags: ["webdev"]
+      - name: "oscarliang-fpv"
+        url: "https://oscarliang.com/feed/"
+        tags: ["fpv-drones"]
+      - name: "devto-gamedev"
+        url: "https://dev.to/feed/tag/gamedev"
+        tags: ["gaming"]

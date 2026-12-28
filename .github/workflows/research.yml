@@ -1,0 +1,49 @@
+name: Paperboy Research Assistant
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: paperboy-research-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  research:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'paperboy-research') &&
+      github.event.issue.user.login == github.repository_owner &&
+      (github.event.action == 'opened' || github.event.label.name == 'paperboy-research')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Paperboy
+        run: pip install .
+
+      - name: Run research assistant
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_FALLBACK_MODELS: ${{ vars.LLM_FALLBACK_MODELS }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_TEMPERATURE: ${{ vars.LLM_TEMPERATURE }}
+          PAPERBOY_RESEARCH_TITLE: ${{ github.event.issue.title }}
+          PAPERBOY_RESEARCH_BODY: ${{ github.event.issue.body }}
+        run: paperboy --research-issue "${{ github.event.issue.number }}"

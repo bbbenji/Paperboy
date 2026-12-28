@@ -1,0 +1,83 @@
+name: Paperboy Pages Deploy
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "src/paperboy/pages.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: paperboy-pages-deploy
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      has_site: ${{ steps.site_check.outputs.has_site }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Load digest state from paperboy-state branch
+        run: |
+          if git rev-parse --verify origin/paperboy-state >/dev/null 2>&1; then
+            for f in data/digests.json data/health.json data/saved.json; do
+              git checkout origin/paperboy-state -- "$f" 2>/dev/null || true
+              git reset HEAD "$f" >/dev/null 2>&1 || true
+            done
+          else
+            echo "No paperboy-state branch yet; nothing to deploy."
+          fi
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Paperboy
+        run: pip install .
+
+      - name: Rebuild Pages site
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          DIGEST_VIEW: ${{ vars.DIGEST_VIEW }}
+          FEEDBACK_LABEL: ${{ vars.FEEDBACK_LABEL }}
+          WEATHER_CITY: ${{ vars.WEATHER_CITY }}
+        run: paperboy --pages-only
+
+      - name: Check built Pages site
+        id: site_check
+        run: |
+          if [ -f site/index.html ]; then
+            echo "has_site=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_site=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload Pages artifact
+        if: steps.site_check.outputs.has_site == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.has_site == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages reader
+        id: deployment
+        uses: actions/deploy-pages@v4

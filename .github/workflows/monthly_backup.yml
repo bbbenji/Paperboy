@@ -1,0 +1,44 @@
+name: Paperboy Monthly Backup
+
+on:
+  schedule:
+    # 1st of every month at 03:00 UTC
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Export state snapshot and create release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! git rev-parse --verify origin/paperboy-state >/dev/null 2>&1; then
+            echo "No paperboy-state branch yet; nothing to back up."
+            exit 0
+          fi
+          git checkout origin/paperboy-state -- data/ digests/ 2>/dev/null || true
+          TAG="backup-$(date +%Y-%m)"
+          ARCHIVE="paperboy-${TAG}.tar.gz"
+          tar -czf "$ARCHIVE" \
+            $( [ -d digests ] && echo digests ) \
+            $( [ -f data/taste.md ] && echo data/taste.md ) \
+            $( [ -f data/saved.json ] && echo data/saved.json ) \
+            $( [ -f data/mutes.json ] && echo data/mutes.json )
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ARCHIVE" --clobber
+          else
+            gh release create "$TAG" "$ARCHIVE" \
+              --title "Paperboy Backup ($TAG)" \
+              --notes "Monthly snapshot of digests, taste profile, saved bookmarks, and mutes from \`paperboy-state\`." \
+              --latest=false
+          fi

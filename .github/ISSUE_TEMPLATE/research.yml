@@ -1,0 +1,22 @@
+name: Research URL
+description: Ask Paperboy's LLM assistant to summarize and research any URL.
+title: "Research: "
+labels: ["paperboy-research"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Article, blog post, or GitHub repository URL to research.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions (optional)
+      description: Specific things you want the summary to answer.
+      value: |
+        1. How does it work, and what problem does it solve?
+        2. What are the main alternatives and trade-offs?
+        3. Is it worth trying or tracking?

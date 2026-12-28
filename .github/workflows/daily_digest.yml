@@ -1,0 +1,226 @@
+name: Paperboy Daily Digest
+
+on:
+  schedule:
+    # 06:00 CEST (summer, UTC+2) and 06:00 CET (winter, UTC+1)
+    - cron: "0 4 * * *"
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Regenerate today's digest even if it already exists"
+        required: false
+        type: boolean
+        default: false
+      weekly:
+        description: "Generate weekly recap digest now"
+        required: false
+        type: boolean
+        default: false
+      check_only:
+        description: "Run paperboy --check diagnostics without modifying state"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: paperboy-daily-digest
+  cancel-in-progress: false
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    outputs:
+      has_site: ${{ steps.site_check.outputs.has_site }}
+    steps:
+      - name: Check Europe/Warsaw 06:00 window
+        id: tz_guard
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          HOUR="$(TZ=Europe/Warsaw date +%H)"
+          echo "Current Europe/Warsaw hour: $HOUR"
+          if [ "$HOUR" = "06" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.tz_guard.outputs.run == 'true'
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Load state from paperboy-state branch
+        if: steps.tz_guard.outputs.run == 'true'
+        run: |
+          if git rev-parse --verify origin/paperboy-state >/dev/null 2>&1; then
+            echo "Loading state from paperboy-state branch..."
+            git checkout origin/paperboy-state -- data/ digests/ 2>/dev/null || true
+            git reset HEAD data/ digests/ >/dev/null 2>&1 || true
+          else
+            echo "No paperboy-state branch yet — first run will create it."
+          fi
+
+      - name: Set up Python 3.12
+        if: steps.tz_guard.outputs.run == 'true'
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install Paperboy
+        if: steps.tz_guard.outputs.run == 'true'
+        run: pip install .
+
+      - name: Run Paperboy
+        if: steps.tz_guard.outputs.run == 'true'
+        env:
+          # LLM secrets (set any one; provider auto-detects or use LLM_PROVIDER)
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          # GitHub, optional Reddit, and optional ntfy secrets
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_FEED_URL: ${{ secrets.REDDIT_FEED_URL }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          # Optional repository variables (configure without editing config.yaml)
+          PAPERBOY_TIMEZONE: ${{ vars.PAPERBOY_TIMEZONE }}
+          PAPERBOY_TOPICS: ${{ vars.PAPERBOY_TOPICS }}
+          PAPERBOY_TASTE: ${{ vars.PAPERBOY_TASTE }}
+          PAPERBOY_MUTED_DOMAINS: ${{ vars.PAPERBOY_MUTED_DOMAINS }}
+          PAPERBOY_MUTED_SOURCES: ${{ vars.PAPERBOY_MUTED_SOURCES }}
+          DIGEST_VIEW: ${{ vars.DIGEST_VIEW }}
+          DIGEST_MIN_ITEMS: ${{ vars.DIGEST_MIN_ITEMS }}
+          DIGEST_MAX_ITEMS: ${{ vars.DIGEST_MAX_ITEMS }}
+          DIGEST_MAX_AGE_HOURS: ${{ vars.DIGEST_MAX_AGE_HOURS }}
+          DIGEST_EXPLORATION_RATIO: ${{ vars.DIGEST_EXPLORATION_RATIO }}
+          DIGEST_SEEN_RETENTION_DAYS: ${{ vars.DIGEST_SEEN_RETENTION_DAYS }}
+          WEEKLY_RECAP_ENABLED: ${{ vars.WEEKLY_RECAP_ENABLED }}
+          CREATE_DAILY_ISSUE: ${{ vars.CREATE_DAILY_ISSUE }}
+          ISSUE_LABEL: ${{ vars.ISSUE_LABEL }}
+          FEEDBACK_LABEL: ${{ vars.FEEDBACK_LABEL }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_FALLBACK_MODELS: ${{ vars.LLM_FALLBACK_MODELS }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_TEMPERATURE: ${{ vars.LLM_TEMPERATURE }}
+          NTFY_URL: ${{ vars.NTFY_URL }}
+          NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
+          HN_ENABLED: ${{ vars.HN_ENABLED }}
+          HN_QUERIES: ${{ vars.HN_QUERIES }}
+          GH_SOURCE_ENABLED: ${{ vars.GH_SOURCE_ENABLED }}
+          GH_QUERIES: ${{ vars.GH_QUERIES }}
+          GH_STARRED_ENABLED: ${{ vars.GH_STARRED_ENABLED }}
+          GH_STARRED_USERNAME: ${{ vars.GH_STARRED_USERNAME }}
+          GH_STARRED_MAX_REPOS: ${{ vars.GH_STARRED_MAX_REPOS }}
+          MASTODON_ENABLED: ${{ vars.MASTODON_ENABLED }}
+          MASTODON_INSTANCE_URL: ${{ vars.MASTODON_INSTANCE_URL }}
+          MASTODON_HASHTAGS: ${{ vars.MASTODON_HASHTAGS }}
+          MASTODON_LANGUAGES: ${{ vars.MASTODON_LANGUAGES }}
+          REDDIT_ENABLED: ${{ vars.REDDIT_ENABLED }}
+          REDDIT_SUBREDDITS: ${{ vars.REDDIT_SUBREDDITS }}
+          RSS_ENABLED: ${{ vars.RSS_ENABLED }}
+          RSS_FEEDS_JSON: ${{ vars.RSS_FEEDS_JSON }}
+          X_ENABLED: ${{ vars.X_ENABLED }}
+          X_QUERIES: ${{ vars.X_QUERIES }}
+          X_USERNAMES: ${{ vars.X_USERNAMES }}
+          BLUESKY_ENABLED: ${{ vars.BLUESKY_ENABLED }}
+          BLUESKY_QUERIES: ${{ vars.BLUESKY_QUERIES }}
+          BLUESKY_HANDLES: ${{ vars.BLUESKY_HANDLES }}
+          OPML_URL: ${{ vars.OPML_URL }}
+          YOUTUBE_CHANNEL_IDS: ${{ vars.YOUTUBE_CHANNEL_IDS }}
+          TELEGRAM_CHANNELS: ${{ vars.TELEGRAM_CHANNELS }}
+          WEATHER_CITY: ${{ vars.WEATHER_CITY }}
+        run: |
+          if [ "${{ inputs.check_only }}" = "true" ]; then
+            paperboy --check
+            exit 0
+          fi
+          FLAGS=""
+          if [ "${{ inputs.force }}" = "true" ]; then
+            FLAGS="$FLAGS --force"
+          fi
+          if [ "${{ inputs.weekly }}" = "true" ]; then
+            FLAGS="$FLAGS --weekly"
+          fi
+          paperboy $FLAGS
+
+      - name: Push state and digests to paperboy-state branch
+        if: steps.tz_guard.outputs.run == 'true' && inputs.check_only != true
+        run: |
+          # Everything personal (data/ + digests/) goes to paperboy-state.
+          # Master stays clean for forks.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          cp -r data/ /tmp/pb-data
+          cp -r digests/ /tmp/pb-digests 2>/dev/null || mkdir -p /tmp/pb-digests
+
+          # Clean untracked pipeline output so branch switch doesn't conflict
+          rm -rf data/ digests/
+          git checkout -- data/ digests/ 2>/dev/null || true
+
+          if git rev-parse --verify origin/paperboy-state >/dev/null 2>&1; then
+            git checkout paperboy-state
+          else
+            git checkout --orphan paperboy-state
+            git rm -rf . 2>/dev/null || true
+          fi
+
+          # Overlay fresh pipeline output
+          rm -rf data digests
+          mkdir -p data digests
+          cp -r /tmp/pb-data/* data/ 2>/dev/null || true
+          cp -r /tmp/pb-digests/* digests/ 2>/dev/null || true
+          git add data/ digests/
+          if git diff --cached --quiet; then
+            echo "No changes to push."
+          else
+            git commit -m "chore: daily Paperboy digest ($(TZ=Europe/Warsaw date +%Y-%m-%d))"
+            git push origin paperboy-state
+          fi
+          git checkout master
+
+      - name: Check built Pages site
+        id: site_check
+        if: steps.tz_guard.outputs.run == 'true' && inputs.check_only != true
+        run: |
+          if [ -f site/index.html ]; then
+            echo "has_site=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_site=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload Pages artifact
+        if: steps.site_check.outputs.has_site == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: curate
+    if: needs.curate.outputs.has_site == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages reader
+        id: deployment
+        uses: actions/deploy-pages@v5
