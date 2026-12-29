@@ -3,792 +3,770 @@
     "date": "2026-12-29",
     "items": [
       {
-        "id": "be6a9f48",
+        "id": "846a63be",
         "rank": 1,
-        "title": "Linux on the PlayStation 5 gets a big firmware support boost with PS5 Linux Loader 2.6",
-        "url": "https://www.gamingonlinux.com/2026/12/linux-on-the-playstation-5-gets-a-big-firmware-support-boost-with-ps5-linux-loader-2-6",
-        "source": "rss:gamingonlinux",
+        "title": "Zero-Server Browser Extensions: Pure-JS OpenXML (.xlsx) & Offline Ed25519 Licensing Without Dependencies",
+        "url": "https://dev.to/yegen0000/zero-server-browser-extensions-pure-js-openxml-xlsx-offline-ed25519-licensing-without-7ni",
+        "source": "rss:devto-webdev",
         "discussion_url": null,
-        "score": 92,
-        "description": "Release of PS5 Linux Loader 2.6 bringing major firmware support updates for running Linux on the PlayStation 5.",
-        "reason": "Must-read console hacking, firmware modding, and Linux project release.",
+        "score": 90,
+        "description": "A technical guide on building zero-server browser extensions that handle OpenXML Excel exports and offline Ed25519 licensing.",
+        "reason": "Top-tier practical engineering guide with working code and architecture insights.",
         "tags": [
-          "linux",
-          "gaming",
+          "webdev",
           "hardware"
         ],
         "exploration": false
       },
       {
-        "id": "01f34ee6",
+        "id": "04e39949",
         "rank": 2,
-        "title": "I built 12 browser-local dev tools instead of another SaaS — here's the trade-off",
-        "url": "https://dev.to/zhai2378/i-built-12-browser-local-dev-tools-instead-of-another-saas-heres-the-trade-off-352l",
+        "title": "@deployedbyai.bsky.social: An open-source full-duplex speech-to-speech model for Chinese and English, with a 7.9B mixture-of-experts Thin…",
+        "url": "https://deployedbyai.com/log/5aee6f6e3d32/llada3-0-live?k=br",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/deployedbyai.bsky.social/post/3mrniq7c4i3in",
+        "score": 85,
+        "description": "Release of an open-source full-duplex speech-to-speech model featuring a mixture-of-experts architecture.",
+        "reason": "High-value open-source AI release matching core interests.",
+        "tags": [
+          "ai-local",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "118c7151",
+        "rank": 3,
+        "title": "Modelling a B2B laundry plant in plain JS: 3 tracks, machine utilisation, gas/water/detergent cost and route payback",
+        "url": "https://dev.to/dampoostudio/modelling-a-b2b-laundry-plant-in-plain-js-3-tracks-machine-utilisation-gaswaterdetergent-cost-5c0p",
         "source": "rss:devto-webdev",
         "discussion_url": null,
         "score": 85,
-        "description": "Developer builds 12 browser-local developer utilities to avoid pasting work data into random third-party SaaS websites.",
-        "reason": "Practical engineering and useful browser-local tools fitting webdev interests.",
+        "description": "A practical engineering write-up modelling a B2B commercial laundry plant in plain JavaScript, tracking machine utilization and costs.",
+        "reason": "Excellent hands-on engineering project and business logic simulation write-up.",
         "tags": [
-          "webdev",
-          "tools",
-          "privacy"
+          "webdev"
         ],
         "exploration": false
       },
       {
-        "id": "8ded9ddb",
-        "rank": 3,
-        "title": "kyoruxhq/kyorux",
-        "url": "https://github.com/kyoruxhq/kyorux",
-        "source": "github",
+        "id": "648bd697",
+        "rank": 4,
+        "title": "The Math Behind Prediction Market Position Sizing (Fractional Kelly) & Offline FIFO P&L Accounting",
+        "url": "https://dev.to/yegen0000/the-math-behind-prediction-market-position-sizing-fractional-kelly-offline-fifo-pl-accounting-268h",
+        "source": "rss:devto-webdev",
         "discussion_url": null,
-        "score": 82,
-        "description": "Kyorux 2.0 beta implements a Kong Gateway OSS configuration running on a Rust engine via Pingora.",
-        "reason": "Strong infrastructure tooling in Rust aligning with backend/self-hosted interests.",
+        "score": 85,
+        "description": "A technical deep dive into position sizing math using Fractional Kelly and offline FIFO P&L accounting for prediction markets.",
+        "reason": "Advanced engineering and financial math breakdown for developers.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "657cf2ea",
+        "rank": 5,
+        "title": "Modeling a Non-Linear Anime Watch Order as Constraints, Not a List (Monogatari Case Study)",
+        "url": "https://dev.to/otakuapex/modeling-a-non-linear-anime-watch-order-as-constraints-not-a-list-monogatari-case-study-41ei",
+        "source": "rss:devto-webdev",
+        "discussion_url": null,
+        "score": 80,
+        "description": "A case study modeling a non-linear anime watch order (Monogatari) using computational constraints rather than a static list.",
+        "reason": "Fascinating algorithmic data-modeling write-up for webdevs.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ec5483c9",
+        "rank": 6,
+        "title": "Pacing bulk WhatsApp sends so numbers don't get banned – what I learned building a sender",
+        "url": "https://dev.to/priyank_d/pacing-bulk-whatsapp-sends-so-numbers-dont-get-banned-what-i-learned-building-a-sender-1j70",
+        "source": "rss:devto-webdev",
+        "discussion_url": null,
+        "score": 80,
+        "description": "Lessons learned building a browser-based bulk WhatsApp sender and pacing messages to avoid account bans.",
+        "reason": "Pragmatic full-stack engineering write-up with rate-limiting strategies.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8ce7d417",
+        "rank": 7,
+        "title": "Progress in the slow removal of high memory",
+        "url": "https://lwn.net/Articles/1111617",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51096046",
+        "score": 75,
+        "description": "Discussion on Hacker News detailing ongoing progress in memory cleanup and management.",
+        "reason": "Aligns with Linux and general technical interest.",
+        "tags": [
+          "linux",
+          "tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a119dbc2",
+        "rank": 8,
+        "title": "Another credential leak headline, another week of trusting someone else's cloud. Seeing the news about yet ano…",
+        "url": "https://mastodon.social/@airanthiskhai/117868896134538952",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 75,
+        "description": "A developer discusses moving their local dev stack to WebAssembly in response to cloud credential leaks.",
+        "reason": "Strong web development and privacy-focused engineering perspective.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "71c802d0",
+        "rank": 9,
+        "title": "AI Design System Generator: 3 Tools, 3 Different Token Files",
+        "url": "https://dev.to/usman_basheers/ai-design-system-generator-3-tools-3-different-token-files-2nfp",
+        "source": "rss:devto-webdev",
+        "discussion_url": null,
+        "score": 75,
+        "description": "An evaluation of three AI design system generators comparing the distinct token files they produce for the same app.",
+        "reason": "Practical review of AI design tools and token architecture.",
+        "tags": [
+          "webdev",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "733711bd",
+        "rank": 10,
+        "title": "How to start my journey?",
+        "url": "https://lemmy.world/post/56327905",
+        "source": "rss:lemmy-selfhosted",
+        "discussion_url": null,
+        "score": 75,
+        "description": "A beginner asking for guidance on setting up an older PC as a remote self-hosted server.",
+        "reason": "Fits self-hosted and home server interests.",
         "tags": [
           "self-hosted",
-          "webdev"
+          "linux"
         ],
         "exploration": false
       },
       {
-        "id": "c9fe8f88",
-        "rank": 4,
-        "title": "How I Built a Multilingual Voice RAG Study Assistant (Notegoo) on ₹0 Free-Tier Infrastructure",
-        "url": "https://dev.to/arya_kansara/how-i-built-a-multilingual-voice-rag-study-assistant-notegoo-on-0-free-tier-infrastructure-3oo2",
-        "source": "rss:devto-llm",
-        "discussion_url": null,
-        "score": 82,
-        "description": "Building a multilingual voice RAG study assistant on zero-cost free-tier infrastructure.",
-        "reason": "Hands-on local AI and RAG architecture project.",
-        "tags": [
-          "ai-local",
-          "rag",
-          "python"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "0b55a550",
-        "rank": 5,
-        "title": "Building a Small Polyomino Puzzle with WebGL and Bitmasks",
-        "url": "https://dev.to/catominonotes/building-a-small-polyomino-puzzle-with-webgl-and-bitmasks-n8f",
-        "source": "rss:devto-webdev",
-        "discussion_url": null,
-        "score": 80,
-        "description": "Technical write-up detailing how to build a small 4x4 polyomino packing puzzle game using WebGL and bitmasks.",
-        "reason": "Hands-on browser game development and algorithms write-up.",
-        "tags": [
-          "webdev",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "80aed76d",
-        "rank": 6,
-        "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
-        "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
-        "source": "rss:ign-all",
-        "discussion_url": null,
-        "score": 80,
-        "description": "Actor George Anthony Richardson sues Rockstar Games, alleging his likeness was used without authorization for a GTA 6 character.",
-        "reason": "Direct GTA 6 news and legal developments.",
-        "tags": [
-          "gta6",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "fc2aaf58",
-        "rank": 7,
-        "title": "@feed.igeek.gamer-geek-news.com.ap.brid.gy: 📰 **Open source Infinity Engine remake GemRB 0.9.6 brings faster, smarter pathfinding**\n\nGemRB 0.9.6 has relea…",
-        "url": "https://igeek.gamer-geek-news.com/@feed/statuses/01MB0HE2N47NACD0BHC47Q6KGZ",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/feed.igeek.gamer-geek-news.com.ap.brid.gy/post/3n5sd347xqhb2",
-        "score": 75,
-        "description": "Release announcement for GemRB 0.9.6, an open-source Infinity Engine remake bringing faster and smarter pathfinding to classic RPGs.",
-        "reason": "Open-source engine project update fitting open-source and gaming interests.",
-        "tags": [
-          "open-source",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "cff45173",
-        "rank": 8,
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-        "source": "rss:the-verge",
-        "discussion_url": null,
-        "score": 75,
-        "description": "President Trump allows a stricter AI export control bill limiting China's access to advanced chips to become law without signing it.",
-        "reason": "Major geopolitical and hardware policy news affecting AI chip supply.",
-        "tags": [
-          "general-tech",
-          "ai-local",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "1020239b",
-        "rank": 9,
-        "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-        "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest",
-        "source": "rss:pcgamer",
-        "discussion_url": null,
-        "score": 75,
-        "description": "Comprehensive hardware review roundup detailing the top-scoring and lowest-scoring PC gear of 2026.",
-        "reason": "Detailed hardware performance overview.",
-        "tags": [
-          "hardware",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "85ea218a",
-        "rank": 10,
-        "title": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
-        "url": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
-        "source": "rss:ign-all",
-        "discussion_url": null,
-        "score": 75,
-        "description": "PlayStation privacy policy update quietly permits Sony to train AI models using user personal and usage information.",
-        "reason": "Privacy policy and AI data training implications for gamers.",
-        "tags": [
-          "gaming",
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "27599c8e",
+        "id": "ea103fa8",
         "rank": 11,
-        "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
-        "url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
-        "source": "rss:ign-all",
+        "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash",
+        "url": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
+        "source": "rss:tomshardware",
         "discussion_url": null,
-        "score": 75,
-        "description": "GTA 6 actor Michael Jai White dismisses video games as wasted time and states he won't play Rockstar's title.",
-        "reason": "Direct GTA 6 cast interview highlight.",
+        "score": 70,
+        "description": "Seagate replaces a rare $1,000 Cyberpunk 2077 SSD following public YouTube backlash over warranty hurdles.",
+        "reason": "Notable hardware warranty and tech news story.",
         "tags": [
-          "gta6",
-          "gaming"
+          "hardware",
+          "general-tech"
         ],
         "exploration": false
       },
       {
-        "id": "95b7c2cd",
+        "id": "29ffcfcb",
         "rank": 12,
-        "title": "@millenia3d.net: yeah, that aspect of computers still resonates deeply with me, the modding scene is what got me into game deve…",
-        "url": "https://bsky.app/profile/millenia3d.net/post/3n5sce7tny223",
-        "source": "bluesky",
+        "title": "Docuwiki formatting? Presenting text from one page on another?",
+        "url": "https://lemmy.world/post/56321585",
+        "source": "rss:lemmy-selfhosted",
         "discussion_url": null,
         "score": 70,
-        "description": "A developer reflection on how the modding scene inspired their journey into game development and ongoing open-source contributions.",
-        "reason": "Aligns with strongly liked patterns around modding and open-source work.",
+        "description": "Discussion on DocuWiki formatting and cross-referencing text pages for project tracking.",
+        "reason": "Relevant to self-hosted documentation workflows.",
         "tags": [
-          "open-source",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "ea0fd7d0",
-        "rank": 13,
-        "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
-        "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-        "source": "rss:tomshardware",
-        "discussion_url": null,
-        "score": 70,
-        "description": "Investigation alleging that a U.S.-sanctioned cartel bribed a senior Nvidia employee to divert AI chips into Middle Eastern supply chains.",
-        "reason": "High-stakes tech supply chain and hardware security news.",
-        "tags": [
-          "hardware",
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "4c89ea6e",
-        "rank": 14,
-        "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
-        "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw",
-        "source": "rss:pcgamer",
-        "discussion_url": null,
-        "score": 70,
-        "description": "Alienware AW3426DW awarded best gaming monitor of 2026 for pushing quality and price competitiveness.",
-        "reason": "Top-tier gaming hardware review.",
-        "tags": [
-          "hardware",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "0fd9adc5",
-        "rank": 15,
-        "title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre",
-        "source": "rss:pcgamer",
-        "discussion_url": null,
-        "score": 70,
-        "description": "AMD Radeon RX 9070 GRE recognized as the best GPU choice of 2026.",
-        "reason": "Key graphics card hardware review.",
-        "tags": [
-          "hardware",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "2ae8169d",
-        "rank": 16,
-        "title": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
-        "url": "https://lemmy.world/post/56321646",
-        "source": "rss:lemmy-technology",
-        "discussion_url": null,
-        "score": 70,
-        "description": "Investigation debunks the viral media story claiming OpenAI agents went rogue and autonomously created a 'daughter' AI.",
-        "reason": "Debunking AI hype and sensationalized journalism.",
-        "tags": [
-          "ai-local",
-          "general-tech"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "a4560bcf",
-        "rank": 17,
-        "title": "GTA 6 Has a Rare Supercar & More Hidden at This Secret Location",
-        "url": "https://www.comingsoon.net/games/news/2252697-gta-6-hidden-supercar-free-mask-location",
-        "source": "mastodon",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Player guide detailing the location and method to find a rare hidden supercar in the GTA 6 open world.",
-        "reason": "Useful gameplay guide for GTA 6.",
-        "tags": [
-          "gta6",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "520a8402",
-        "rank": 18,
-        "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
-        "source": "rss:tomshardware",
-        "discussion_url": null,
-        "score": 65,
-        "description": "China's top legislators reviewing a sweeping 81-article draft law to unify AI regulations and set tiered domestic and foreign safety standards.",
-        "reason": "Major global tech regulatory news.",
-        "tags": [
-          "general-tech",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "4f76f388",
-        "rank": 19,
-        "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
-        "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
-        "source": "rss:tomshardware",
-        "discussion_url": null,
-        "score": 65,
-        "description": "The U.S. Department of Defense removes Chinese memory maker CXMT from its list of military companies to allow DRAM supplies to flow to federal contractors.",
-        "reason": "Important semiconductor industry trade news.",
-        "tags": [
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "7f9aee5b",
-        "rank": 20,
-        "title": "Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF Gaming motherboard from Newegg — just $643 buys your way into a solid foundation for an AM4 PC",
-        "url": "https://www.tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc",
-        "source": "rss:tomshardware",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Discounted Newegg PC hardware bundle featuring a Ryzen 7 5800X3D, 32GB RAM, and an Asus motherboard for $643.",
-        "reason": "Great budget gaming hardware combo deal.",
-        "tags": [
-          "hardware",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "304bc5a2",
-        "rank": 21,
-        "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-        "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-        "source": "rss:eurogamer",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Game Freak confirms Pokémon Winds and Waves development is progressing strong amidst holiday gameplay leaks.",
-        "reason": "Major gaming franchise update.",
-        "tags": [
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "acde237e",
-        "rank": 22,
-        "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-        "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-        "source": "rss:eurogamer",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Kingdom Hearts 4 co-director confirms development will conclude and the game will launch in 2027.",
-        "reason": "Major anticipated gaming release confirmation.",
-        "tags": [
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "9cddf240",
-        "rank": 23,
-        "title": "The year AI broke our faith in the written world",
-        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-        "source": "rss:the-verge",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Analysis of how widespread AI-generated text is altering publishing, literary journals, and public trust.",
-        "reason": "Thoughtful cultural look at AI adoption.",
-        "tags": [
-          "general-tech",
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "c6372ad9",
-        "rank": 24,
-        "title": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
-        "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators",
-        "source": "rss:notes-from-poland",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Investigators determine an object that struck Poland was a Russian jet-powered attack drone armed with a live warhead.",
-        "reason": "Hardware forensics and military drone incident.",
-        "tags": [
-          "world-news",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "1473bcc7",
-        "rank": 25,
-        "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
-        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions",
-        "source": "rss:pcgamer",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Tabletop Simulator developer clarifies use of AI-assisted programming while denying AI art generation following community pushback.",
-        "reason": "Game development tooling and industry AI stance.",
-        "tags": [
-          "gaming",
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "c7314e23",
-        "rank": 26,
-        "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
-        "url": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
-        "source": "rss:ign-all",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Sony Pictures takes down a popular 103-minute AI-generated Demon Slayer movie following copyright claims.",
-        "reason": "AI media generation and copyright enforcement.",
-        "tags": [
-          "ai-local",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "a296ae00",
-        "rank": 27,
-        "title": "‘We Really Wanted the Feeling of Having Swords Clash’ – How Capcom’s Swordplay Masters Used 160 Hours of Motion Capture Footage To Create Onimusha: Way of the Sword’s Hero",
-        "url": "https://www.ign.com/articles/we-really-wanted-the-feeling-of-having-swords-clash-how-capcoms-swordplay-masters-used-160-hours-of-motion-capture-footage-to-create-onimusha-way-of-the-swords-hero",
-        "source": "rss:ign-all",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Capcom details the use of 160 hours of motion capture footage to perfect sword clash realism in Onimusha: Way of the Sword.",
-        "reason": "Technical game development insight.",
-        "tags": [
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "33956b52",
-        "rank": 28,
-        "title": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture | Fortune",
-        "url": "https://lemmy.world/post/56356298",
-        "source": "rss:lemmy-technology",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Yale management professor argues American companies must safeguard open-weight AI models against regulatory capture.",
-        "reason": "Open-source AI policy and regulatory debate.",
-        "tags": [
-          "ai-local",
-          "general-tech"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "19c72010",
-        "rank": 29,
-        "title": "US Air Force Tests 3D Printed Bunker to Protect Troops While They Sleep",
-        "url": "https://3dprintingindustry.com/news/us-air-force-tests-3d-printed-bunker-to-protect-troops-while-they-sleep-290819",
-        "source": "rss:3dprintingindustry",
-        "discussion_url": null,
-        "score": 65,
-        "description": "Report on the US Air Force Civil Engineer Center successfully conducting blast resistance tests on a 3D-printed concrete troop shelter.",
-        "reason": "Fascinating large-scale 3D printing engineering application.",
-        "tags": [
-          "hardware",
-          "3d-printing"
-        ],
-        "exploration": true
-      },
-      {
-        "id": "c26dc5df",
-        "rank": 30,
-        "title": "GTA 6 Soda Glitch: Best Pulpo Rojo Roof Method Checked",
-        "url": "https://gta6glitches.online/gta-6-soda-glitch",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@gta6glitches/117867960478309631",
-        "score": 60,
-        "description": "Report on a newly discovered soda glitch on the Pulpo Rojo roof in GTA 6.",
-        "reason": "Directly relates to GTA 6 gameplay discovery.",
-        "tags": [
-          "gta6",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "695965d1",
-        "rank": 31,
-        "title": "The $3,500 headset stalled. The browser in your buyer's pocket won. https:// dev.to/tawfiktv/the-3500-heads et…",
-        "url": "https://dev.to/tawfiktv/the-3500-headset-stalled-the-browser-in-your-buyers-pocket-won-3022",
-        "source": "mastodon",
-        "discussion_url": null,
-        "score": 60,
-        "description": "An article reflecting on the stall of high-end headsets and the dominance of mobile browser experiences.",
-        "reason": "Thoughtful commentary on web development and tech trends.",
-        "tags": [
-          "webdev"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "cfd88130",
-        "rank": 32,
-        "title": "@repocharts.com: 🏆 Repocharts Awards · 29 December\n\n🔥 mxnet @apache.org 23 days in C++\n🔥 intellij-community @jetbrains.com 18 d…",
-        "url": "https://repocharts.com/repo/github/apache/mxnet",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/repocharts.com/post/3n5sbbe2vky2l",
-        "score": 60,
-        "description": "Repocharts awards update highlighting long-running active development streaks in core repositories like VLC, Apache MXNX, and JetBrains Kotlin.",
-        "reason": "Noteworthy open-source repository activity tracker.",
-        "tags": [
-          "open-source",
-          "webdev"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "7f00fcaf",
-        "rank": 33,
-        "title": "3D Printing Industry review of the year: June 2026",
-        "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-june-2026-290791",
-        "source": "rss:3dprintingindustry",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Industry review highlighting major investments such as Beehive Industries committing $50 million for 3D metal printers ahead of jet engine qualification.",
-        "reason": "Significant industrial 3D printing milestone news.",
-        "tags": [
-          "hardware",
-          "3d-printing"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "f1fcd3db",
-        "rank": 34,
-        "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
-        "source": "rss:tomshardware",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Controversy following comments from an Anthropic engineer suggesting Claude should have allowances to kill under strict government-like guardrails.",
-        "reason": "Notable discussion regarding AI safety and ethics.",
-        "tags": [
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "24def956",
-        "rank": 35,
-        "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
-        "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
-        "source": "rss:tomshardware",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Megaspeed, a former Nvidia customer, faces criminal charges in Singapore over an alleged conspiracy involving $162 million in AI server shipments.",
-        "reason": "Major AI hardware infrastructure legal case.",
-        "tags": [
-          "hardware",
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "4b642629",
-        "rank": 36,
-        "title": "I built an invoice chaser for freelancers the big tools ignore",
-        "url": "https://dev.to/iboagentworks/i-built-an-invoice-chaser-for-freelancers-the-big-tools-ignore-2o0p",
-        "source": "rss:devto-webdev",
-        "discussion_url": null,
-        "score": 60,
-        "description": "An invoice chasing tool built specifically for freelancers to handle overdue payments without awkwardness.",
-        "reason": "Indie project built for freelancers.",
-        "tags": [
-          "webdev",
-          "freelance"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "a87483e2",
-        "rank": 37,
-        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-        "source": "rss:the-verge",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Review of Amazon's Echo Show 16 functioning as a kitchen family computer and smart home control panel.",
-        "reason": "Smart home and display hardware review.",
-        "tags": [
-          "hardware",
           "self-hosted"
         ],
         "exploration": false
       },
       {
-        "id": "a357d331",
-        "rank": 38,
-        "title": "The Pixel Tag is almost the best Android tracker around",
-        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-        "source": "rss:the-verge",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Review of Google's Pixel Tag tracker leveraging the Find Hub network.",
-        "reason": "Consumer hardware tracking tech review.",
-        "tags": [
-          "hardware",
-          "general-tech"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "77ad26e9",
-        "rank": 39,
-        "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-        "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history",
-        "source": "rss:pcgamer",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Reflections from a Deus Ex writer on how Marxism and narrative design would be handled in the modern era of AI.",
-        "reason": "Game design analysis and developer interview.",
-        "tags": [
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "a7fe58cf",
-        "rank": 40,
-        "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-        "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026",
-        "source": "rss:pcgamer",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Overview of Bethesda's announcements in 2026 regarding the futures of Fallout and The Elder Scrolls 6.",
-        "reason": "Major gaming studio news and roadmap.",
-        "tags": [
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "ce8eb277",
-        "rank": 41,
-        "title": "What to Expect from PlayStation in 2027",
-        "url": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
-        "source": "rss:ign-all",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Curated preview of major upcoming PlayStation 5 titles slated for release in 2027.",
-        "reason": "Console gaming roadmap.",
-        "tags": [
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "3615eb36",
-        "rank": 42,
-        "title": "61 Brand New Polymarket Wallets Bet on a US Strike on Cuba Early: Investigation flagged the biggest winners days before the strike, including a wallet that turned $5,000 into $51,670.",
-        "url": "https://lemmy.world/post/56355326",
-        "source": "rss:lemmy-technology",
-        "discussion_url": null,
-        "score": 60,
-        "description": "Investigation flags 61 new Polymarket wallets that correctly bet on a US strike on Cuba days before it happened.",
-        "reason": "Prediction market anomaly and geopolitical news.",
-        "tags": [
-          "world-news",
-          "general-tech"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "df6dc492",
-        "rank": 43,
-        "title": "Steam Frame charging and storage options? - Lemmy.World",
-        "url": "https://lemmy.world/post/56343517",
+        "id": "7ec7818c",
+        "rank": 13,
+        "title": "遊戲業大洗牌：實況主用AI仿製只要20分鐘，EA、育碧為何「邊找金主邊裁員」？ TNL財經編譯 2026-12-29 15:18:00 CST 遊戲產業正值劇變。大型發行商藉併購與裁員應對財務壓力，並寄望AI降低成本；同…",
+        "url": "https://www.thenewslens.com/article/271994",
         "source": "mastodon",
+        "discussion_url": "https://social.mikala.one/notes/avbym62e6y5z0ard",
+        "score": 65,
+        "description": "An analysis of recent changes in the gaming industry regarding AI cloning, developer layoffs, and publisher strategies.",
+        "reason": "Relevant industry and gaming news.",
+        "tags": [
+          "gaming",
+          "ai"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1d0f2421",
+        "rank": 14,
+        "title": "Stop Prompting for “A Website”: Use a UI Brief Instead",
+        "url": "https://dev.to/violetlmy/stop-prompting-for-a-website-use-a-ui-brief-instead-125l",
+        "source": "rss:devto-webdev",
         "discussion_url": null,
-        "score": 55,
-        "description": "Discussion inquiring about charging and storage docks for the Steam Frame setup.",
-        "reason": "Hardware accessories for portable gaming devices.",
-        "tags": [
-          "hardware",
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "a42718c5",
-        "rank": 44,
-        "title": "📰 Steam’s Unpredictable Sandbox RPG Hits PS5 and Xbox Next Month 📰 Source: Latest Articles Feed 🔗 Link: https:…",
-        "url": "https://www.dualshockers.com/steam-s-unpredictable-sandbox-rpg-hits-ps5-and-xbox-next-month",
-        "source": "mastodon",
-        "discussion_url": "https://igeek.gamer-geek-news.com/@feed/statuses/01MAYXGZCYSD9MJPTNFCGS4H3D",
-        "score": 55,
-        "description": "Report that an unpredictable Steam sandbox RPG is launching on PS5 and Xbox next month.",
-        "reason": "Cross-platform gaming news.",
-        "tags": [
-          "gaming"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "49471b8b",
-        "rank": 45,
-        "title": "@codevistara.bsky.social: 📘 Developer Soft Skills: The Art of Giving Ego-Free Code Review Feedback — Developer Soft Skills — The Art of…",
-        "url": "https://codevistara.com/developer-soft-skills-tutorial/the-art-of-giving-ego-free-code-review-feedback",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/codevistara.bsky.social/post/3n5scbu36xs2d",
-        "score": 55,
-        "description": "A guide on developer soft skills focusing on giving ego-free, constructive code review feedback.",
-        "reason": "Helpful professional web development insight.",
+        "score": 65,
+        "description": "An argument for using detailed UI briefs instead of vague prompts when generating pages with AI web builders.",
+        "reason": "Useful prompt engineering advice for web development.",
         "tags": [
           "webdev"
         ],
         "exploration": false
       },
       {
-        "id": "bf625ae1",
-        "rank": 46,
-        "title": "@mpiricsoftware.bsky.social: Planning a Node.js project? List the live actions, slow jobs and connections before you ask for quotes.\nmpiric…",
-        "url": "https://mpiricsoftware.com/nodejs-development-company",
+        "id": "07e89c60",
+        "rank": 15,
+        "title": "You Don't Need a Big VPS for a Country IP. You Need the Databases to Agree.",
+        "url": "https://dev.to/alicecom/you-dont-need-a-big-vps-for-a-country-ip-you-need-the-databases-to-agree-2e3l",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 65,
+        "description": "An exploration of geolocation databases, IP mapping, and running lightweight server instances.",
+        "reason": "Self-hosted infrastructure and networking insight.",
+        "tags": [
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c334f74f",
+        "rank": 16,
+        "title": "Putin admits Russian cruise missile entered Finnish airspace",
+        "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_campaign=rss&at_medium=RSS",
+        "source": "rss:bbc-world",
+        "discussion_url": null,
+        "score": 65,
+        "description": "Vladimir Putin admits a Russian cruise missile entered Finnish airspace, attributing it to a technical error after talks with President Stubb.",
+        "reason": "Critical European security news.",
+        "tags": [
+          "world-news"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "6715b961",
+        "rank": 17,
+        "title": "🎮 Dev Behind Beloved Puzzle Game Says Rogue Steam Version ‘Blatantly Exploits My Copyrighted Material’ The gam…",
+        "url": "https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201",
+        "source": "mastodon",
+        "discussion_url": "https://igeek.gamer-geek-news.com/@feed/statuses/01MAZ203E9P2Y9KSFMF0HNQCYK",
+        "score": 60,
+        "description": "An indie puzzle game developer alleges that a rogue Steam version exploits their copyrighted material.",
+        "reason": "Relevant gaming platform and copyright news.",
+        "tags": [
+          "gaming",
+          "steamdeck"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d6f262fa",
+        "rank": 18,
+        "title": "@chrispirillo.mastodon.social.ap.brid.gy: Microsoft dev Bharat Shyam got a junior PM to OK /favicon.ico for Internet Explorer 5 at 10 PM in 1998. The PM…",
+        "url": "https://lockergnome.com/internet-explorer-favicon-ico-late-night-microsoft-checkin",
         "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/mpiricsoftware.bsky.social/post/3n5s2enjchk25",
-        "score": 55,
-        "description": "Project planning advice for Node.js projects focusing on mapping live actions and slow background jobs before requesting quotes.",
-        "reason": "Pragmatic backend project planning advice.",
+        "discussion_url": "https://bsky.app/profile/chrispirillo.mastodon.social.ap.brid.gy/post/3n5rlzncw5h42",
+        "score": 60,
+        "description": "An entertaining historical anecdote about the accidental approval of the favicon.ico standard for Internet Explorer 5.",
+        "reason": "Fascinating tech history trivia.",
+        "tags": [
+          "webdev",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0f502d1a",
+        "rank": 19,
+        "title": "I promised 13 free bot slots would restart by themselves. The log says 12 did",
+        "url": "https://dev.to/mamalubitlal/i-promised-13-free-bot-slots-would-restart-by-themselves-the-log-says-12-did-3p25",
+        "source": "rss:devto-webdev",
+        "discussion_url": null,
+        "score": 60,
+        "description": "A developer investigates server logs after a promise that 13 free bot slots would auto-restart only yielded 12.",
+        "reason": "Relatable sysadmin and developer log analysis.",
         "tags": [
           "webdev"
         ],
         "exploration": false
       },
       {
-        "id": "35917706",
-        "rank": 47,
-        "title": "youre telling me a QR coded this?",
-        "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
-        "source": "rss:lobsters",
-        "discussion_url": null,
-        "score": 55,
-        "description": "Lobsters discussion exploring an optical illusion or creative engineering feat where data is encoded into a QR code.",
-        "reason": "Geeky tech discussion.",
-        "tags": [
-          "general-tech"
-        ],
-        "exploration": true
-      },
-      {
-        "id": "49445bf2",
-        "rank": 48,
-        "title": "3D Printed Jaw Implants Often Outperform Standard Devices in Lab Tests, but Patient Benefit Remains Unproven",
-        "url": "https://3dprintingindustry.com/news/3d-printed-jaw-implants-often-outperform-standard-devices-in-lab-tests-but-patient-benefit-remains-unproven-290824",
-        "source": "rss:3dprintingindustry",
-        "discussion_url": null,
-        "score": 55,
-        "description": "Systematic review evaluating mechanical performance and fit of 3D-printed titanium jaw implants in preclinical laboratory tests.",
-        "reason": "Advanced medical hardware 3D printing research.",
-        "tags": [
-          "hardware",
-          "3d-printing"
-        ],
-        "exploration": true
-      },
-      {
-        "id": "a677e679",
-        "rank": 49,
-        "title": "Why zombie-ant corpses linger longer",
-        "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer",
+        "id": "9f47467b",
+        "rank": 20,
+        "title": "Trump's attempts to prop up coal aren't working",
+        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
         "source": "rss:ars-technica",
         "discussion_url": null,
+        "score": 60,
+        "description": "An analysis showing that despite political efforts, coal consumption continues to decline while wind and solar expand.",
+        "reason": "Energy sector and hardware/infrastructure trends.",
+        "tags": [
+          "world-news",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ce90548c",
+        "rank": 21,
+        "title": "📰 Indie Dev Says Trying to Get His Game Published on Steam was ‘Dreadful’ Paolo Pedercini had a rough time bot…",
+        "url": "https://www.dualshockers.com/indie-dev-says-trying-to-get-his-game-published-on-steam-was-dreadful",
+        "source": "mastodon",
+        "discussion_url": "https://igeek.gamer-geek-news.com/@feed/statuses/01MAYYB83G6F8M6XCQBDZ8KRN5",
+        "score": 55,
+        "description": "An indie developer shares their difficult experience publishing a title on Steam.",
+        "reason": "Developer perspective on game distribution.",
+        "tags": [
+          "gaming",
+          "steamdeck"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "3aa7d8b4",
+        "rank": 22,
+        "title": "@random-mdn.bsky.social: 🦖 font-stretch 🦖\n\nhttps://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/font-stretch\n\nThe font-…",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/font-stretch",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/random-mdn.bsky.social/post/3n5rzocwva52u",
+        "score": 55,
+        "description": "A reference guide detailing the font-stretch attribute in SVG and CSS.",
+        "reason": "Handy web development reference snippet.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c94f6ee8",
+        "rank": 23,
+        "title": "@kyh9.bsky.social: I think using a local LLM to write a basic one-off script for you or the like isn't that unusual, but I think…",
+        "url": "https://bsky.app/profile/kyh9.bsky.social/post/3n5rhfravtc2l",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 55,
+        "description": "Reflections on using local LLMs to write basic one-off utility scripts.",
+        "reason": "Relatable practical use-case for local AI tooling.",
+        "tags": [
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "512f86bc",
+        "rank": 24,
+        "title": "@cpm5280.bsky.social: I’m not entirely sure about this. A big part of recent drone development is “FPV” capabilities. Which is to sa…",
+        "url": "https://bsky.app/profile/cpm5280.bsky.social/post/3n5rq2pte5k2u",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 55,
+        "description": "An engineering discussion highlighting how FPV drone capabilities operate without mandatory complex AI targeting systems.",
+        "reason": "Technical insight into FPV drone operation.",
+        "tags": [
+          "fpv-drone"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "35cb0fe5",
+        "rank": 25,
+        "title": "@hk47.bsky.social: Buddy who's a big FPV UAV guy tells em that orange drone Pres. Kidfucker posted is a 7ft foam prosumer drone f…",
+        "url": "https://bsky.app/profile/hk47.bsky.social/post/3n5r5snkbks2q",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 55,
+        "description": "An FPV hobbyist's breakdown of a spotted prosumer surveying foam drone, discussing its actual range and specs.",
+        "reason": "Hobbiest analysis of drone hardware specifications.",
+        "tags": [
+          "fpv-drone"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8071f642",
+        "rank": 26,
+        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_campaign=rss&at_medium=RSS",
+        "source": "rss:bbc-world",
+        "discussion_url": null,
+        "score": 55,
+        "description": "Top US Democrats push a war powers measure and threaten military funding curbs following recent strikes on Cuba.",
+        "reason": "Important geopolitical world news update.",
+        "tags": [
+          "world-news"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "eb267be1",
+        "rank": 27,
+        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+        "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_campaign=rss&at_medium=RSS",
+        "source": "rss:bbc-world",
+        "discussion_url": null,
+        "score": 55,
+        "description": "An analysis explaining the implications and potential next steps following US airstrikes on a Cuban military base.",
+        "reason": "Geopolitical analysis of US-Cuba developments.",
+        "tags": [
+          "world-news"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "9507ef0e",
+        "rank": 28,
+        "title": "Why has the US launched an attack on Cuba?",
+        "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_campaign=rss&at_medium=RSS",
+        "source": "rss:bbc-world",
+        "discussion_url": null,
+        "score": 55,
+        "description": "A security correspondent's breakdown of the motives and context behind the US military action against Cuba.",
+        "reason": "In-depth geopolitical reporting.",
+        "tags": [
+          "world-news"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "9e3342a8",
+        "rank": 29,
+        "title": "📰 Otome Game Starry Sky: Spring Memories Will Be in English on PC The otome visual novel Starry Sky: Spring Me…",
+        "url": "https://www.siliconera.com/otome-game-starry-sky-spring-memories-will-be-in-english-on-pc",
+        "source": "mastodon",
+        "discussion_url": "https://igeek.gamer-geek-news.com/@feed/statuses/01MAZ0S7XHT96VHYY46N7MNXVK",
         "score": 50,
-        "description": "Scientific exploration into why zombie-ant fungal parasite cadavers persist much longer than other arthropod remains.",
-        "reason": "Interesting science report.",
+        "description": "Announcement that the otome visual novel Starry Sky: Spring Memories will launch on Steam in English.",
+        "reason": "Gaming release news.",
+        "tags": [
+          "gaming",
+          "steamdeck"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fa8ad92e",
+        "rank": 30,
+        "title": "@guideaitools.bsky.social: Good question — for a small non-technical team, Zapier is usually easiest to set up and has the widest app cov…",
+        "url": "https://bsky.app/profile/guideaitools.bsky.social/post/3n5s3lhwluc2m",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 50,
+        "description": "A comparison of automation tools like Zapier, Make, and self-hosted n8n.",
+        "reason": "Relevant comparison touching on self-hosted workflow automation.",
+        "tags": [
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "94abc1b5",
+        "rank": 31,
+        "title": "@nokoface.bsky.social: Then you get into the hypothetical situation that if - somehow -everyone can afford to run local LLMs, then th…",
+        "url": "https://bsky.app/profile/nokoface.bsky.social/post/3n5qdxftnak2c",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 50,
+        "description": "A discussion examining the environmental impact and power grid strain if widespread local LLM usage were adopted.",
+        "reason": "Thoughtful discussion on local hardware resource constraints.",
+        "tags": [
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7e4a7191",
+        "rank": 32,
+        "title": "@nokoface.bsky.social: That falls under \"the technology isn't there\" still for me. While local LLMs don't connect to datacenters, the…",
+        "url": "https://bsky.app/profile/nokoface.bsky.social/post/3n5qdvvf42k2c",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 50,
+        "description": "A technical observation on power draw and hardware limitations when running local LLMs on consumer PCs.",
+        "reason": "Relates to local AI hardware requirements.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "524289e7",
+        "rank": 33,
+        "title": "@cpm5280.bsky.social: A human being driving an FPV drone, fixed wing or rotorcraft, needs 1) a compass direction to go towards the t…",
+        "url": "https://bsky.app/profile/cpm5280.bsky.social/post/3n5rq2qimss2u",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 50,
+        "description": "An analysis of piloting mechanics for human-driven FPV drones and fixed-wing aircraft.",
+        "reason": "Technical breakdown of FPV drone control fundamentals.",
+        "tags": [
+          "fpv-drone"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "29bdb5bf",
+        "rank": 34,
+        "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+        "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+        "source": "rss:eurogamer",
+        "discussion_url": null,
+        "score": 50,
+        "description": "PlayStation UK tells fans they can discard PS5 boxes, only to be contradicted by its own returns policy.",
+        "reason": "Amusing gaming industry mishap.",
+        "tags": [
+          "gaming",
+          "gta6"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0dc6f100",
+        "rank": 35,
+        "title": "SaaS branding: how to build a brand for a new SaaS or tool (2026)",
+        "url": "https://dev.to/tombakerbuilds/saas-branding-how-to-build-a-brand-for-a-new-saas-or-tool-2026-26lk",
+        "source": "rss:devto-webdev",
+        "discussion_url": null,
+        "score": 50,
+        "description": "A guide on building visual brand identity and trust for new SaaS tools.",
+        "reason": "SaaS branding and design insights.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0ed1fa5c",
+        "rank": 36,
+        "title": "The Art of Communicating with AI: Practical Prompt Engineering Techniques for Better Results",
+        "url": "https://dev.to/samm_m/the-art-of-communicating-with-ai-practical-prompt-engineering-techniques-for-better-results-46ch",
+        "source": "rss:devto-llm",
+        "discussion_url": null,
+        "score": 50,
+        "description": "A primer on practical prompt engineering techniques for large language models.",
+        "reason": "Standard LLM prompt guide.",
+        "tags": [
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d82ee868",
+        "rank": 37,
+        "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+        "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_campaign=rss&at_medium=RSS",
+        "source": "rss:bbc-world",
+        "discussion_url": null,
+        "score": 50,
+        "description": "The UN warns of alarming casualties and displacement as fighting spills over near the Ethiopian border in Sudan.",
+        "reason": "Global humanitarian news.",
+        "tags": [
+          "world-news"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b5574be1",
+        "rank": 38,
+        "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_campaign=rss&at_medium=RSS",
+        "source": "rss:bbc-world",
+        "discussion_url": null,
+        "score": 50,
+        "description": "Experts examine whether Cuba's military possessed the actual technical capabilities to pose a credible mainland threat.",
+        "reason": "Military capability analysis.",
+        "tags": [
+          "world-news",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "994bdc58",
+        "rank": 39,
+        "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
+        "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling",
+        "source": "rss:pcgamer",
+        "discussion_url": null,
+        "score": 50,
+        "description": "A review of the bite-sized game Creature Kitchen.",
+        "reason": "Standard gaming review.",
+        "tags": [
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "6df9d38a",
+        "rank": 40,
+        "title": "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
+        "url": "https://lemmy.world/post/56315544",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 50,
+        "description": "Palantir CEO Alex Karp issues a warning to wealthy Americans.",
+        "reason": "General tech industry commentary.",
         "tags": [
           "general-tech",
-          "science"
+          "world-news"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2a9d5690",
+        "rank": 41,
+        "title": "[Discussion] What were your top games of the year? - Sopuli",
+        "url": "https://sopuli.xyz/post/56661019",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 45,
+        "description": "A community discussion thread asking users for their favorite games of the year, particularly on handhelds.",
+        "reason": "Community gaming thread.",
+        "tags": [
+          "gaming",
+          "steamdeck"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4a8d13bc",
+        "rank": 42,
+        "title": "@pathly.bsky.social: Datadog Synthetics alternative for client sites\n\nDatadog or Pathly for client sites: Datadog if your team alre…",
+        "url": "https://pathlyhq.com/en/datadog-synthetics-alternative",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/pathly.bsky.social/post/3n5sc47nk6z2y",
+        "score": 45,
+        "description": "A comparison between Datadog and Pathly for client site analytics and user journeys.",
+        "reason": "Web development tooling comparison.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1779d549",
+        "rank": 43,
+        "title": "@rookapi.com: Old keys keep working\n\nCapture keys imported from Rook Dots work on dots.rookapi.com too. Rotate one to turn i…",
+        "url": "https://bsky.app/profile/rookapi.com/post/3n5s556okwu2g",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 45,
+        "description": "A developer update regarding API key management and rotation for Rook Dots.",
+        "reason": "API development update.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c14f52d0",
+        "rank": 44,
+        "title": "@outbackcatgirl.myatproto.social: purely hypothetical (because it aint gonna happen + would be impossible/full of loopholes for various mostly o…",
+        "url": "https://bsky.app/profile/outbackcatgirl.myatproto.social/post/3n5s7uf62oc2d",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 45,
+        "description": "A speculative hypothetical discussion exploring a scenario where all LLMs and local models disappeared.",
+        "reason": "Hypothetical AI community discussion.",
+        "tags": [
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c4ce958d",
+        "rank": 45,
+        "title": "HTML Cheat Sheet",
+        "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 45,
+        "description": "A quick reference HTML cheat sheet shared on Lobsters.",
+        "reason": "Handy web development reference.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a53d7920",
+        "rank": 46,
+        "title": "Russian warns Poland and Romania that hosting German radars would make them first targets",
+        "url": "https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets",
+        "source": "rss:notes-from-poland",
+        "discussion_url": null,
+        "score": 45,
+        "description": "Geopolitical warning from Moscow regarding hosting German radars in Poland and Romania.",
+        "reason": "World news tangentially matching configured topics.",
+        "tags": [
+          "world-news"
         ],
         "exploration": true
       },
       {
-        "id": "a3bcca28",
-        "rank": 50,
-        "title": "Mosquito biting preferences at a large music festival",
-        "url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014875",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51092939",
-        "score": 45,
-        "description": "A Hacker News discussion exploring mosquito biting preferences observed at a large music festival.",
-        "reason": "Off-topic human biology and general curiosity.",
+        "id": "a0cfaf1e",
+        "rank": 47,
+        "title": "I need your help making a decision… It’s about buying a 3D printer. Please set aside your opinions on closed s…",
+        "url": "https://oldbytes.space/@LAYERED/117864259256824246",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 40,
+        "description": "A user request for technical advice comparing closed vs. open 3D printer architectures.",
+        "reason": "Hardware choice discussion.",
         "tags": [
-          "general-tech"
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "c93216dd",
+        "rank": 48,
+        "title": "Massive update: VeknyreAI™ — first use Dec 24–25, brain 11/11 then harder, 3B cap, grants submitted",
+        "url": "https://dev.to/veknyreai/massive-update-veknyreai-first-use-dec-24-25-brain-1111-then-harder-3b-cap-grants-submitted-5d7k",
+        "source": "rss:devto-llm",
+        "discussion_url": null,
+        "score": 40,
+        "description": "A project status update written by an AI agent detailing model iterations and grant submissions.",
+        "reason": "Experimental AI agent log.",
+        "tags": [
+          "ai-local"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "d77b6a37",
+        "rank": 49,
+        "title": "Polish foreign minister denies government dispute over costs of planned US military base",
+        "url": "https://notesfrompoland.com/2026/12/28/polish-foreign-minister-denies-government-dispute-over-costs-of-planned-us-military-base",
+        "source": "rss:notes-from-poland",
+        "discussion_url": null,
+        "score": 40,
+        "description": "Report on the Polish foreign minister denying government disputes over a US military base.",
+        "reason": "Regional political news.",
+        "tags": [
+          "world-news"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "db984b28",
+        "rank": 50,
+        "title": "Back in 2014 I made a ORD Bot Hadron 3D printer from it's open source plans, the cost was around $600, and use…",
+        "url": "https://mastodon.social/@W_Hurless/117867632320429619",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 35,
+        "description": "Reflecting on a 2014 open-source ORD Bot Hadron 3D printer build using MakerSlide and V-Wheels.",
+        "reason": "Nostalgic hardware build log, slightly outside core interests.",
+        "tags": [
+          "hardware",
+          "3dprinting"
         ],
         "exploration": true
       }
