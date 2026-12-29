@@ -1,16 +1,16 @@
 {
-  "collapsed_dupes": 13,
+  "collapsed_dupes": 9,
   "dropped_muted": 0,
-  "dropped_stale": 619,
+  "dropped_stale": 620,
   "errors": {},
-  "kept_fresh": 479,
+  "kept_fresh": 478,
   "sources": {
     "bluesky": 143,
     "github": 29,
     "github_starred": 92,
     "hacker_news": 45,
-    "mastodon": 129,
+    "mastodon": 124,
     "rss": 696
   },
-  "updated_at": "2026-12-29T08:22:05Z"
+  "updated_at": "2026-12-29T08:44:57Z"
 }
