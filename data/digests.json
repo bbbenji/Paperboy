@@ -1,1 +1,817 @@
-[]
+[
+  {
+    "date": "2026-12-29",
+    "items": [
+      {
+        "id": "09b2678e",
+        "rank": 1,
+        "title": "yuanLongqi/OK3576_2_32_HA_MATTER",
+        "url": "https://github.com/yuanLongqi/OK3576_2_32_HA_MATTER",
+        "source": "github",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Open-source smart home SDK for RK3576 combining Home Assistant, Matter door locks, and custom ESP32-S3 firmware.",
+        "reason": "Exceptional hands-on hardware and Home Assistant integration project.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "embedded-linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "79cd5a45",
+        "rank": 2,
+        "title": "skitzellez/xbox-game-vault: Game Vault 0.16.1.4323",
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4323",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Game Vault release for Xbox Series X|S running in developer mode with multiple emulators.",
+        "reason": "Directly matches console dev mode and jailbreak/emulation preferences.",
+        "tags": [
+          "jailbreak",
+          "gaming",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f087c411",
+        "rank": 3,
+        "title": "@releaselab.dev: Home Assistant 2026.12.4 upgrade: 27 fixes, no breaking changes\n\nVerdict: upgrade now. Lab-tested upgrade from…",
+        "url": "https://releaselab.dev/releases/home-assistant/2026.12.4",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/releaselab.dev/post/3n5s7k2on3g2i",
+        "score": 92,
+        "description": "Home Assistant 2026.12.4 patch release is out with 27 fixes and zero breaking changes.",
+        "reason": "Essential Home Assistant update notice.",
+        "tags": [
+          "home-assistant",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8f2b0b06",
+        "rank": 4,
+        "title": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)",
+        "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server",
+        "source": "rss:cnx-software",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Introduces a $99 16-channel USB 3.0 open-source logic analyzer featuring AI agent support via an MCP server.",
+        "reason": "Must-read hardware hacking tool with modern open-source integration.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d70e095b",
+        "rank": 5,
+        "title": "Suat-Gta/vice-city-casino",
+        "url": "https://github.com/Suat-Gta/vice-city-casino",
+        "source": "github",
+        "discussion_url": null,
+        "score": 91,
+        "description": "A C++ story mode mod for GTA VI opening the Vice City Casino with fully coded tables.",
+        "reason": "Exceptional modding project directly targeting GTA interests.",
+        "tags": [
+          "gta6",
+          "gaming",
+          "modding"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4f8490e8",
+        "rank": 6,
+        "title": "gavesh-uhh/OceanLauncher",
+        "url": "https://github.com/gavesh-uhh/OceanLauncher",
+        "source": "github",
+        "discussion_url": null,
+        "score": 90,
+        "description": "OceanLauncher is a fast, zero-bloat Rust desktop launcher tailored for GTA PC compatibility layers.",
+        "reason": "Directly matches PC gaming and GTA modding interests.",
+        "tags": [
+          "gaming",
+          "rust",
+          "gta6"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d1a80013",
+        "rank": 7,
+        "title": "MaxGramser/homeassistant_espscreen: Tessera 0.4.135 · firmware 0.83.0",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.135",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Tessera firmware update adding customizable console rings and hardware screen support for Home Assistant.",
+        "reason": "Excellent ESPHome hardware display project update.",
+        "tags": [
+          "esphome",
+          "home-assistant",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "dbf66c02",
+        "rank": 8,
+        "title": "261-line Python script checks your ESPHome fleet against a baseline to catch nodes silently stuck on old firmw…",
+        "url": "https://www.valtersit.com/python/esphome-firmware-version-drift-and-ota-failure-detector",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@hugovalters/117866260610829056",
+        "score": 90,
+        "description": "A 261-line Python script checking an ESPHome fleet against a baseline to detect nodes stuck on old firmware.",
+        "reason": "Fantastic practical engineering script for managing an ESPHome fleet.",
+        "tags": [
+          "esphome",
+          "python",
+          "iot"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "bddf8138",
+        "rank": 9,
+        "title": "Qwen4-35B-A3B: How to Get 300+ tok/s on RTX 4060 Ti 16 GB | Stellar Insights Lab",
+        "url": "https://stellar-insights.com/labs/basalt-ada-rtx4060ti-speed-benchmark",
+        "source": "mastodon",
+        "discussion_url": "https://welley.social/g/hndigest/@best/posts/pt_01maykst85efqve0s8adb134jg",
+        "score": 90,
+        "description": "Benchmark guide achieving 300+ tokens per second with Qwen4-35B on an RTX 4060 Ti 16GB.",
+        "reason": "High-value optimization guide for local LLM hardware.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "df8f5943",
+        "rank": 10,
+        "title": "@shane.d20.social.ap.brid.gy: Seeing GitHub-like workflows running in #Forgejo is just so exciting. It makes me vibrate with excitement beca…",
+        "url": "https://bsky.app/profile/shane.d20.social.ap.brid.gy/post/3n5s4jyszkjx2",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Enthusiastic report on running GitHub-like CI workflows locally on basement hardware via Forgejo.",
+        "reason": "Prime self-hosted homelab engineering satisfaction.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "48047f70",
+        "rank": 11,
+        "title": "@tincle.bsky.social: TinCLE includes the gozinaki runtime module for local LLM inference based on llama.cpp. By calling gozinaki_st…",
+        "url": "https://michyox.itch.io/tincle",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/tincle.bsky.social/post/3n5s3hevkry2o",
+        "score": 90,
+        "description": "TinCLE incorporates a gozinaki runtime module for llama.cpp, allowing progressive local LLM inference per frame at 60 FPS.",
+        "reason": "Exceptional integration of local LLM inference directly into game engines.",
+        "tags": [
+          "ai-local",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d58a85fc",
+        "rank": 12,
+        "title": "@averagetechnerds.com: December 28 update: Another PC games tool, shown on video only\n\nA new tool called Ounce86 has been shown runni…",
+        "url": "https://averagetechnerds.com/switch-2-jailbreak",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/averagetechnerds.com/post/3n5rmd2by252o",
+        "score": 90,
+        "description": "A demonstration of Ounce86, a new PC game compatibility tool running 21 PC games on Switch 2 hardware.",
+        "reason": "High interest console hacking and emulation tooling.",
+        "tags": [
+          "jailbreak",
+          "gaming",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f13e8ce5",
+        "rank": 13,
+        "title": "2026.12.3",
+        "url": "https://github.com/esphome/esphome/releases/tag/2026.12.3",
+        "source": "rss:esphome-releases",
+        "discussion_url": null,
+        "score": 90,
+        "description": "ESPHome 2026.12.3 release featuring Wireguard component updates and ESP-IDF registry integration.",
+        "reason": "Directly hits core ESPHome interest with official release notes.",
+        "tags": [
+          "esphome",
+          "home-assistant",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7204188d",
+        "rank": 14,
+        "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+        "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A 40c3 conference talk discussing the reverse engineering and liberation of closed-source distance measurement modules on ESP32-C3 chips.",
+        "reason": "Perfect match for ESP32 hardware hacking and reverse engineering.",
+        "tags": [
+          "hardware",
+          "esphome"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "77a73eaf",
+        "rank": 15,
+        "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console",
+        "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Ounce86 homebrew tool aims to run PC games via compatibility layers on unreleased Nintendo Switch 2 hardware.",
+        "reason": "Major console homebrew and emulation milestone.",
+        "tags": [
+          "jailbreak",
+          "gaming",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c752ab06",
+        "rank": 16,
+        "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
+        "url": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+        "source": "rss:phoronix",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A Microsoft engineer optimizes Linux's many-core SMP initialization boot time using a remarkably concise 3-line patch.",
+        "reason": "Exceptional low-level kernel performance optimization write-up.",
+        "tags": [
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "be6a9f48",
+        "rank": 17,
+        "title": "Linux on the PlayStation 5 gets a big firmware support boost with PS5 Linux Loader 2.6",
+        "url": "https://www.gamingonlinux.com/2026/12/linux-on-the-playstation-5-gets-a-big-firmware-support-boost-with-ps5-linux-loader-2-6",
+        "source": "rss:gamingonlinux",
+        "discussion_url": null,
+        "score": 90,
+        "description": "The ps5-linux loader releases version 2.6, providing major firmware support expansions for running Linux on PlayStation 5.",
+        "reason": "Major console hacking and Linux porting milestone.",
+        "tags": [
+          "linux",
+          "gaming",
+          "jailbreak",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b13906fb",
+        "rank": 18,
+        "title": "Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485",
+        "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485",
+        "source": "rss:cnx-software",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Presents an 86-type smart home wall panel powered by ESP32-S31 with PoE, touchscreen, and RS485.",
+        "reason": "Top-tier ESPHome and smart home hardware release.",
+        "tags": [
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c9733590",
+        "rank": 19,
+        "title": "DIY Drone Blaster from Microwave Oven Parts",
+        "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 90,
+        "description": "An educational breakdown exploring high-power directive energy microwave weapon principles using salvaged parts.",
+        "reason": "Extreme hardware hacking and electronics project.",
+        "tags": [
+          "hardware",
+          "esphome"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "0ca3e8b5",
+        "rank": 20,
+        "title": "every-app/openhawk",
+        "url": "https://github.com/every-app/openhawk",
+        "source": "github",
+        "discussion_url": null,
+        "score": 89,
+        "description": "OpenHawk is an open-source, self-hosted alternative to PostHog built on Cloudflare Workers.",
+        "reason": "Top-tier self-hosted analytics infrastructure alternative.",
+        "tags": [
+          "self-hosted",
+          "analytics"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fe0b5692",
+        "rank": 21,
+        "title": "Release 2026.12.4 · home-assistant/core",
+        "url": "https://github.com/home-assistant/core/releases/tag/2026.12.4",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@huizebruin/117865828462181120",
+        "score": 89,
+        "description": "Home Assistant core 2026.12.4 release fixing Midea refrigerator sensors and Hue pairing tasks.",
+        "reason": "Official Home Assistant core release notes.",
+        "tags": [
+          "home-assistant"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "37875950",
+        "rank": 22,
+        "title": "Linux man-pages are no longer maintained due to lack of funding",
+        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093501",
+        "score": 88,
+        "description": "Discussion on Linux man-pages losing maintenance due to funding shortages.",
+        "reason": "Directly impacts core Linux and system administration interests.",
+        "tags": [
+          "linux",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1f264ef8",
+        "rank": 23,
+        "title": "Home Assistant cloud integrations are destined to break",
+        "url": "https://autarkiv.com/blogs/news/home-assistant-cloud-integration-risks",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51090187",
+        "score": 88,
+        "description": "Critical architectural analysis arguing that cloud-dependent Home Assistant integrations are brittle.",
+        "reason": "Directly addresses local-first smart home philosophy.",
+        "tags": [
+          "home-assistant",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e46246ea",
+        "rank": 24,
+        "title": "From Silicon to Spectrum: Reverse Engineering DJI's Drone Security Stack [video]",
+        "url": "https://media.ccc.de/v/40c3-3212-from-silicon-to-spectrum-reverse-engineering-dji-s-drone-security-stack",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51095177",
+        "score": 88,
+        "description": "A deep-dive video into reverse engineering DJI's proprietary drone security stack.",
+        "reason": "Directly matches hardware hacking and drone modding interests.",
+        "tags": [
+          "reverse-engineering",
+          "fpv-drones"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c0042504",
+        "rank": 25,
+        "title": "I finally got my hands on an IKEA DUBBELKISEL to replace my TRÅDFRI under cabinet light drivers. In addition t…",
+        "url": "https://mastodon.social/@xxv/117865753350106816",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Upgrading under-cabinet lighting drivers to IKEA DUBBELKISEL for Matter/Thread support and higher PWM frequency.",
+        "reason": "Practical smart home hardware upgrade.",
+        "tags": [
+          "home-assistant",
+          "matter"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4b70165c",
+        "rank": 26,
+        "title": "ESPHome",
+        "url": "https://esphome.io/",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@Patchbot_de/117867262044843807",
+        "score": 88,
+        "description": "ESPHome core summary for turning microcontrollers into smart home devices.",
+        "reason": "Directly aligns with ESPHome and IoT interests.",
+        "tags": [
+          "esphome",
+          "iot"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d5180b65",
+        "rank": 27,
+        "title": "Hoard: game save backup tool released in version 2.0.0",
+        "url": "https://playingtux.com/en/articles/2026/12/hoard-v200-released",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@playingtux/117865848822477812",
+        "score": 88,
+        "description": "Hoard 2.0.0 released, an open-source tool for syncing and backing up game saves across devices.",
+        "reason": "Strong open-source utility matching user interests.",
+        "tags": [
+          "self-hosted",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "124423eb",
+        "rank": 28,
+        "title": "@gamingonlinux.com: OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic\r\n#Morrowind #OpenMW #Nati…",
+        "url": "https://www.gamingonlinux.com/2026/12/openmw-0-52-0-lets-morrowind-modders-create-new-skills-weather-and-schools-of-magic",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/gamingonlinux.com/post/3n5semd7z5s2m",
+        "score": 88,
+        "description": "OpenMW 0.52.0 released, allowing Morrowind modders to create custom skills, weather, and magic schools.",
+        "reason": "Major open-source game engine update with modding support.",
+        "tags": [
+          "gaming",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "bb61f8f2",
+        "rank": 29,
+        "title": "@yamanori.net: runyard 0.23.1 is out: self-hosted GitHub Actions runners for private repos, on your Linux machines.\n\nFixes:\n-…",
+        "url": "https://github.com/yamanori99/runyard/releases/tag/v0.23.1",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/yamanori.net/post/3n5s55db24k2k",
+        "score": 88,
+        "description": "runyard 0.23.1 released, bringing self-hosted GitHub Actions runners for private repos on Linux.",
+        "reason": "High-utility self-hosted CI tool release.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "09eeef6a",
+        "rank": 30,
+        "title": "@kunalganglani.bsky.social: I benchmarked an RTX 4070 Ti Super against Claude Sonnet 5 across 50 real developer tasks. Updated for Qwen3-C…",
+        "url": "https://www.kunalganglani.com/blog/local-llm-vs-claude-coding-benchmark",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/kunalganglani.bsky.social/post/3n5rdwmi5pr27",
+        "score": 88,
+        "description": "Benchmark comparing an RTX 4070 Ti Super against Claude Sonnet 5 across 50 developer tasks with Qwen3-Coder.",
+        "reason": "High-value local AI coding benchmark.",
+        "tags": [
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "acc670de",
+        "rank": 31,
+        "title": "@it-connect.bsky.social: Home Assistant Installer 1.0 : l'application officielle installe Home Assistant OS sur Raspberry Pi, mini PC o…",
+        "url": "https://www.it-connect.fr/home-assistant-installer-application-officielle",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/it-connect.bsky.social/post/3n5scxmxh752q",
+        "score": 88,
+        "description": "Home Assistant Installer 1.0 released for installing HA OS on Raspberry Pi, mini PCs, or Proxmox VMs via API.",
+        "reason": "Directly useful official Home Assistant release tool.",
+        "tags": [
+          "home-assistant",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "acfcf4f2",
+        "rank": 32,
+        "title": "@openalarm.io: Alarmo users: one blueprint mirrors your panel to OpenAlarm. Arming carries across, a trigger opens an inciden…",
+        "url": "https://docs.openalarm.io/guides/home-assistant",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/openalarm.io/post/3n5rebyhs3o2y",
+        "score": 88,
+        "description": "New blueprint released for Alarmo in Home Assistant to mirror alarm panels and trigger instant incident alerts.",
+        "reason": "High-value Home Assistant automation blueprint.",
+        "tags": [
+          "home-assistant"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c23cd5ca",
+        "rank": 33,
+        "title": "I built NetTopo RTG (v0.10-beta) — a lightweight SNMP traffic grapher in Docker + SQLite (1000+ hosts without Prometheus/Grafana)",
+        "url": "https://dev.to/syr4ok/i-built-nettopo-rtg-v010-beta-a-lightweight-snmp-traffic-grapher-in-docker-sqlite-1000-52gk",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Introduces a lightweight Docker and SQLite SNMP traffic grapher for homelabs.",
+        "reason": "Excellent self-hosted monitoring alternative to Prometheus/Grafana.",
+        "tags": [
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d5ea2500",
+        "rank": 34,
+        "title": "Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers",
+        "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers",
+        "source": "rss:cnx-software",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Rockchip RK3588 and RK3566 receive new open-source Windows Arm GPU and VPU drivers.",
+        "reason": "Fantastic Linux and alternative hardware driver development.",
+        "tags": [
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f041cc3d",
+        "rank": 35,
+        "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/anycua/kalino",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093831",
+        "score": 87,
+        "description": "Kalino is a lightweight 10MB open-source alternative to OpenAI Skydive.",
+        "reason": "Great self-hosted open-source alternative tool.",
+        "tags": [
+          "self-hosted",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0ab76d96",
+        "rank": 36,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.77.0-nightly.20261229.253.1 (nightly)",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.77.0-nightly.20261229.253.1",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 87,
+        "description": "SolidCraft is an open-source parametric 3D CAD tool written in Rust with MCP AI agent integration.",
+        "reason": "Combines Rust, open-source CAD, and AI agent modeling.",
+        "tags": [
+          "rust",
+          "hardware",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7ab3c8d7",
+        "rank": 37,
+        "title": "End of year projects: [] - mTLS for # homeassistant companion apps [X] - Renovate k3s manifests [X] - AGE/SOPS…",
+        "url": "https://mstdn.ca/@rigear/117867542780012828",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 87,
+        "description": "End-of-year home lab updates including mTLS for Home Assistant and k3s manifest management.",
+        "reason": "Great self-hosted infrastructure and Home Assistant maintenance log.",
+        "tags": [
+          "home-assistant",
+          "self-hosted",
+          "kubernetes"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "991549c6",
+        "rank": 38,
+        "title": "mailcow 2026-12b fixes an exploited SOGo flaw that exposes mailboxes",
+        "url": "https://strongthium.com/notes/mailcow-2026-12b-fixes-an-exploited-sogo-flaw",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@strongthium/117868454879361952",
+        "score": 87,
+        "description": "Mailcow release fixing an exploited SOGo vulnerability that exposed mailboxes.",
+        "reason": "Critical mail server security update for self-hosted operators.",
+        "tags": [
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a534b5eb",
+        "rank": 39,
+        "title": "The recovery of the Morris Worm's original source code, after 38 years",
+        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51095312",
+        "score": 86,
+        "description": "The recovery and historical analysis of the original Morris Worm source code after 38 years.",
+        "reason": "Fascinating historical computer science and reverse engineering piece.",
+        "tags": [
+          "linux",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2ef78472",
+        "rank": 40,
+        "title": "ESPC386: An ESP32-Powered PC Emulator",
+        "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51087520",
+        "score": 86,
+        "description": "ESPC386 puts an x86 PC emulator running on an ESP32 microcontroller.",
+        "reason": "Brilliant hardware hacking and embedded microcontroller project.",
+        "tags": [
+          "hardware",
+          "esphome"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1ddb0359",
+        "rank": 41,
+        "title": "mohammedkmo/simrelay",
+        "url": "https://github.com/mohammedkmo/simrelay",
+        "source": "github",
+        "discussion_url": null,
+        "score": 86,
+        "description": "SimRelay allows sending SMS messages from your own systems through an Android phone and SIM.",
+        "reason": "Extremely practical self-hosted utility tool.",
+        "tags": [
+          "self-hosted",
+          "android",
+          "automation"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "bcc96702",
+        "rank": 42,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.76.0",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.76.0",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 86,
+        "description": "SolidCraft v0.76.0 release featuring parametric 3D CAD modeling improvements in Rust.",
+        "reason": "Solid open-source engineering software update.",
+        "tags": [
+          "rust",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "9b664c02",
+        "rank": 43,
+        "title": "Working on a dashboard on home assistant for my printers. As a plus now I can get the total print time for the…",
+        "url": "https://social.linux.pizza/@DGutie/117867845573720763",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 86,
+        "description": "Integrating 3D printers into Home Assistant to track cumulative print times.",
+        "reason": "Practical Home Assistant dashboard maker project.",
+        "tags": [
+          "home-assistant",
+          "self-hosted",
+          "3dprinting"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "66cf6ab1",
+        "rank": 44,
+        "title": "Meta releases Muse Glimmer 1.5, a 30B open model that runs in 32GB of RAM",
+        "url": "https://mlq.ai/news/meta-releases-muse-glimmer-15-a-30b-open-model-that-runs-in-32gb-of-ram",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@little4744/117868652884716609",
+        "score": 86,
+        "description": "Meta releases Muse Glimmer 1.5, a 30B dense open-weight model runnable on consumer hardware.",
+        "reason": "Major open-source AI model release suitable for local hosting.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "74288b9f",
+        "rank": 45,
+        "title": "Unauthenticated RCE in the ServiceNow AI Platform (CVE-2026-138442) puts small business ops at risk. Our lates…",
+        "url": "https://hookprobe.com/blog/how-hookprobe-detects-cve-2026-138442-servicenow-ai-platform?amp%3Butm_campaign=scheduled&amp%3Butm_medium=social",
+        "source": "mastodon",
+        "discussion_url": "https://infosec.exchange/@hookprobe/117868319561325909",
+        "score": 86,
+        "description": "Advisory detailing unauthenticated RCE vulnerability in the ServiceNow AI Platform.",
+        "reason": "Critical vulnerability alert for enterprise and self-hosted environments.",
+        "tags": [
+          "security",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "663f61c0",
+        "rank": 46,
+        "title": "Time to DeClaude",
+        "url": "https://de-claude.net/",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093837",
+        "score": 85,
+        "description": "A highly discussed Hacker News thread regarding Claude and AI tooling changes.",
+        "reason": "High community engagement and aligns with ai-local interests.",
+        "tags": [
+          "ai-local",
+          "news"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "09821482",
+        "rank": 47,
+        "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+        "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A video analysis exploring the inner workings of everyday software used by North Korean IT workers.",
+        "reason": "Fascinating reverse engineering and security insight.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "e829261a",
+        "rank": 48,
+        "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+        "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An examination of triggering high-voltage Marx generators precisely via laser-triggered spark gaps.",
+        "reason": "Fascinating high-voltage electronics engineering write-up.",
+        "tags": [
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "e878ff29",
+        "rank": 49,
+        "title": "The $5,000 Metal Printer and the Next American Garage Revolution",
+        "url": "https://3dprint.com/339355/the-5000-metal-printer-and-the-next-american-garage-revolution",
+        "source": "rss:3dprint",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Examines the advent of affordable metal 3D printers and their impact on garage manufacturing.",
+        "reason": "Exciting hardware hacking and maker revolution topic.",
+        "tags": [
+          "hardware",
+          "3d-printing"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "e23c4189",
+        "rank": 50,
+        "title": "Introducing Freenet 1.0",
+        "url": "https://lemmy.world/post/56323931",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 82,
+        "description": "Announces Freenet 1.0, a decentralized peer-to-peer network for censorship-resistant apps.",
+        "reason": "Exciting open-source decentralized infrastructure project.",
+        "tags": [
+          "self-hosted",
+          "general-tech"
+        ],
+        "exploration": true
+      }
+    ]
+  }
+]
