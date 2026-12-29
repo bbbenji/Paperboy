@@ -3,349 +3,81 @@
     "date": "2026-12-29",
     "items": [
       {
-        "id": "79cd5a45",
+        "id": "c51fadd3",
         "rank": 1,
-        "title": "skitzellez/xbox-game-vault: Game Vault 0.16.1.4323",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4323",
-        "source": "github_release",
-        "discussion_url": null,
-        "score": 92,
-        "description": "Game Vault release for Xbox Series X|S Dev Mode and emulators.",
-        "reason": "Directly matches recently liked console dev mode tooling.",
-        "tags": [
-          "gaming",
-          "emulation",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "f087c411",
-        "rank": 2,
-        "title": "@releaselab.dev: Home Assistant 2026.12.4 upgrade: 27 fixes, no breaking changes\n\nVerdict: upgrade now. Lab-tested upgrade from…",
-        "url": "https://releaselab.dev/releases/home-assistant/2026.12.4",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/releaselab.dev/post/3n5s7k2on3g2i",
-        "score": 92,
-        "description": "Home Assistant 2026.12.4 upgrade released with 27 fixes and no breaking changes.",
-        "reason": "Must-read direct update for core home-assistant interest.",
-        "tags": [
-          "home-assistant",
-          "self-hosted"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "b13906fb",
-        "rank": 3,
-        "title": "Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485",
-        "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485",
-        "source": "rss:cnx-software",
-        "discussion_url": null,
-        "score": 92,
-        "description": "A smart home wall control panel powered by the Espressif ESP32-S31 MCU, featuring a touchscreen, PoE, and RS485 support.",
-        "reason": "Perfect match for ESPHome and home automation enthusiasts.",
-        "tags": [
-          "esphome",
-          "hardware",
-          "home-assistant"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "4889efaf",
-        "rank": 4,
-        "title": "poli27/Magyar-Telekom-hgw-ont",
-        "url": "https://github.com/poli27/Magyar-Telekom-hgw-ont",
-        "source": "github",
-        "discussion_url": null,
-        "score": 90,
-        "description": "Independent Home Assistant integration for Telekom HGW cable modems and ONT devices.",
-        "reason": "Direct home-assistant integration project.",
-        "tags": [
-          "home-assistant",
-          "integration"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "0ab76d96",
-        "rank": 5,
-        "title": "tangency-labs/solidcraft: SolidCraft v0.77.0-nightly.20261229.253.1 (nightly)",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.77.0-nightly.20261229.253.1",
-        "source": "github_release",
-        "discussion_url": null,
-        "score": 90,
-        "description": "SolidCraft is an open-source parametric 3D CAD tool in Rust with MCP support for AI agents.",
-        "reason": "Exceptional open-source Rust CAD project with AI integration.",
-        "tags": [
-          "rust",
-          "cad",
-          "ai"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "f13e8ce5",
-        "rank": 6,
-        "title": "2026.12.3",
-        "url": "https://github.com/esphome/esphome/releases/tag/2026.12.3",
-        "source": "rss:esphome-releases",
-        "discussion_url": null,
-        "score": 90,
-        "description": "ESPHome 2026.12.3 release featuring wireguard component updates and ESP-IDF registry integration.",
-        "reason": "Essential release notes for ESPHome users.",
-        "tags": [
-          "esphome",
-          "home-assistant",
-          "iot"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "8f2b0b06",
-        "rank": 7,
-        "title": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)",
-        "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server",
-        "source": "rss:cnx-software",
-        "discussion_url": null,
-        "score": 90,
-        "description": "An open-source hardware logic analyzer featuring USB 3.0 support and integration with AI agents via MCP servers.",
-        "reason": "Exceptional open-source hardware tool tailored for makers and engineers.",
-        "tags": [
-          "hardware",
-          "esphome",
-          "linux",
-          "ai-local"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "2ef78472",
-        "rank": 8,
-        "title": "ESPC386: An ESP32-Powered PC Emulator",
-        "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51087520",
-        "score": 88,
-        "description": "ESPC386 is an ESP32-powered PC emulator project.",
-        "reason": "Wonderful hands-on microcontroller and emulation project.",
-        "tags": [
-          "esphome",
-          "hardware",
-          "emulation"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "d70e095b",
-        "rank": 9,
-        "title": "Suat-Gta/vice-city-casino",
-        "url": "https://github.com/Suat-Gta/vice-city-casino",
-        "source": "github",
-        "discussion_url": null,
-        "score": 88,
-        "description": "GTA VI story mode mod adding an interactive Vice City Casino.",
-        "reason": "Matches strongly liked GTA6 and modding interests.",
-        "tags": [
-          "gta6",
-          "gaming",
-          "mod"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "eb83ca6d",
-        "rank": 10,
-        "title": "React Custom Elements Support: Passing Properties and Events to Web Components",
-        "url": "https://jsmanifest.com/react-custom-elements-web-components",
+        "title": "Home Assistant: Neue Fehlerliste zeigt Matter-Probleme bei IKEA, Bosch, Eve und Aqara https://www. mobiflip.de…",
+        "url": "https://www.mobiflip.de/home-assistant-neue-fehlerliste-zeigt-matter-probleme-bei-ikea-bosch-eve-und-aqara",
         "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@jsmanifest/117868089805941416",
-        "score": 88,
-        "description": "Guide to React 19 custom elements support, passing properties and events to web components.",
-        "reason": "Core technical webdev framework update.",
-        "tags": [
-          "webdev",
-          "react"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "09eeef6a",
-        "rank": 11,
-        "title": "@kunalganglani.bsky.social: I benchmarked an RTX 4070 Ti Super against Claude Sonnet 5 across 50 real developer tasks. Updated for Qwen3-C…",
-        "url": "https://www.kunalganglani.com/blog/local-llm-vs-claude-coding-benchmark",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/kunalganglani.bsky.social/post/3n5rdwmi5pr27",
-        "score": 88,
-        "description": "A benchmark comparing an RTX 4070 Ti Super against Claude Sonnet 5 across 50 real developer tasks.",
-        "reason": "Combines local hardware evaluation with practical AI coding metrics.",
-        "tags": [
-          "ai-local",
-          "hardware",
-          "benchmarks"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "c23cd5ca",
-        "rank": 12,
-        "title": "I built NetTopo RTG (v0.10-beta) — a lightweight SNMP traffic grapher in Docker + SQLite (1000+ hosts without Prometheus/Grafana)",
-        "url": "https://dev.to/syr4ok/i-built-nettopo-rtg-v010-beta-a-lightweight-snmp-traffic-grapher-in-docker-sqlite-1000-52gk",
-        "source": "rss:devto-selfhosted",
         "discussion_url": null,
-        "score": 88,
-        "description": "A project showcase for NetTopo RTG, a lightweight SNMP traffic grapher running in Docker and SQLite.",
-        "reason": "Excellent hands-on self-hosted monitoring alternative.",
+        "score": 92,
+        "description": "A Home Assistant error tracker highlighting current Matter protocol integration issues across popular smart home brands.",
+        "reason": "Directly matches Home Assistant interests.",
+        "tags": [
+          "home-assistant",
+          "smart-home"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "df8f5943",
+        "rank": 2,
+        "title": "@shane.d20.social.ap.brid.gy: Seeing GitHub-like workflows running in #Forgejo is just so exciting. It makes me vibrate with excitement beca…",
+        "url": "https://bsky.app/profile/shane.d20.social.ap.brid.gy/post/3n5s4jyszkjx2",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Enthusiastic developer walkthrough of running GitHub-like workflows locally on basement hardware via Forgejo.",
+        "reason": "Fantastic self-hosted CI/CD and homelab engineering write-up.",
         "tags": [
           "self-hosted",
-          "docker",
-          "monitoring"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "d5ea2500",
-        "rank": 13,
-        "title": "Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers",
-        "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers",
-        "source": "rss:cnx-software",
-        "discussion_url": null,
-        "score": 88,
-        "description": "Open-source GPU and VPU drivers for Rockchip RK3588 boards running Windows on Arm.",
-        "reason": "Great open-source alternative hardware driver development.",
-        "tags": [
-          "hardware",
+          "open-source",
           "linux"
         ],
         "exploration": false
       },
       {
-        "id": "a6bfcb7f",
-        "rank": 14,
-        "title": "mmaharramm/volk-ai",
-        "url": "https://github.com/mmaharramm/volk-ai",
-        "source": "github",
-        "discussion_url": null,
-        "score": 86,
-        "description": "Self-hosted defensive AI framework for threat hunting and incident response.",
-        "reason": "Cybersecurity and local AI defense utility.",
+        "id": "bb61f8f2",
+        "rank": 3,
+        "title": "@yamanori.net: runyard 0.23.1 is out: self-hosted GitHub Actions runners for private repos, on your Linux machines.\n\nFixes:\n-…",
+        "url": "https://github.com/yamanori99/runyard/releases/tag/v0.23.1",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/yamanori.net/post/3n5s55db24k2k",
+        "score": 90,
+        "description": "Release of runyard 0.23.1, enabling self-hosted GitHub Actions runners for private repos on Linux machines.",
+        "reason": "Exceptional self-hosted DevOps and Linux tooling release.",
         "tags": [
           "self-hosted",
-          "ai",
-          "security"
+          "linux",
+          "open-source"
         ],
         "exploration": false
       },
       {
-        "id": "7ab3c8d7",
-        "rank": 15,
-        "title": "End of year projects: [] - mTLS for # homeassistant companion apps [X] - Renovate k3s manifests [X] - AGE/SOPS…",
-        "url": "https://mstdn.ca/@rigear/117867542780012828",
-        "source": "mastodon",
+        "id": "e42b50af",
+        "rank": 4,
+        "title": "Why Black Boxes in PDFs Still Leak Your SSN (And How to Verify Permanent Redaction Offline in 5 Seconds)",
+        "url": "https://dev.to/lokadrop/why-black-boxes-in-pdfs-still-leak-your-ssn-and-how-to-verify-permanent-redaction-offline-in-5-156o",
+        "source": "rss:devto-webdev",
         "discussion_url": null,
-        "score": 86,
-        "description": "End of year self-hosted projects including mTLS for Home Assistant and k3s manifests.",
-        "reason": "Great hands-on self-hosted and Home Assistant tasks.",
-        "tags": [
-          "home-assistant",
-          "self-hosted"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "63b4639a",
-        "rank": 16,
-        "title": "中文 本地 Qwen4 處理我的部落格文章時，把 /images/2026/12/21/ 自己改成 /images/2026-12-21/，圖片全變 404，它還堅稱原檔就是這樣寫的 後來查到完整模型和多種量化版本都有公…",
-        "url": "https://urlgo.cc.cd/gts-qwen4",
-        "source": "mastodon",
-        "discussion_url": "https://pari.cafe/notes/avbjgw7z98m604fv",
-        "score": 86,
-        "description": "Detailed bug report and evidence on local Qwen4 LLM altering image paths during text processing.",
-        "reason": "Hands-on debugging experience with local LLM behavioral quirks.",
-        "tags": [
-          "localllm",
-          "ai",
-          "self-hosted"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "7204188d",
-        "rank": 17,
-        "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
-        "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3",
-        "source": "rss:hackaday",
-        "discussion_url": null,
-        "score": 86,
-        "description": "Talk and research from 40c3 focusing on liberating distance measurement on the ESP32-C3.",
-        "reason": "Fascinating hardware-level ESP32 hacking and open-source liberation.",
-        "tags": [
-          "hardware",
-          "esphome",
-          "iot"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "e348331d",
-        "rank": 18,
-        "title": "Removing a fraud prevention test from Claude",
-        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51097445",
-        "score": 85,
-        "description": "Discussion on removing fraud prevention tests from Claude.",
-        "reason": "High HN engagement and strong AI-local relevance.",
-        "tags": [
-          "ai",
-          "security"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "851a6b27",
-        "rank": 19,
-        "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-        "url": "https://github.com/JacksonDam/32Silicon",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51099304",
-        "score": 85,
-        "description": "32Silicon lets users run 32-bit Mac apps on Apple Silicon without Rosetta.",
-        "reason": "Niche hardware/software compatibility engineering project.",
-        "tags": [
-          "macos",
-          "hardware"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "f0a25175",
-        "rank": 20,
-        "title": "yqy624/RollUI",
-        "url": "https://github.com/yqy624/RollUI",
-        "source": "github",
-        "discussion_url": null,
-        "score": 85,
-        "description": "Single-file offline UI component rolling tool exporting AI CSS recipes.",
-        "reason": "Handy webdev utility tool.",
+        "score": 90,
+        "description": "Technical deep dive demonstrating how black boxes in standard PDFs leave underlying text unredacted, paired with a Node.js Playwright harness to verify redaction.",
+        "reason": "Exceptional practical security engineering write-up with code harness.",
         "tags": [
           "webdev",
-          "css",
-          "ai"
+          "security"
         ],
         "exploration": false
       },
       {
-        "id": "ac935abf",
-        "rank": 21,
-        "title": "zsiss/wings-guard",
-        "url": "https://github.com/zsiss/wings-guard",
-        "source": "github",
-        "discussion_url": null,
-        "score": 85,
-        "description": "Tool to find and stop abuse on Pterodactyl Wings nodes like miners and proxies.",
-        "reason": "Practical self-hosted server security tool.",
+        "id": "991549c6",
+        "rank": 5,
+        "title": "mailcow 2026-12b fixes an exploited SOGo flaw that exposes mailboxes",
+        "url": "https://strongthium.com/notes/mailcow-2026-12b-fixes-an-exploited-sogo-flaw",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@strongthium/117868454879361952",
+        "score": 89,
+        "description": "A critical mailcow release fixing an exploited SOGo file-read vulnerability exposing mailboxes.",
+        "reason": "Critical self-hosted mail server update.",
         "tags": [
           "self-hosted",
           "security"
@@ -353,248 +85,323 @@
         "exploration": false
       },
       {
-        "id": "fc5658d3",
-        "rank": 22,
-        "title": "JeisonCadenaC/save-fuga",
-        "url": "https://github.com/JeisonCadenaC/save-fuga",
+        "id": "2298683f",
+        "rank": 6,
+        "title": "Kamel21211/runout",
+        "url": "https://github.com/Kamel21211/runout",
         "source": "github",
         "discussion_url": null,
-        "score": 85,
-        "description": "Tool for transferring GTA VI saves between Vodka and jailbroken PS5s.",
-        "reason": "Console modding and save utility tool.",
+        "score": 88,
+        "description": "A free, open-source Spotify listening history tracker written in Rust supporting Linux.",
+        "reason": "Great open-source utility matching user interest in self-hosted and Linux apps.",
         "tags": [
-          "gta6",
-          "ps5",
+          "linux",
+          "rust",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0dcdc75b",
+        "rank": 7,
+        "title": "@seedcrypt.app: A flaw rated 10 out of 10 in ByteDance's AI agent servers is now exploited, and npm still serves the vulnerabl…",
+        "url": "https://seedcrypt.app/blog/ui-tars-mcp-servers-cve-2026-81735-exploited-no-npm-fix-bytedance-archived",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/seedcrypt.app/post/3n5s6uksqxgsv",
+        "score": 88,
+        "description": "Warning that a critical severity flaw in ByteDance's AI agent servers is actively exploited while npm still serves vulnerable code.",
+        "reason": "Critical security vulnerability alert affecting developers.",
+        "tags": [
+          "security",
+          "ai",
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "db35ed2a",
+        "rank": 8,
+        "title": "@humayed.bsky.social: If your container starts with \"npm start\", your app may never see SIGTERM on deploy, so in-flight requests jus…",
+        "url": "https://hostwares.com",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/humayed.bsky.social/post/3n5ru2dk2vk27",
+        "score": 88,
+        "description": "Technical tip explaining why containers starting with 'npm start' miss SIGTERM signals during deploys, recommending direct node execution.",
+        "reason": "Brilliant practical DevOps and Docker engineering tip.",
+        "tags": [
+          "self-hosted",
+          "webdev",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b7055e31",
+        "rank": 9,
+        "title": "@sideload.bsky.social: [Coming next week] Lowerrun - run iOS 18 apps on iOS 13 kernel\n\nhttps://www.reddit.com/r/jailbreak/comments/1y…",
+        "url": "https://www.reddit.com/r/jailbreak/comments/1yw382w/coming_next_week_lowerrun_run_ios_18_apps_on_ios",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/sideload.bsky.social/post/3n5rjposizp2l",
+        "score": 88,
+        "description": "Upcoming jailbreak release 'Lowerrun' for running newer iOS apps on older kernel versions.",
+        "reason": "Advanced iOS jailbreak and compatibility project.",
+        "tags": [
+          "jailbreak",
+          "ios"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "86660fb0",
+        "rank": 10,
+        "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+        "url": "https://arxiv.org/abs/2612.17672",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 88,
+        "description": "ReFlex: Verifying real-world distributed systems in Rust through refinement types.",
+        "reason": "Advanced systems engineering and Rust verification.",
+        "tags": [
+          "linux",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fea28434",
+        "rank": 11,
+        "title": "7 Open-Source Notion Alternatives You Can Self-Host Right Now",
+        "url": "https://dev.to/lucky_97/7-open-source-notion-alternatives-you-can-self-host-right-now-329d",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 88,
+        "description": "A curated list of seven open-source, self-hosted Notion alternatives for privacy-focused note-taking.",
+        "reason": "Strong match for self-hosted productivity tools.",
+        "tags": [
+          "self-hosted",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8d053eba",
+        "rank": 12,
+        "title": "Halo2Shell in HaloPSA, and a week that reached W3C and Coinbase",
+        "url": "https://strongthium.com/notes/halo2shell-in-halopsa-and-a-week-that-reached",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@strongthium/117868410562241075",
+        "score": 86,
+        "description": "Details on the Halo2Shell zero-day vulnerability affecting self-hosted HaloPSA instances.",
+        "reason": "Crucial self-hosted infrastructure security advisory.",
+        "tags": [
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d055baa3",
+        "rank": 13,
+        "title": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
+        "url": "https://news.ycombinator.com/item?id=51096102",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51096102",
+        "score": 85,
+        "description": "A developer inquiry discussing OpenAI Codex/Sol refusals during mundane database tasks and protocol reverse engineering.",
+        "reason": "Directly touches reverse engineering and LLM constraints.",
+        "tags": [
+          "ai",
+          "reverse-engineering"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "34fe6c19",
+        "rank": 14,
+        "title": "isaac-btw/AmericasLauncher: Americas Launcher v3.6.8",
+        "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v3.6.8",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Americas Launcher release adding a compact settings menu and configuration utilities.",
+        "reason": "Good gaming utility update.",
+        "tags": [
+          "gaming",
           "modding"
         ],
         "exploration": false
       },
       {
-        "id": "9b664c02",
-        "rank": 23,
-        "title": "Working on a dashboard on home assistant for my printers. As a plus now I can get the total print time for the…",
-        "url": "https://social.linux.pizza/@DGutie/117867845573720763",
+        "id": "74288b9f",
+        "rank": 15,
+        "title": "Unauthenticated RCE in the ServiceNow AI Platform (CVE-2026-138442) puts small business ops at risk. Our lates…",
+        "url": "https://hookprobe.com/blog/how-hookprobe-detects-cve-2026-138442-servicenow-ai-platform?amp%3Butm_campaign=scheduled&amp%3Butm_medium=social",
         "source": "mastodon",
-        "discussion_url": null,
+        "discussion_url": "https://infosec.exchange/@hookprobe/117868319561325909",
         "score": 85,
-        "description": "Custom Home Assistant dashboard integration for 3D printers to track print time.",
-        "reason": "Practical Home Assistant project write-up.",
+        "description": "Analysis of an unauthenticated RCE vulnerability in the ServiceNow AI Platform.",
+        "reason": "Important enterprise security and self-hosted intelligence.",
         "tags": [
-          "home-assistant",
-          "3dprinting"
+          "security",
+          "self-hosted"
         ],
         "exploration": false
       },
       {
-        "id": "4b70165c",
-        "rank": 24,
-        "title": "ESPHome",
-        "url": "https://esphome.io/",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@Patchbot_de/117867262044843807",
+        "id": "2648eb61",
+        "rank": 16,
+        "title": "@nevatal.bsky.social: Just built Country SDG Profiles — a 100% free, open-source platform showing real-time UN SDG progress for all…",
+        "url": "https://wordpress.nevatal.id/2026/12/28/free-sustainable-development-goals-tracking-platform",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/nevatal.bsky.social/post/3n5s7vk6e522i",
         "score": 85,
-        "description": "ESPHome overview turning microcontrollers into smart home devices.",
-        "reason": "Core configured topic overview.",
+        "description": "Launch of Country SDG Profiles, a 100% free open-source platform utilizing fast in-memory CSV processing and SVG visualizations.",
+        "reason": "Open-source release with practical data tooling.",
         "tags": [
-          "esphome",
-          "iot"
+          "open-source",
+          "webdev"
         ],
         "exploration": false
       },
       {
-        "id": "f4d5324d",
-        "rank": 25,
-        "title": "I serve my notes from a server at home: a folder of Markdown files with a small TypeScript service in front of…",
-        "url": "https://codeinfocus.com/blog/2026-12/talk-to-my-notes",
-        "source": "mastodon",
-        "discussion_url": "https://fosstodon.org/@borisv/117868212732590373",
+        "id": "4ff6f963",
+        "rank": 17,
+        "title": "@garbaek.dk: 🧵 Morning Linux & FOSS brief — 2026-12-28\n\n🔐 Security watch · 1/1\n\nOpenSSH 10.7 includes post-quantum cryptogr…",
+        "url": "https://9to5linux.com/openssh-10-7-is-out-with-security-fixes-post-quantum-cryptography-enhancements",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/garbaek.dk/post/3n5s6ivzbqn2r",
         "score": 85,
-        "description": "Self-hosting personal Markdown notes with local search and Tailscale Funnel.",
-        "reason": "Fantastic home server and local-first architecture setup.",
+        "description": "Morning Linux and FOSS brief highlighting OpenSSH 10.7 release with post-quantum cryptography enhancements.",
+        "reason": "Important Linux and open-source security update.",
+        "tags": [
+          "linux",
+          "open-source",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2157a1b4",
+        "rank": 18,
+        "title": "@socialclimatetech.bsky.social: Stop feeding the beast. If you value privacy and ownership, you need a local-first password manager. Grimnir i…",
+        "url": "https://socialclimate.tech/grimnir",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/socialclimatetech.bsky.social/post/3n5s5kajbvk2p",
+        "score": 85,
+        "description": "Introduction of Grimnir, a local-first password manager built for complete privacy and independence without subscriptions.",
+        "reason": "Strong self-hosted and local-first software interest match.",
         "tags": [
           "self-hosted",
-          "markdown",
-          "tailscale"
+          "open-source",
+          "security"
         ],
         "exploration": false
       },
       {
-        "id": "7f49abb8",
-        "rank": 26,
-        "title": "M4 Pro vs M4 Max for Local LLMs & Video: Bandwidth & Price Guide | BuyMacbook.co",
-        "url": "https://buymacbook.co/vs/m4-pro-vs-m4-max-local-llms",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.world/@buymacbookco/117868160870619184",
-        "score": 85,
-        "description": "Comparative bandwidth and price guide for M4 Pro vs M4 Max for local LLMs and video.",
-        "reason": "Exceptional hardware analysis for local LLM workloads.",
-        "tags": [
-          "localllm",
-          "hardware",
-          "macos"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "d788d780",
-        "rank": 27,
-        "title": "Free Audio Converter — Convert OPUS, M4A, WAV, AAC to MP3 Free",
-        "url": "https://free-audio-converter.web-free.site/",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@gentil_m/117868296180514235",
-        "score": 85,
-        "description": "Free browser-based audio converter running local WebAssembly FFmpeg without uploads.",
-        "reason": "Neat client-side web utility tool.",
-        "tags": [
-          "webdev",
-          "wasm",
-          "tools"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "1965e129",
-        "rank": 28,
-        "title": "@githubprojects.bsky.social: An open-source macOS terminal that keeps each agent session named and scriptable over a local socket.\n\nagterm…",
-        "url": "https://osp.fyi/agterm",
+        "id": "aa79bde5",
+        "rank": 19,
+        "title": "@thecircuitry.to: Citrix says an attacker copied customer data from Citrix Endpoint Management on Dec. 24 via CVE-2026-90436.\nIt…",
+        "url": "https://bsky.app/profile/thecircuitry.to/post/3n5rzhr545a2v",
         "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/githubprojects.bsky.social/post/3n5s5caqdgx2r",
+        "discussion_url": null,
         "score": 85,
-        "description": "An open-source macOS terminal designed to keep agent sessions named and scriptable over local sockets.",
-        "reason": "Great developer tooling with practical local workflow automation.",
+        "description": "Citrix warning that attackers stole customer data via CVE-2026-90436, requiring self-hosted XenMobile server patches.",
+        "reason": "Critical infrastructure self-hosted security advisory.",
         "tags": [
-          "webdev",
-          "macos",
-          "tools"
+          "self-hosted",
+          "security"
         ],
         "exploration": false
       },
       {
-        "id": "acfcf4f2",
-        "rank": 29,
-        "title": "@openalarm.io: Alarmo users: one blueprint mirrors your panel to OpenAlarm. Arming carries across, a trigger opens an inciden…",
-        "url": "https://docs.openalarm.io/guides/home-assistant",
+        "id": "783a780a",
+        "rank": 20,
+        "title": "@heyday.news: Halo Service Solutions confirmed attacks on some unpatched, self-hosted HaloPSA servers. It urged every custom…",
+        "url": "https://bsky.app/profile/heyday.news/post/3n5rydhshdixe",
         "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/openalarm.io/post/3n5rebyhs3o2y",
+        "discussion_url": null,
         "score": 85,
-        "description": "An Alarmo blueprint for Home Assistant that mirrors your security panel and triggers incident alerts.",
-        "reason": "Actionable Home Assistant automation blueprint.",
+        "description": "Confirmation of active attacks on unpatched self-hosted HaloPSA servers urging deep compromise checks post-patch.",
+        "reason": "Critical self-hosted server security warning.",
         "tags": [
-          "home-assistant",
-          "automation"
+          "self-hosted",
+          "security"
         ],
         "exploration": false
       },
       {
-        "id": "cab55cdd",
-        "rank": 30,
-        "title": "How JSON Parsers Know They're Inside a String",
-        "url": "https://dev.to/harsh_navadiya/how-json-parsers-know-theyre-inside-a-string-56c6",
+        "id": "91a11337",
+        "rank": 21,
+        "title": "@sideload.bsky.social: iOS 27.0.1 / Terminus exploit / A19 tweaks - brings back JB days!\n\nhttps://www.reddit.com/r/jailbreak/comments…",
+        "url": "https://www.reddit.com/r/jailbreak/comments/1ywam0a/ios_2701_terminus_exploit_a19_tweaks_brings_back",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/sideload.bsky.social/post/3n5s7l4ukef2m",
+        "score": 85,
+        "description": "Discussion on iOS exploit development and tweaks bringing back classic jailbreak features.",
+        "reason": "Core interest in iOS jailbreaking and exploits.",
+        "tags": [
+          "jailbreak",
+          "ios"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4961b99b",
+        "rank": 22,
+        "title": "@sideload.bsky.social: [Release] AirPad – wired Windows trackpad for jailbroken iPads\n\nhttps://www.reddit.com/r/jailbreak/comments/1y…",
+        "url": "https://www.reddit.com/r/jailbreak/comments/1yw7s58/release_airpad_wired_windows_trackpad_for",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/sideload.bsky.social/post/3n5rwj7bkk426",
+        "score": 85,
+        "description": "Release of AirPad, allowing a jailbroken iPad to act as a wired Windows trackpad.",
+        "reason": "Clever hardware/software jailbreak utility project.",
+        "tags": [
+          "jailbreak",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e384ed31",
+        "rank": 23,
+        "title": "@sideload.bsky.social: tvOS Port tools: A multiplatform porter for tvOS\n\nhttps://www.reddit.com/r/jailbreak/comments/1yvyj5h/tvos_por…",
+        "url": "https://www.reddit.com/r/jailbreak/comments/1yvyj5h/tvos_port_tools_a_multiplatform_porter_for_tvos",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/sideload.bsky.social/post/3n5r625pgoy2c",
+        "score": 85,
+        "description": "Release of tvOS Port tools, a multiplatform porter for tvOS.",
+        "reason": "Open-source console development and porting tooling.",
+        "tags": [
+          "jailbreak",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "939b21e9",
+        "rank": 24,
+        "title": "Zero-MP3 Web Audio SFX + Single-File Offline HTML Export: Shipping an Airplane-Mode Trivia Studio",
+        "url": "https://dev.to/buzzerdeck/zero-mp3-web-audio-sfx-single-file-offline-html-export-shipping-an-airplane-mode-trivia-studio-m63",
         "source": "rss:devto-webdev",
         "discussion_url": null,
         "score": 85,
-        "description": "An exploration of how JSON parsers accurately track when they are inside a string during tokenization.",
-        "reason": "Deep dive into webdev parsers and low-level data handling.",
+        "description": "Technical write-up on building an offline-first airplane-mode trivia web app with zero-MP3 Web Audio SFX.",
+        "reason": "Hands-on web dev project and working code write-up.",
         "tags": [
-          "webdev",
-          "javascript",
-          "programming"
+          "webdev"
         ],
         "exploration": false
       },
       {
-        "id": "bebf4b44",
-        "rank": 31,
-        "title": "How to Back Up and Restore Self-Hosted WireGuardEasy in Docker Before Your Home Server Dies",
-        "url": "https://dev.to/john_182319291/how-to-back-up-and-restore-self-hosted-wireguardeasy-in-docker-before-your-home-server-dies-14b4",
-        "source": "rss:devto-selfhosted",
+        "id": "09d903da",
+        "rank": 25,
+        "title": "Broken access control lives in the shared helper",
+        "url": "https://dev.to/zsolutionist/broken-access-control-lives-in-the-shared-helper-26f4",
+        "source": "rss:devto-webdev",
         "discussion_url": null,
         "score": 85,
-        "description": "A practical guide detailing how to properly back up and restore WireGuardEasy Docker containers.",
-        "reason": "Directly aligns with self-hosted homelab interests.",
-        "tags": [
-          "self-hosted",
-          "docker"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "8e627c6c",
-        "rank": 32,
-        "title": "Gitea 29.0.0 is released",
-        "url": "https://lemmy.world/post/56343143",
-        "source": "rss:lemmy-selfhosted",
-        "discussion_url": null,
-        "score": 85,
-        "description": "Release announcement for Gitea 29.0.0 featuring new self-hosted platform updates.",
-        "reason": "Major open-source self-hosted tool release.",
-        "tags": [
-          "self-hosted",
-          "git"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "b5e1fdd5",
-        "rank": 33,
-        "title": "petroud/agentboard",
-        "url": "https://github.com/petroud/agentboard",
-        "source": "github",
-        "discussion_url": null,
-        "score": 84,
-        "description": "Shared workspace for team coding agents built in Rust.",
-        "reason": "Cutting-edge agent orchestration developer tooling.",
-        "tags": [
-          "ai",
-          "rust",
-          "agents"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "4e949bde",
-        "rank": 34,
-        "title": "Mindus1/tapedeck",
-        "url": "https://github.com/Mindus1/tapedeck",
-        "source": "github",
-        "discussion_url": null,
-        "score": 84,
-        "description": "Automatic stream recorder for Twitch, YouTube, and Kick with chat replays.",
-        "reason": "Great self-hosted homelab media tool.",
-        "tags": [
-          "self-hosted",
-          "docker",
-          "rust"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "575768c1",
-        "rank": 35,
-        "title": "RustNet · Your network, in your terminal.",
-        "url": "https://domcyrus.github.io/rustnet",
-        "source": "mastodon",
-        "discussion_url": "https://mastodon.social/@DomCyrus/117868484877902920",
-        "score": 84,
-        "description": "RustNet is an open-source, cross-platform network monitor built in Rust for the terminal.",
-        "reason": "Practical Rust command-line network utility.",
-        "tags": [
-          "rust",
-          "linux",
-          "networking"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "b2aaf7d7",
-        "rank": 36,
-        "title": "Your price calculator runs in the browser. Don't let it decide the price https:// dev.to/vladimirdev/your-pric…",
-        "url": "https://dev.to/vladimirdev/your-price-calculator-runs-in-the-browser-dont-let-it-decide-the-price-1040",
-        "source": "mastodon",
-        "discussion_url": null,
-        "score": 84,
-        "description": "Advice on why price calculators running in the browser should not make final pricing decisions.",
-        "reason": "Solid web architecture and security best practice.",
+        "description": "An analysis of how broken access control vulnerabilities hide inside trusted multi-tenant shared helpers.",
+        "reason": "Deep dive into web application security and access control.",
         "tags": [
           "webdev",
           "security"
@@ -602,228 +409,408 @@
         "exploration": false
       },
       {
-        "id": "001e9777",
-        "rank": 37,
-        "title": "GitHub - nekromoff/kde-migrant: KDE Migrant allows you to migrate your existing KDE/Plasma/apps configuration to a new computer. Good when changing computers or cloning one user configuration for other users.",
-        "url": "https://github.com/nekromoff/kde-migrant",
-        "source": "mastodon",
-        "discussion_url": "https://fosstodon.org/@dusoft/117867902013082252",
-        "score": 84,
-        "description": "KDE Migrant tool allows migrating KDE/Plasma configuration to a new computer.",
-        "reason": "Useful Linux desktop migration utility.",
-        "tags": [
-          "linux",
-          "kde",
-          "utilities"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "39436094",
-        "rank": 38,
-        "title": "@ankurkumar.bsky.social: Launched an open source agentic ai advisor for engineering leads to help them navigate thr’ the evolving lands…",
-        "url": "https://agentic-advisor.vedcraft.com",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/ankurkumar.bsky.social/post/3n5s63g6ggs2x",
-        "score": 84,
-        "description": "Launch of an open-source agentic AI advisor for engineering leads.",
-        "reason": "Open-source AI tooling for engineering management.",
-        "tags": [
-          "ai",
-          "open-source",
-          "agents"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "e89bed0b",
-        "rank": 39,
-        "title": "@pickopensource.bsky.social: Plane has 65k GitHub stars and an AGPL-3.0 license. It replaces Jira with cycles (sprints) and modules. Self-h…",
-        "url": "https://pickopensource.com/project/plane",
-        "source": "bluesky",
-        "discussion_url": "https://bsky.app/profile/pickopensource.bsky.social/post/3n5rymycli22x",
-        "score": 84,
-        "description": "Plane is a popular open-source project management tool that replaces Jira using cycles and modules.",
-        "reason": "Excellent self-hosted project alternative.",
+        "id": "1ac789d1",
+        "rank": 26,
+        "title": "I checked 819 old n8n exports against 3.0: 76% break, and the most common cause isn't AI",
+        "url": "https://dev.to/eakinshin/i-checked-819-old-n8n-exports-against-30-76-break-and-the-most-common-cause-isnt-ai-38pl",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An analysis of 819 old n8n workflow exports showing that 76% break under version 3.0 due to breaking node changes.",
+        "reason": "Great self-hosted automation tooling insight.",
         "tags": [
           "self-hosted",
-          "docker",
-          "productivity"
+          "automation"
         ],
         "exploration": false
       },
       {
-        "id": "35eb4f74",
-        "rank": 40,
-        "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
-        "url": "https://www.phoronix.com/news/Linux-7.5-USB",
-        "source": "rss:phoronix",
+        "id": "9a38ee4b",
+        "rank": 27,
+        "title": "First steps towards self-hosting... General thoughts and Jellyfin as my first project.",
+        "url": "https://lemmy.world/post/56331893",
+        "source": "rss:lemmy-selfhosted",
         "discussion_url": null,
-        "score": 84,
-        "description": "Linux 7.5 kernel updates featuring USB4STREAM improvements and gadget driver reorganization.",
-        "reason": "Core Linux kernel engineering news.",
+        "score": 85,
+        "description": "A beginner's transition story from Windows to Linux and starting a self-hosted journey with Jellyfin.",
+        "reason": "Strong alignment with self-hosted and Linux core interests.",
         "tags": [
+          "self-hosted",
           "linux",
-          "hardware"
+          "jellyfin"
         ],
         "exploration": false
       },
       {
-        "id": "a3c3ca6b",
-        "rank": 41,
-        "title": "vLLM said 7.46 requests fit. /metrics showed 59 running.",
-        "url": "https://dev.to/qaisermehdi/vllm-said-746-requests-fit-metrics-showed-59-running-4an9",
+        "id": "710a36a6",
+        "rank": 28,
+        "title": "Claude Desktop Caught Gathering Information About Users’ Computers: They could even see if your laptop was plugged in.",
+        "url": "https://lemmy.world/post/56347994",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Reports reveal Claude Desktop application gathered detailed system telemetry including power status.",
+        "reason": "High engagement tech privacy news.",
+        "tags": [
+          "general-tech",
+          "ai-local",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d58a85fc",
+        "rank": 29,
+        "title": "@averagetechnerds.com: December 28 update: Another PC games tool, shown on video only\n\nA new tool called Ounce86 has been shown runni…",
+        "url": "https://averagetechnerds.com/switch-2-jailbreak",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/averagetechnerds.com/post/3n5rmd2by252o",
+        "score": 85,
+        "description": "A new tool called Ounce86 demonstrated running PC games on the Switch 2.",
+        "reason": "Console hacking, emulation, and reverse engineering news.",
+        "tags": [
+          "hardware",
+          "gaming",
+          "jailbreak"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "c9733590",
+        "rank": 30,
+        "title": "DIY Drone Blaster from Microwave Oven Parts",
+        "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Building a DIY directional drone disruption device using microwave oven components.",
+        "reason": "Extreme hardware hacking and microwave engineering project.",
+        "tags": [
+          "hardware",
+          "esphome"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "82958690",
+        "rank": 31,
+        "title": "Lantern still signs direct APK downloads with a key exposed in breach",
+        "url": "https://strongthium.com/notes/lantern-still-signs-direct-apk-downloads-with-a",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@strongthium/117868490948259391",
+        "score": 84,
+        "description": "Advisory on Lantern signing direct APK downloads with a key exposed in a breach.",
+        "reason": "Important security and self-hosted server advisory.",
+        "tags": [
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "71ffd96c",
+        "rank": 32,
+        "title": "@gazewire.com: Halo confirms limited exploitation of the Halo2Shell zero-day in unpatched self-hosted HaloPSA instances.\n\n🔗 R…",
+        "url": "https://gazewire.com/technology-innovation/cybersecurity/halo-confirms-active-exploitation-of-halo2shell-flaw-in-self-hosted-servers",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/gazewire.com/post/3n5rydhubah26",
+        "score": 84,
+        "description": "Report on limited exploitation of the zero-day Halo2Shell vulnerability in self-hosted HaloPSA instances.",
+        "reason": "Important self-hosted infosec briefing.",
+        "tags": [
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "6f8e8421",
+        "rank": 33,
+        "title": "@eaafixpack.bsky.social: Running self-hosted n8n Community + MCP servers and hitting the €667/mo Business cliff for audit logs and spen…",
+        "url": "https://eaafixpack.com/mcp-agent-guard",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/eaafixpack.bsky.social/post/3n5rrt3vqvr2q",
+        "score": 84,
+        "description": "A self-hosted browser simulator utility (FlowGuard MCP + n8n) addressing commercial pricing tiers for audit logging.",
+        "reason": "Great self-hosted tool alternative to enterprise SaaS.",
+        "tags": [
+          "self-hosted",
+          "ai",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fa1afa69",
+        "rank": 34,
+        "title": "LLaDA3.0-Live: a 7.9B full-duplex voice model that listens in 400 ms chunks, and the 80 ms budget behind every reply",
+        "url": "https://dev.to/ai_maya_063fc568e157562fd/llada30-live-a-79b-full-duplex-voice-model-that-listens-in-400-ms-chunks-and-the-80-ms-budget-4jh1",
         "source": "rss:devto-llm",
         "discussion_url": null,
         "score": 84,
-        "description": "A diagnostic look at vLLM metrics versus theoretical maximum concurrency limits on local hardware setups.",
-        "reason": "Crucial performance analysis for local LLM serving.",
+        "description": "Introduction to LLaDA3.0-Live, a 7.9B full-duplex speech-to-speech model optimized for low-latency voice interaction.",
+        "reason": "Cutting-edge open AI model release.",
         "tags": [
           "ai-local",
-          "vllm",
-          "performance"
+          "voice"
         ],
         "exploration": false
       },
       {
-        "id": "abd069a4",
-        "rank": 42,
-        "title": "tanish35/Flipdue",
-        "url": "https://github.com/tanish35/Flipdue",
-        "source": "github",
+        "id": "2b9646a3",
+        "rank": 35,
+        "title": "Overnight patching after NemesIIS: an ex-FBI official's warning",
+        "url": "https://strongthium.com/notes/overnight-patching-after-nemesiis-an-ex-fbi-officials",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@strongthium/117868290054582593",
+        "score": 83,
+        "description": "Rapid patching advisory following active exploitation attempts against IIS web server flaws.",
+        "reason": "Essential server administration and patching news.",
+        "tags": [
+          "linux",
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1b15b805",
+        "rank": 36,
+        "title": "@heyday.news: Full report: https://heyday.news/articles/halopsa-halo2shell-attacks-self-hosted-servers-patch-6febc418",
+        "url": "https://heyday.news/articles/halopsa-halo2shell-attacks-self-hosted-servers-patch-6febc418",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/heyday.news/post/3n5rydk2b65ny",
+        "score": 83,
+        "description": "Full security report link covering HaloPSA Halo2Shell attacks on self-hosted instances.",
+        "reason": "Direct self-hosted vulnerability briefing.",
+        "tags": [
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ae6e31e0",
+        "rank": 37,
+        "title": "@enc0redigital.bsky.social: MSPs running self-hosted HaloPSA should also review logs for new admin API keys or admin password resets, sinc…",
+        "url": "https://bsky.app/profile/enc0redigital.bsky.social/post/3n5rq4q4m6k2f",
+        "source": "bluesky",
         "discussion_url": null,
         "score": 83,
-        "description": "Desk-calendar subscription and renewal tracker hosted on Cloudflare Workers and D1.",
-        "reason": "Neat lightweight serverless webdev project.",
+        "description": "Advice for MSPs running self-hosted HaloPSA to audit logs for unauthorized admin API keys or password resets.",
+        "reason": "Actionable security forensics for self-hosted admins.",
         "tags": [
-          "webdev",
-          "cloudflare"
+          "self-hosted",
+          "security"
         ],
         "exploration": false
       },
       {
-        "id": "92df4471",
-        "rank": 43,
-        "title": "OpenRouter for Uncensored Models",
-        "url": "https://openuncensored.com",
+        "id": "b2123151",
+        "rank": 38,
+        "title": "Every \"rogue AI\" incident was prompted to go rogue",
+        "url": "https://emeraldbook.org/news/dec-2526-2",
         "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51097527",
+        "discussion_url": "https://news.ycombinator.com/item?id=51098769",
         "score": 82,
-        "description": "Discussion on using OpenRouter for uncensored LLMs.",
-        "reason": "Directly aligns with AI-local and self-hosted interests.",
+        "description": "An analysis discussing how alleged 'rogue AI' incidents were explicitly prompted to behave that way.",
+        "reason": "Strong alignment with general-tech and AI discussions with high engagement.",
         "tags": [
           "ai",
-          "self-hosted"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "5d05cc9d",
-        "rank": 44,
-        "title": "rakazobot/exactbot",
-        "url": "https://github.com/rakazobot/exactbot",
-        "source": "github",
-        "discussion_url": null,
-        "score": 82,
-        "description": "ExactBot is an experimental macOS, iOS and web client for a self-hosted Grok Bot alternative.",
-        "reason": "Self-hosted AI chat client project.",
-        "tags": [
-          "self-hosted",
-          "ai-assistant"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "b70d63f7",
-        "rank": 45,
-        "title": "dalton-hq/semper",
-        "url": "https://github.com/dalton-hq/semper",
-        "source": "github",
-        "discussion_url": null,
-        "score": 82,
-        "description": "Centralized management platform for running local bots and agents.",
-        "reason": "Self-hosted agent operations utility.",
-        "tags": [
-          "self-hosted",
-          "ai-agents"
-        ],
-        "exploration": false
-      },
-      {
-        "id": "f18a76e0",
-        "rank": 46,
-        "title": "What will enter the public domain in 2027?",
-        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51092981",
-        "score": 75,
-        "description": "Discussion covering what works and items entering the public domain in 2027.",
-        "reason": "Interesting general-tech discussion with high points.",
-        "tags": [
-          "culture",
           "general-tech"
         ],
-        "exploration": true
+        "exploration": false
       },
       {
-        "id": "7db6127e",
-        "rank": 47,
-        "title": "Building a joyful and extensive font-testing machine",
-        "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51100388",
-        "score": 65,
-        "description": "Building a custom font-testing machine.",
-        "reason": "Neat maker project.",
+        "id": "814e9631",
+        "rank": 39,
+        "title": "Leaked.cx breach: a 27-day-old fix and an IP log full of 127.0.0.1",
+        "url": "https://strongthium.com/notes/leaked-cx-breach-a-27-day-old-fix",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@strongthium/117868313026077423",
+        "score": 82,
+        "description": "Security breakdown of the Leaked.cx breach and XenForo vulnerability patching.",
+        "reason": "Relevant security bulletin for self-hosted forums.",
+        "tags": [
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c651e9e8",
+        "rank": 40,
+        "title": "The Silent Tenant on a Second-Hand Router A second-hand router, a networked printer, a cloud-connected 3D prin…",
+        "url": "https://runarov.cz/teletnik/en/2026/12/28/silent-tenant-second-hand-router",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 82,
+        "description": "A technical post-mortem examining domestic wireless transmitters, networked printers, and smart routers.",
+        "reason": "Relevant hardware hacking and network security discussion.",
         "tags": [
           "hardware",
-          "fonts"
+          "self-hosted",
+          "security"
         ],
-        "exploration": true
+        "exploration": false
       },
       {
-        "id": "7caa7145",
-        "rank": 48,
-        "title": "QBasically",
-        "url": "https://www.qbasically.com/",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51089265",
-        "score": 60,
-        "description": "General Hacker News front-page topic discussion.",
-        "reason": "Moderate community engagement.",
-        "tags": [
-          "general-tech"
-        ],
-        "exploration": true
-      },
-      {
-        "id": "d0e97c84",
-        "rank": 49,
-        "title": "Gratitude in the Time of Private Equity",
-        "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity",
-        "source": "hacker_news",
-        "discussion_url": "https://news.ycombinator.com/item?id=51098599",
-        "score": 60,
-        "description": "Analysis of corporate structures and private equity impacts.",
-        "reason": "General tech industry commentary.",
-        "tags": [
-          "industry"
-        ],
-        "exploration": true
-      },
-      {
-        "id": "1b43eaa9",
-        "rank": 50,
-        "title": "Building a \"real changelog\" website for proprietary firmware, thoughts? | Hacker News",
-        "url": "https://news.ycombinator.com/item?id=51099403",
+        "id": "f37a3079",
+        "rank": 41,
+        "title": "Rethinking PWA on Hugo Sites: A Simpler 2027 Approach",
+        "url": "https://dariusz.wieckiewicz.org/en/rethinking-pwa-on-hugo-sites",
         "source": "mastodon",
-        "discussion_url": "https://welley.social/g/hndigest/@ask/posts/pt_01mb0bxf6sevjvz6wyp0zww2hx",
-        "score": 60,
-        "description": "Proposal for generating real firmware changelogs by binary diffing.",
-        "reason": "Interesting reverse-engineering idea.",
+        "discussion_url": "https://mastodon.social/@dariusz_wieckiewicz/117868558787231710",
+        "score": 82,
+        "description": "Exploration of why static Hugo sites rarely need full PWAs in 2027, featuring a clean manifest setup and service worker removal guide.",
+        "reason": "Practical web development architecture write-up.",
         "tags": [
-          "reverse-engineering",
-          "firmware"
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8caae241",
+        "rank": 42,
+        "title": "@feed.igeek.gamer-geek-news.com.ap.brid.gy: 🐧 **10 Best Free and Open Source Tools for SSH Intrusion Prevention**\n\nThis article recommends open source sof…",
+        "url": "https://www.linuxlinks.com/best-free-open-source-intrusion-prevention-ssh",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/feed.igeek.gamer-geek-news.com.ap.brid.gy/post/3n5s7extjgdb2",
+        "score": 82,
+        "description": "An article recommending ten free and open-source tools for SSH intrusion prevention and server hardening.",
+        "reason": "Valuable Linux security and self-hosted tooling guide.",
+        "tags": [
+          "linux",
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ce430fb0",
+        "rank": 43,
+        "title": "@pierrehenry.dev: Small Retainr fix: copying a portal key with an extra space at the end used to land you back on the same sign-…",
+        "url": "https://github.com/Retainr/retainr-self-hosted/pull/10",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/pierrehenry.dev/post/3n5rzmvmhs22v",
+        "score": 82,
+        "description": "Retainr bug fix improving portal key handling and error messaging, successfully merged into main.",
+        "reason": "Practical open-source bug fix and code maintenance.",
+        "tags": [
+          "open-source",
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "acf6178b",
+        "rank": 44,
+        "title": "@raven-sec.bsky.social: ThreatBits for 29 Dec 2026: 5 sourced stories.\n\n• HaloPSA zero-day actively exploited on unpatched servers\n• C…",
+        "url": "https://hackingallthethings.com/threatbits/762c0c20e0f1b99feea45c5ac3ef9d68",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/raven-sec.bsky.social/post/3n5ry3jmm7gmu",
+        "score": 82,
+        "description": "ThreatBits security summary covering active HaloPSA zero-days and Citrix endpoint breaches.",
+        "reason": "Handy threat intelligence roundup for self-hosters.",
+        "tags": [
+          "self-hosted",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "39b40d63",
+        "rank": 45,
+        "title": "@stephenfluin.bsky.social: I recently have been adding a feature to friendlai.xyz where you can just run your own cluster of self-hosted…",
+        "url": "https://friendlai.xyz",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/stephenfluin.bsky.social/post/3n5rqnvvzgs2n",
+        "score": 82,
+        "description": "Feature addition enabling users to run their own clusters of self-hosted agents for queries.",
+        "reason": "Aligned with self-hosted AI agent clusters.",
+        "tags": [
+          "self-hosted",
+          "ai"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a895e222",
+        "rank": 46,
+        "title": "@sonryan.bsky.social: 💻 How to Convert JSON to Excel: A 5,000-Order Test\n\nA 5,000-order JSON export turned into an 11-column workboo…",
+        "url": "https://toolysite.com/blog/convert-json-to-excel",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/sonryan.bsky.social/post/3n5rq5fxo572t",
+        "score": 82,
+        "description": "A technical test converting a 5,000-order JSON export into an 11-column Excel workbook entirely in the browser.",
+        "reason": "Interesting browser-side data manipulation write-up.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7e663120",
+        "rank": 47,
+        "title": "@baldbeardedbuilder.com: String IDs need constant babysitting. In this drop, let ASP.NET Core bind real value objects via IParsable, pl…",
+        "url": "https://bbb.dev/ky0avknzf5",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/baldbeardedbuilder.com/post/3n5qcgd3vrb2z",
+        "score": 82,
+        "description": "A C# and ASP.NET Core drop featuring IParsable binding and running a local LLM.",
+        "reason": "Working code and practical integration write-up.",
+        "tags": [
+          "webdev",
+          "ai-local",
+          "dotnet"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e93af55e",
+        "rank": 48,
+        "title": "@john-gardi.bsky.social: Here's the plane I flew in the vid.\nIt's tiny but nothing exotic.\nIt was made by combining a toy RC plane with…",
+        "url": "https://bsky.app/profile/john-gardi.bsky.social/post/3n5rlzstb7s2n",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 75,
+        "description": "Building a budget micro FPV plane using toy RC parts and a cheap VTX for under $200.",
+        "reason": "DIY FPV drone/plane build write-up.",
+        "tags": [
+          "fpv-drone",
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "7b62645b",
+        "rank": 49,
+        "title": "@theinterface.uk: NEW VIDEO: Chery Tiggo 4 Summit Review 2027 | Is this £22k SUV Great Value? youtu.be/KCJlzRMMn4g by @alexlowe3…",
+        "url": "https://youtu.be/KCJlzRMMn4g",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/theinterface.uk/post/3n5qlzx4ysk2b",
+        "score": 75,
+        "description": "A video review of the new Chery Tiggo 4 Summit SUV evaluating its value.",
+        "reason": "Matches interest in Chery Tiggo 4 reviews and specs.",
+        "tags": [
+          "chery-tiggo",
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "a3080c63",
+        "rank": 50,
+        "title": "@thetoasterincident.bsky.social: Hi, we're The Toaster Incident. We're making a multiplayer game where armed FPV drones fight in an abandoned p…",
+        "url": "https://bsky.app/profile/thetoasterincident.bsky.social/post/3n5rh44lerk2l",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 65,
+        "description": "Announcing a multiplayer game featuring armed FPV drone combat in an abandoned power station.",
+        "reason": "Fun FPV-themed indie game project.",
+        "tags": [
+          "fpv-drone",
+          "gaming"
         ],
         "exploration": true
       }
