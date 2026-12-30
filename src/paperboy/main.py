@@ -13,6 +13,11 @@ from zoneinfo import ZoneInfo
 
 from paperboy.config import PaperboyConfig, load_config
 from paperboy.curator import Curator
+from paperboy.discovery import (
+    fetch_web_search_candidates,
+    generate_search_queries,
+    merge_dynamic_queries,
+)
 from paperboy.doctor import run_doctor
 from paperboy.fetchers import fetch_all_candidates
 from paperboy.formatter import (
@@ -477,8 +482,36 @@ def run_pipeline(
         github_owner = github_repo.split("/", 1)[0] if "/" in github_repo else None
         stats_out: dict = {}
 
+        effective_events = list(load_effective_feedback(existing_events + new_feedback).values())
+        dynamic_queries: list[str] = []
+        fetch_cfg = cfg
+        if cfg.dynamic_queries_enabled:
+            existing_q = (
+                list(cfg.sources.hacker_news.queries)
+                + list(cfg.sources.bluesky.queries)
+                + list(cfg.sources.github.queries)
+            )
+            selected_model = cfg.llm.model
+            if provider != "gemini" and selected_model == default_model_for("gemini") and not os.environ.get("LLM_MODEL"):
+                selected_model = default_model_for(provider)
+            base_url = cfg.llm.base_url or default_base_url_for(cfg.llm.provider or os.environ.get("LLM_PROVIDER"))
+            dynamic_queries = generate_search_queries(
+                taste_md=taste_md,
+                topics=cfg.topics,
+                recent_feedback=effective_events,
+                existing_queries=existing_q,
+                max_queries=cfg.dynamic_queries_max,
+                provider=provider,
+                api_key=llm_api_key,
+                model=selected_model,
+                base_url=base_url,
+            )
+            if dynamic_queries:
+                logger.info("Generated %d dynamic search queries: %s", len(dynamic_queries), dynamic_queries)
+                fetch_cfg = merge_dynamic_queries(cfg, dynamic_queries)
+
         all_candidates = fetcher(
-            cfg,
+            fetch_cfg,
             github_token=github_token,
             github_username=github_owner,
             reddit_client_id=reddit_client_id,
@@ -492,6 +525,21 @@ def run_pipeline(
         if stats_out:
             run_health = stats_out
 
+        if cfg.web_search_enabled and provider == "gemini" and llm_api_key:
+            web_queries = (dynamic_queries or cfg.topics)[: cfg.web_search_max_queries]
+            if web_queries and "web_search" not in eff_muted_sources:
+                web_cands = fetch_web_search_candidates(
+                    web_queries,
+                    api_key=llm_api_key,
+                    model=cfg.llm.model,
+                )
+                existing_ids = {c.id for c in all_candidates}
+                added_web = [c for c in web_cands if c.id not in existing_ids]
+                if added_web:
+                    all_candidates.extend(added_web)
+                    run_health.setdefault("sources", {})["web_search"] = len(added_web)
+                    logger.info("Added %d candidates from Gemini web search grounding.", len(added_web))
+
         fresh_candidates = [c for c in all_candidates if c.id not in seen]
         logger.info(
             "Fetched %d candidates (%d unseen after dedup).",
@@ -502,7 +550,6 @@ def run_pipeline(
             logger.error("Zero unseen candidates remaining; aborting without modifying state.")
             return 1
 
-        effective_events = list(load_effective_feedback(existing_events + new_feedback).values())
         digest_items = curator.curate(
             candidates=fresh_candidates,
             taste_md=taste_md,

@@ -152,6 +152,10 @@ class PaperboyConfig(BaseModel):
     weekly_recap_enabled: bool = True
     weekly_recap_day: int = 6  # Sunday (Monday=0 .. Sunday=6)
     weather_city: str | None = None
+    dynamic_queries_enabled: bool = False
+    dynamic_queries_max: int = 4
+    web_search_enabled: bool = False
+    web_search_max_queries: int = 3
     sources: SourcesConfig = Field(default_factory=SourcesConfig)
 
 
@@ -285,6 +289,14 @@ def apply_env_overrides(cfg: PaperboyConfig, env: dict[str, str] | None = None) 
         data["weekly_recap_enabled"] = _parse_bool(val)
     if val := _get("WEATHER_CITY"):
         data["weather_city"] = val.strip()
+    if val := _get("DYNAMIC_QUERIES_ENABLED"):
+        data["dynamic_queries_enabled"] = _parse_bool(val)
+    if val := _get("DYNAMIC_QUERIES_MAX"):
+        data["dynamic_queries_max"] = int(val)
+    if val := _get("WEB_SEARCH_ENABLED"):
+        data["web_search_enabled"] = _parse_bool(val)
+    if val := _get("WEB_SEARCH_MAX_QUERIES"):
+        data["web_search_max_queries"] = int(val)
 
     return PaperboyConfig.model_validate(data)
 

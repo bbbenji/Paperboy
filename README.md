@@ -26,6 +26,7 @@ Configure Paperboy with repository variables (**Settings → Secrets and variabl
 | **LLM** | `LLM_PROVIDER`, `LLM_MODEL`, `LLM_FALLBACK_MODELS` (CSV), `LLM_BASE_URL`, `LLM_TEMPERATURE` |
 | **Notifications** | `NTFY_TOPIC`, `NTFY_URL`, plus secret `NTFY_TOKEN` if your ntfy server requires auth |
 | **Sources** | See [Sources](#sources) below |
+| **Discovery** | `DYNAMIC_QUERIES_ENABLED`, `DYNAMIC_QUERIES_MAX`, `WEB_SEARCH_ENABLED`, `WEB_SEARCH_MAX_QUERIES` |
 | **Issues** | `CREATE_DAILY_ISSUE`, `ISSUE_LABEL`, `FEEDBACK_LABEL` |
 
 ## Features
@@ -40,6 +41,7 @@ Configure Paperboy with repository variables (**Settings → Secrets and variabl
 - Fast Pages-only deploys. Pushes to `src/paperboy/pages.py` trigger `pages_deploy.yml`, which rebuilds `site/index.html` from `paperboy-state` without calling fetchers or the LLM.
 - Ask Agent deep-dives. Right-click any story and pick Ask Agent to open a `paperboy-research` issue. Then `research.yml` fetches the article or README and posts a summary comment from Paperboy's LLM. It works on GitHub Free, and you can also assign the issue to Copilot on paid plans.
 - Self-healing source health issues. When a fetcher fails, Paperboy opens a deduplicated `source-health` issue with the error name. You can hand that issue to an agent for a fix PR.
+- Taste-driven discovery (opt-in). Set `DYNAMIC_QUERIES_ENABLED=true` so the LLM proposes fresh HN and Bluesky search queries from `taste.md` before each fetch. Set `WEB_SEARCH_ENABLED=true` on Gemini to add verified URLs from Google Search grounding metadata.
 - Actions Job Summary. Each daily run writes pipeline stats, source counts, errors, and the top 5 stories to the workflow run summary page. Missing LLM keys print a first-run setup checklist.
 - Curated Atom feed and PWA. `build_site()` also writes `site/feed.xml` for any RSS reader and `site/manifest.json` so you can install the reader to your home screen.
 - Fork sync and monthly backups. Forks can sync upstream updates with `sync_upstream.yml` (opens a PR, leaves `paperboy-state` untouched). `monthly_backup.yml` uploads a monthly archive release of your digests, taste profile, bookmarks, and mutes.

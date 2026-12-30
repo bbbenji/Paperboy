@@ -147,6 +147,10 @@ jobs:
           YOUTUBE_CHANNEL_IDS: ${{ vars.YOUTUBE_CHANNEL_IDS }}
           TELEGRAM_CHANNELS: ${{ vars.TELEGRAM_CHANNELS }}
           WEATHER_CITY: ${{ vars.WEATHER_CITY }}
+          DYNAMIC_QUERIES_ENABLED: ${{ vars.DYNAMIC_QUERIES_ENABLED }}
+          DYNAMIC_QUERIES_MAX: ${{ vars.DYNAMIC_QUERIES_MAX }}
+          WEB_SEARCH_ENABLED: ${{ vars.WEB_SEARCH_ENABLED }}
+          WEB_SEARCH_MAX_QUERIES: ${{ vars.WEB_SEARCH_MAX_QUERIES }}
         run: |
           if [ "${{ inputs.check_only }}" = "true" ]; then
             paperboy --check
