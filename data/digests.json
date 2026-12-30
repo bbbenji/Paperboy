@@ -1,5 +1,849 @@
 [
   {
+    "date": "2026-12-30",
+    "items": [
+      {
+        "id": "0d52d1ef",
+        "rank": 1,
+        "title": "I replaced my discontinued Z-Wave hub with a $15 ESP32-S3 and $29 radio",
+        "url": "https://espdomo.com/",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51106423",
+        "score": 98,
+        "description": "A hardware DIY guide detailing the replacement of a discontinued Z-Wave hub with an ESP32-S3 and radio module.",
+        "reason": "Perfect fit for Home Assistant and ESPHome tinkering.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c57b7e15",
+        "rank": 2,
+        "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+        "url": "https://github.com/ameesme/fiche",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51108949",
+        "score": 95,
+        "description": "A self-hosted archive designed for universal data portability and instant search across multiple AI chat formats.",
+        "reason": "Directly matches self-hosted and AI-local interests.",
+        "tags": [
+          "self-hosted",
+          "ai-local",
+          "privacy"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4137fdc6",
+        "rank": 3,
+        "title": "MaxGramser/homeassistant_espscreen: Tessera 0.4.136 · firmware 0.84.0",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.136",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 95,
+        "description": "Tessera firmware update for Home Assistant allowing AI-assisted dashboard screen layouts on SenseCAP hardware.",
+        "reason": "Directly targets Home Assistant and ESP hardware.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "firmware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "468b876b",
+        "rank": 4,
+        "title": "skitzellez/xbox-game-vault: Game Vault 0.16.1.4332",
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4332",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 95,
+        "description": "Game Vault release for Xbox Series X|S running in Dev Mode, bundling various emulation and arcade tools.",
+        "reason": "Matches preferred console dev mode and emulation pattern.",
+        "tags": [
+          "xbox",
+          "jailbreak",
+          "emulation"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f445a231",
+        "rank": 5,
+        "title": "Harmony-NG Kicks Logitech's Cloud Out of Ten-Year-Old Harmony Hubs and Runs Linux 6.18 on 32 MB of RAM",
+        "url": "https://lockergnome.com/harmony-ng-kicks-logitech-cloud-out-of-harmony-hubs",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ChrisPirillo/117873954195659651",
+        "score": 95,
+        "description": "Harmony-NG project flashes legacy Logitech Harmony Hubs over USB, replacing cloud dependencies with Linux 6.18 and local web control.",
+        "reason": "Outstanding hardware hacking and Home Assistant integration.",
+        "tags": [
+          "home-assistant",
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "cd18cdab",
+        "rank": 6,
+        "title": "Voice Cube Stuffs a Local Home Assistant Speaker, Presence Radar, and TV Remote Into One 3D-Printed Box",
+        "url": "https://lockergnome.com/voice-cube-local-home-assistant-speaker-radar-tv-remote",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ChrisPirillo/117872859274383019",
+        "score": 95,
+        "description": "Voice Cube combines a local Home Assistant speaker, presence radar, and TV remote into a single 3D-printed box with full open schematics.",
+        "reason": "Ultimate hardware DIY project for Home Assistant and ESPHome.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "3d-printing"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c35d7a6d",
+        "rank": 7,
+        "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
+        "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 95,
+        "description": "Hobbyists utilize arbitrary code execution exploits in Super Mario Bros. via controller inputs to run neural networks and DOOM.",
+        "reason": "Peak reverse engineering and console hacking excellence.",
+        "tags": [
+          "hardware",
+          "jailbreak",
+          "reverse-engineering"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1b8685c2",
+        "rank": 8,
+        "title": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator",
+        "url": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator",
+        "source": "rss:cnx-software",
+        "discussion_url": null,
+        "score": 95,
+        "description": "Developers ported an x86 emulator to the ESP32-P4-PC board, allowing it to boot FreeDOS, Windows 95, and classic PC games via HDMI.",
+        "reason": "Incredible microcontroller hardware project combining ESP32-P4, RISC-V, x86 emulation, and retro computing.",
+        "tags": [
+          "hardware",
+          "esphome",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "3490bd1d",
+        "rank": 9,
+        "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+        "url": "https://john-leitch.github.io/win31.html",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51104864",
+        "score": 92,
+        "description": "A complete port of Windows 3.1 to WebAssembly running directly without traditional OS emulators.",
+        "reason": "Incredible systems hacking and WebAssembly project.",
+        "tags": [
+          "webassembly",
+          "retro",
+          "hacking"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ed9098a7",
+        "rank": 10,
+        "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+        "url": "https://github.com/colombo-77/trapman",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51102137",
+        "score": 92,
+        "description": "Trapman is an endless honeypot maze designed to waste tokens and slow down rogue AI attack agents like ARTEX.",
+        "reason": "Brilliant defensive AI hacking tool.",
+        "tags": [
+          "ai",
+          "security",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "77bb5979",
+        "rank": 11,
+        "title": "Post-Mortem, Reverse Engineering: Tomzn TOQ7-125/2P Automatic Transfer Switch",
+        "url": "https://goughlui.com/2026/09/20/post-mortem-reverse-engineering-tomzn-toq7-125-2p-automatic-transfer-switch-more",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51113006",
+        "score": 92,
+        "description": "A deep-dive post-mortem and reverse engineering report on the Tomzn automatic transfer switch.",
+        "reason": "Pure hardware hacking and reverse engineering write-up.",
+        "tags": [
+          "hardware",
+          "reverse-engineering",
+          "iot"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ab72577b",
+        "rank": 12,
+        "title": "This RISC-V computer fits in one hand, draws 30W at full load and runs Qwen4-35B-A3B at ~10 tokens/s. Too slow…",
+        "url": "https://optimizedbyotto.com/post/three-levels-of-ai-independence",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ottok/117874008436118659",
+        "score": 92,
+        "description": "A compact hand-held RISC-V computer running local models offline with high benchmark accuracy.",
+        "reason": "Impressive alternative hardware and local AI device.",
+        "tags": [
+          "hardware",
+          "ai-local",
+          "risc-v"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1225d0e2",
+        "rank": 13,
+        "title": "@headworx.bsky.social: The discovery of ESP32 radio / debug registers has started a completely new SDR era espsoup.com",
+        "url": "https://espsoup.com/",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/headworx.bsky.social/post/3n5tgpvdp5k2e",
+        "score": 92,
+        "description": "Discovery of ESP32 radio and debug registers opening up new possibilities for software-defined radio.",
+        "reason": "Fascinating low-level hardware hacking and ESP32 exploit/debug write-up.",
+        "tags": [
+          "hardware",
+          "esp32",
+          "sdr"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8b0fdbd4",
+        "rank": 14,
+        "title": "Open-source Wi-Fi HaLow router firmware targets Heltec RC32-68 and XIAO ESP32S3 platforms",
+        "url": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms",
+        "source": "rss:cnx-software",
+        "discussion_url": null,
+        "score": 92,
+        "description": "HaLowRouter is open-source firmware for Heltec and Seeed XIAO ESP32-S3 boards to create long-range 802.11ah Wi-Fi HaLow IP routers.",
+        "reason": "Open-source ESP32 hardware firmware creating long-range wireless networking setups.",
+        "tags": [
+          "hardware",
+          "esphome",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f20dc2df",
+        "rank": 15,
+        "title": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to Two Advanced AI Models, in the First Known Case of an AI Theft From a Frontier Lab",
+        "url": "https://lemmy.world/post/56382298",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 91,
+        "description": "Google confirmed a breach where an attacker exfiltrated source code for two next-gen Gemini AI models from a staging environment.",
+        "reason": "Top trending security breach report on frontier AI source code exfiltration.",
+        "tags": [
+          "general-tech",
+          "security",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "123a25d2",
+        "rank": 16,
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51105330",
+        "score": 90,
+        "description": "Marlin-4B is a 2.6GB model achieving high speeds and beating larger models on specific benchmarks.",
+        "reason": "Highly efficient local AI model.",
+        "tags": [
+          "ai-local",
+          "llm",
+          "performance"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f1990216",
+        "rank": 17,
+        "title": "Show HN: RedactLatch – Local, zero-network secret redactor for AI chats",
+        "url": "https://redactlatch.llmcosthub.com/",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51103731",
+        "score": 90,
+        "description": "RedactLatch provides local, zero-network secret redaction for AI chat interfaces.",
+        "reason": "Essential privacy tool for local AI workflows.",
+        "tags": [
+          "ai-local",
+          "privacy",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e1a5f66b",
+        "rank": 18,
+        "title": "Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android",
+        "url": "https://yazlabs.com/case-studies/drawerllm",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51101840",
+        "score": 90,
+        "description": "DrawerLLM runs an always-on, OpenAI-compatible local LLM server directly on Android devices.",
+        "reason": "Great on-device AI hacking project.",
+        "tags": [
+          "android",
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b95d885b",
+        "rank": 19,
+        "title": "Reverse engineering the Loona pet robot's local protocol",
+        "url": "https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51110617",
+        "score": 90,
+        "description": "A reverse engineering analysis of the local communication protocol used by the Loona pet robot.",
+        "reason": "Excellent IoT device hacking breakdown.",
+        "tags": [
+          "reverse-engineering",
+          "hardware",
+          "iot"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d92f43d7",
+        "rank": 20,
+        "title": "Reverse-engineering a Tesla battery management system [video]",
+        "url": "https://media.ccc.de/v/40c3-3074-reverse-engineer-a-tesla-bms-for-fun-and-loss-prevention",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51108393",
+        "score": 90,
+        "description": "A hands-on video breakdown detailing the reverse engineering of a Tesla battery management system.",
+        "reason": "High-level hardware teardown and reverse engineering.",
+        "tags": [
+          "hardware",
+          "reverse-engineering",
+          "tesla"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a77eca72",
+        "rank": 21,
+        "title": "rooftop-gg/rooftop",
+        "url": "https://github.com/rooftop-gg/rooftop",
+        "source": "github",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Rooftop is an open-source, self-hosted Discord alternative featuring native voice, E2EE calls, and high-FPS screen sharing.",
+        "reason": "Fantastic self-hosted communication tool.",
+        "tags": [
+          "self-hosted",
+          "voice",
+          "rust"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "48b1b79d",
+        "rank": 22,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.77.0-nightly.20261230.255.1 (nightly)",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.77.0-nightly.20261230.255.1",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 90,
+        "description": "SolidCraft is an open-source parametric 3D CAD tool written in Rust with MCP support for AI agent modeling.",
+        "reason": "Exceptional open-source parametric CAD and AI tooling.",
+        "tags": [
+          "cad",
+          "rust",
+          "ai"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b0be4537",
+        "rank": 23,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.77.0",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.77.0",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 90,
+        "description": "SolidCraft stable release, providing parametric 3D CAD modeling with Rust and MCP agent capabilities.",
+        "reason": "Major open-source CAD release.",
+        "tags": [
+          "cad",
+          "rust",
+          "ai"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "43aa4cc9",
+        "rank": 24,
+        "title": "ESPectre Wi-Fi Motion Detection",
+        "url": "https://esphome.io/components/espectre",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@adr/117872243439530539",
+        "score": 90,
+        "description": "ESPectre project detects motion using Wi-Fi channel state information on standard ESP32 devices.",
+        "reason": "Clever ESPHome and Wi-Fi sensing hack.",
+        "tags": [
+          "esphome",
+          "hardware",
+          "sensors"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "3047ffaa",
+        "rank": 25,
+        "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++",
+        "url": "https://github.com/ggerganov/llama.cpp",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@dabe19/117871189333707169",
+        "score": 90,
+        "description": "Official repository for llama.cpp, enabling efficient local LLM inference in C/C++.",
+        "reason": "Core open-source repository for local AI.",
+        "tags": [
+          "localllm",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "118a844f",
+        "rank": 26,
+        "title": "@aiautoplaybook.bsky.social: future-agi/future-agi (7,953 GitHub stars)\n\nOpen-source, end-to-end platform for evaluating, observing, and im…",
+        "url": "https://t.me/AIAutomationPlaybook",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/aiautoplaybook.bsky.social/post/3n5uoysbvlf2c",
+        "score": 90,
+        "description": "future-agi repository (~8k stars), an open-source platform for evaluating and monitoring LLM applications.",
+        "reason": "High-interest open-source AI tooling repo.",
+        "tags": [
+          "open-source",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4823c237",
+        "rank": 27,
+        "title": "@golangoss.bsky.social: headscale (⭐️ 47536)\n\nAn open source, self-hosted implementation of the Tailscale control server\n\n#go",
+        "url": "https://github.com/juanfont/headscale",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/golangoss.bsky.social/post/3n5uflevlrb2b",
+        "score": 90,
+        "description": "headscale (~47k stars), an open-source self-hosted implementation of the Tailscale control server.",
+        "reason": "Must-know self-hosted networking tool repository.",
+        "tags": [
+          "self-hosted",
+          "golang"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fe8045e5",
+        "rank": 28,
+        "title": "@golangoss.bsky.social: Pulse (⭐️ 7424)\n\nReal-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere.…",
+        "url": "https://github.com/rcourtman/Pulse",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/golangoss.bsky.social/post/3n5uc7tdznq2f",
+        "score": 90,
+        "description": "Pulse (~7k stars), a self-hosted real-time monitoring dashboard for Proxmox, Docker, TrueNAS, and Kubernetes.",
+        "reason": "Top-tier self-hosted monitoring dashboard tool.",
+        "tags": [
+          "self-hosted",
+          "monitoring"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4c93abca",
+        "rank": 29,
+        "title": "@servercostindex.bsky.social: LLM VRAM & KV-Cache Calculator: DeepSeek MLA, Mamba2, 64K/128K context, QLoRA & Cloud vs Local Rig break-even…",
+        "url": "https://servercostindex.online/en/tools/llm-vram-calculator",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/servercostindex.bsky.social/post/3n5sqrzv7ua2q",
+        "score": 90,
+        "description": "Comprehensive LLM VRAM and KV-Cache calculator covering DeepSeek MLA, Mamba2, and local rig break-even math.",
+        "reason": "Extremely valuable hardware/LLM calculation tool.",
+        "tags": [
+          "local-llm",
+          "hardware",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4d4e6ea6",
+        "rank": 30,
+        "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
+        "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Free tool enables disabled CUDA cores on RTX 40-series GPUs without needing a VBIOS flash.",
+        "reason": "Fantastic consumer hardware modification and unlocking utility.",
+        "tags": [
+          "hardware",
+          "modding"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "da66a78c",
+        "rank": 31,
+        "title": "youre telling me a QR coded this?",
+        "url": "https://lemmy.world/post/56398577",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A technical 40C3 security presentation analyzing malformed data structures, exploits, and extreme edge cases in custom QR codes.",
+        "reason": "In-depth reverse engineering and security presentation from Chaos Communication Congress.",
+        "tags": [
+          "general-tech",
+          "security",
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d761a8a6",
+        "rank": 32,
+        "title": "I built sub-second home arrival detection with no app, no GPS and no cloud",
+        "url": "https://dev.to/homecoming_dev/i-built-sub-second-home-arrival-detection-with-no-app-no-gps-and-no-cloud-oka",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 89,
+        "description": "A write-up on Homecoming, an open-source tool for sub-second home arrival detection without GPS, mobile apps, or cloud dependencies.",
+        "reason": "Cloud-free home automation project aligned with Home Assistant patterns.",
+        "tags": [
+          "home-assistant",
+          "self-hosted",
+          "automation"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "af703be8",
+        "rank": 33,
+        "title": "PlayStation’s new privacy policy lets Sony train AI on players data, with no opt-out",
+        "url": "https://lemmy.world/post/56362062",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 89,
+        "description": "PlayStation's updated privacy policy permits Sony to train AI models on user telemetry and interaction data without an opt-out mechanism.",
+        "reason": "High-engagement community backlash over mandatory user telemetry exploitation for AI.",
+        "tags": [
+          "gaming",
+          "privacy",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "16941072",
+        "rank": 34,
+        "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
+        "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 89,
+        "description": "BeanDeck is a custom Z80 single-board computer built into a portable cyberdeck format.",
+        "reason": "Classic hardware hacker retro project.",
+        "tags": [
+          "hardware",
+          "retro"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "93be99a6",
+        "rank": 35,
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51109304",
+        "score": 88,
+        "description": "ConfusedTCP vulnerability details remote kernel memory corruption on default Linux configurations.",
+        "reason": "Critical Linux kernel security flaw.",
+        "tags": [
+          "linux",
+          "kernel",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ab08f747",
+        "rank": 36,
+        "title": "Show HN: Lemon-pi, the fastest inference plugin for pi agent to run local models",
+        "url": "https://github.com/noumena-labs/lemon-pi",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51110394",
+        "score": 88,
+        "description": "Lemon-pi is a high-speed inference plugin built for AI agents to run local models efficiently.",
+        "reason": "Great tool for local LLM pipelines.",
+        "tags": [
+          "ai-local",
+          "plugin",
+          "performance"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "6b7b9582",
+        "rank": 37,
+        "title": "Kepler – a self-hosted assistant that also runs my coding sessions",
+        "url": "https://github.com/trading-programmer/kepler",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51103959",
+        "score": 88,
+        "description": "Kepler is a self-hosted assistant designed to orchestrate and execute automated coding sessions.",
+        "reason": "Strong self-hosted developer automation project.",
+        "tags": [
+          "self-hosted",
+          "ai",
+          "automation"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1021f124",
+        "rank": 38,
+        "title": "Reverse engineering Claude Desktop's anti-fraud code on macOS",
+        "url": "https://objective-see.org/blog/blog_0x8B.html",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51110606",
+        "score": 88,
+        "description": "A technical look into reverse engineering the anti-fraud mechanisms in Claude Desktop for macOS.",
+        "reason": "Desktop app reverse engineering write-up.",
+        "tags": [
+          "reverse-engineering",
+          "macos",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d5fc1046",
+        "rank": 39,
+        "title": "lever-lab/secondbrain",
+        "url": "https://github.com/lever-lab/secondbrain",
+        "source": "github",
+        "discussion_url": null,
+        "score": 88,
+        "description": "SecondBrain is a local-first, plain-Markdown knowledge sovereignty kernel featuring a multi-channel MCP server in pure Python.",
+        "reason": "Excellent local-first data sovereignty project.",
+        "tags": [
+          "local-first",
+          "python",
+          "mcp"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5fb936e1",
+        "rank": 40,
+        "title": "Put live UK & US tide times straight onto your Home Assistant dashboard in 6 lines of YAML (zero API keys, zer…",
+        "url": "https://fish.logged.cloud/developers",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@FishLoggedCloud/117870433783391820",
+        "score": 88,
+        "description": "A YAML configuration snippet adding live UK and US tide times to Home Assistant dashboards with zero API keys.",
+        "reason": "Handy zero-dependency Home Assistant dashboard snippet.",
+        "tags": [
+          "home-assistant",
+          "dashboard",
+          "yaml"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b946c779",
+        "rank": 41,
+        "title": "@anahdfpv.bsky.social: Coat your board before snow. Tape USB, buttons, plugs, barometer and camera first. Splashes only! Via Oscar Li…",
+        "url": "https://bsky.app/profile/anahdfpv.bsky.social/post/3n5txszucod2o",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 88,
+        "description": "A practical guide on conformal coating and waterproofing FPV drone boards before winter flying.",
+        "reason": "Directly aligns with FPV drone maintenance and hardening interests.",
+        "tags": [
+          "fpv-drone",
+          "diy"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7576effd",
+        "rank": 42,
+        "title": "Jarvis",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+        "source": "rss:simonwillison",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Demonstration of using OpenAI voice control to model simple 3D objects and send them straight to a Bambu printer.",
+        "reason": "Practical local AI and hardware automation experiment.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "9497d2b4",
+        "rank": 43,
+        "title": "ConfusedTCP (CVE-2026-157840): are you affected? Checker, workaround and Proxmox status",
+        "url": "https://dev.to/aikahub/confusedtcp-cve-2026-157840-are-you-affected-checker-workaround-and-proxmox-status-3056",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Technical analysis and mitigation details for ConfusedTCP (CVE-2026-157840), a unauthenticated remote crash flaw affecting Linux kernel and Proxmox setups.",
+        "reason": "Critical Linux kernel security flaw affecting self-hosted Proxmox infrastructure.",
+        "tags": [
+          "linux",
+          "security",
+          "proxmox"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "968c5b97",
+        "rank": 44,
+        "title": "Why 70B LLM VRAM Estimates Break in Production (KV Cache Math + Free 1ms Calculator)",
+        "url": "https://dev.to/garryhsu998/why-70b-llm-vram-estimates-break-in-production-kv-cache-math-free-1ms-calculator-2m4g",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 88,
+        "description": "An engineering breakdown of VRAM consumption and KV cache memory calculations for local 70B LLM deployments.",
+        "reason": "Detailed hardware math and memory profiling for running local AI models.",
+        "tags": [
+          "ai-local",
+          "hardware",
+          "llm"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b04d6f57",
+        "rank": 45,
+        "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
+        "url": "https://lemmy.world/post/56379883",
+        "source": "rss:lemmy-selfhosted",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Survey results shared on Lemmy highlight that Linux remains the dominant operating system for self-hosters, with Debian ranking first.",
+        "reason": "Strong community signal regarding self-hosted Linux OS preferences.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a1651c19",
+        "rank": 46,
+        "title": "Anthropic caught hiding device-scanning module in Claude Desktop, faces backlash",
+        "url": "https://lemmy.world/post/56387166",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Security researchers discovered undisclosed device-scanning modules bundled inside Anthropic's Claude Desktop application.",
+        "reason": "Major privacy issue and hidden telemetry in desktop AI software.",
+        "tags": [
+          "general-tech",
+          "privacy",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c25641ff",
+        "rank": 47,
+        "title": "@tobrun.bsky.social: I've played around with fine-tuning FunctionGemma 270M to run a personal AI assistant locally on my Android. F…",
+        "url": "https://blog.tobrun.com/blog/function-gemma",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/tobrun.bsky.social/post/3n5sy3h3ppw2y",
+        "score": 85,
+        "description": "Write-up on fine-tuning FunctionGemma 270M to run a personal AI assistant locally on Android devices.",
+        "reason": "Hands-on local LLM fine-tuning project.",
+        "tags": [
+          "local-llm",
+          "ai-local"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "222d16c4",
+        "rank": 48,
+        "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",
+        "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning",
+        "source": "rss:cnx-software",
+        "discussion_url": null,
+        "score": 85,
+        "description": "The Hiwonder WonderDuck is a Rockchip RK3566-powered bipedal robot duck built for robotics education, computer vision, and reinforcement learning.",
+        "reason": "Strong fit for hardware hacking, linux, and AI-local robotics interests.",
+        "tags": [
+          "hardware",
+          "robotics",
+          "linux"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "b0b033c6",
+        "rank": 49,
+        "title": "Rangi42/polishedcrystal: Development Rolling Release",
+        "url": "https://github.com/Rangi42/polishedcrystal/releases/tag/do-not-checkout",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 82,
+        "description": "Rolling development release for Polished Crystal, providing bleeding-edge testing builds for the ROM hack.",
+        "reason": "Great retro ROM modding project release.",
+        "tags": [
+          "gaming",
+          "retro",
+          "modding"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "6f46aba3",
+        "rank": 50,
+        "title": "@emanisr.bsky.social: The part that reads the file is written in Blood and compiled to an 8 KB WebAssembly module. In my prototype i…",
+        "url": "https://github.com/eladser/onegig",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/emanisr.bsky.social/post/3n5unnco4ss2b",
+        "score": 80,
+        "description": "Performance prototype experiment reading event data via WebAssembly and custom language components.",
+        "reason": "Interesting low-level engineering experiment.",
+        "tags": [
+          "open-source",
+          "webassembly"
+        ],
+        "exploration": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "items": [
       {
