@@ -78,3 +78,21 @@ def test_apply_env_overrides_configures_everything_without_editing_yaml():
     assert updated.sources.bluesky.enabled is True
     assert updated.sources.bluesky.queries == ["rust", "ai"]
     assert updated.sources.bluesky.handles == ["alice.bsky.social", "bob.bsky.social"]
+
+
+def test_starter_config_has_no_personal_defaults():
+    from pathlib import Path
+
+    raw = Path("config.yaml").read_text(encoding="utf-8").lower()
+    for token in (
+        "chery-tiggo",
+        "staffordshirebullterrier",
+        "staffy",
+        "staffordbullterriers",
+        "jailbreak",
+        "fpvdrone",
+        "oscarliang",
+    ):
+        assert token not in raw, f"Personal default '{token}' found in starter config.yaml"
+    cfg = load_config(Path("config.yaml"))
+    assert cfg.topics

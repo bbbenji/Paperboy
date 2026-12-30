@@ -21,7 +21,7 @@ Configure Paperboy with repository variables (**Settings → Secrets and variabl
 
 | Category | Variables |
 | --- | --- |
-| **General** | `PAPERBOY_TIMEZONE`, `PAPERBOY_TOPICS` (CSV), `PAPERBOY_MUTED_DOMAINS`, `PAPERBOY_MUTED_SOURCES` |
+| **General** | `PAPERBOY_TIMEZONE` (default `UTC`), `DIGEST_HOUR` (default `6`, 0–23 in your timezone; adjust cron in `daily_digest.yml` for non-European timezones), `PAPERBOY_TOPICS` (CSV), `PAPERBOY_MUTED_DOMAINS`, `PAPERBOY_MUTED_SOURCES` |
 | **Digest** | `DIGEST_VIEW` (`compact`/`balanced`/`detailed`), `DIGEST_MIN_ITEMS`, `DIGEST_MAX_ITEMS`, `DIGEST_MAX_AGE_HOURS`, `DIGEST_EXPLORATION_RATIO`, `DIGEST_SEEN_RETENTION_DAYS`, `WEEKLY_RECAP_ENABLED` |
 | **LLM** | `LLM_PROVIDER`, `LLM_MODEL`, `LLM_FALLBACK_MODELS` (CSV), `LLM_BASE_URL`, `LLM_TEMPERATURE` |
 | **Notifications** | `NTFY_TOPIC`, `NTFY_URL`, plus secret `NTFY_TOKEN` if your ntfy server requires auth |

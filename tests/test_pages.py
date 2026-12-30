@@ -52,6 +52,11 @@ def test_build_site_writes_index_html_and_digests_json(tmp_path):
     assert 'id="theme-toggle"' in html
     assert 'id="feedback-modal"' in html
     assert 'id="shortcuts-modal"' in html
+    assert 'id="weather-city-input"' in html
+    assert 'id="weather-geo-btn"' in html
+    assert "paperboy_weather_loc" in html
+    assert "ipapi.co" not in html
+    assert "ipwho.is" not in html
     assert 'data-fonts="google"' in html
     assert "paperboy-research" in html
     assert "Ask Agent" in html

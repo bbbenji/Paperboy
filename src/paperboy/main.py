@@ -284,7 +284,7 @@ def run_pages_only(
     build_site(
         site_dir=site_dir,
         history=history,
-        repo=os.environ.get("GITHUB_REPOSITORY", "") or "bbbenji/Paperboy",
+        repo=os.environ.get("GITHUB_REPOSITORY", ""),
         feedback_label=cfg.issues.feedback_label,
         default_view=active_view,
         health=load_health(data_dir / "health.json"),
@@ -399,7 +399,7 @@ def run_pipeline(
                 build_site(
                     site_dir=site_dir,
                     history=history,
-                    repo=os.environ.get("GITHUB_REPOSITORY", "") or "bbbenji/Paperboy",
+                    repo=os.environ.get("GITHUB_REPOSITORY", ""),
                     feedback_label=cfg.issues.feedback_label,
                     default_view=active_view,
                     health=load_health(data_dir / "health.json"),
@@ -626,7 +626,7 @@ def run_pipeline(
         build_site(
             site_dir=site_dir,
             history=history,
-            repo=github_repo or "bbbenji/Paperboy",
+            repo=github_repo,
             feedback_label=cfg.issues.feedback_label,
             default_view=active_view,
             health=run_health,

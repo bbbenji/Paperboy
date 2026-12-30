@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from paperboy.config import load_config
 from paperboy.llm import resolve_provider
@@ -16,6 +18,17 @@ def run_doctor(config_path: Path = Path("config.yaml"), data_dir: Path = Path("d
     print("Paperboy Self-Check")
     print("=" * 40)
 
+    raw_rss_feeds = os.environ.get("RSS_FEEDS_JSON", "").strip()
+    if raw_rss_feeds:
+        try:
+            parsed = json.loads(raw_rss_feeds)
+            if not isinstance(parsed, list):
+                print("[FAIL] RSS_FEEDS_JSON must be a JSON array of feed objects")
+                return 1
+        except json.JSONDecodeError as exc:
+            print(f"[FAIL] RSS_FEEDS_JSON is invalid JSON: {exc}")
+            return 1
+
     try:
         cfg = load_config(config_path)
         print(f"[OK]   Config loaded ({config_path}) — timezone={cfg.timezone}, view={cfg.digest.view}")
@@ -24,13 +37,33 @@ def run_doctor(config_path: Path = Path("config.yaml"), data_dir: Path = Path("d
         return 1
 
     try:
+        ZoneInfo(cfg.timezone)
+    except (ZoneInfoNotFoundError, ValueError) as exc:
+        print(f"[FAIL] Invalid timezone '{cfg.timezone}': {exc}")
+        ok = False
+
+    try:
         provider, api_key = resolve_provider(cfg.llm.provider)
         key_state = "configured" if api_key else ("base_url only" if cfg.llm.base_url else "MISSING")
         level = "OK" if (api_key or cfg.llm.base_url) else "WARN"
         print(f"[{level:4s}] LLM provider={provider}, model={cfg.llm.model}, key={key_state}")
+        if provider == "github" and not os.environ.get("GITHUB_TOKEN"):
+            print("[WARN] LLM provider=github requires GITHUB_TOKEN")
     except Exception as exc:  # noqa: BLE001
         print(f"[FAIL] LLM config error: {exc}")
         ok = False
+
+    if cfg.sources.reddit.enabled:
+        has_oauth = bool(os.environ.get("REDDIT_CLIENT_ID") and os.environ.get("REDDIT_CLIENT_SECRET"))
+        has_rss = bool(os.environ.get("REDDIT_FEED_URL"))
+        if not (has_oauth or has_rss):
+            print(
+                "[WARN] Reddit source is enabled without credentials "
+                "(set REDDIT_CLIENT_ID + REDDIT_CLIENT_SECRET, or REDDIT_FEED_URL)"
+            )
+
+    if cfg.sources.x.enabled and not os.environ.get("X_BEARER_TOKEN"):
+        print("[WARN] X source is enabled without X_BEARER_TOKEN")
 
     # State integrity checks
     for label, fn in (

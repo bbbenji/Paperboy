@@ -1299,6 +1299,49 @@ _INDEX_HTML = r"""<!doctype html>
         color: var(--muted);
       }
 
+      .weather-loc-controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        width: 100%;
+      }
+
+      .weather-loc-controls input {
+        flex: 1;
+        min-width: 140px;
+        font-family: var(--font-body);
+        font-size: 12px;
+        padding: 5px 8px;
+        border-radius: 5px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      .weather-loc-controls button {
+        font-family: var(--font-body);
+        font-size: 12px;
+        font-weight: 500;
+        padding: 5px 9px;
+        border-radius: 5px;
+        border: 1px solid var(--border);
+        background: var(--surface-mid);
+        color: var(--text);
+        cursor: pointer;
+      }
+
+      .weather-loc-controls button:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+      }
+
+      .weather-loc-status {
+        width: 100%;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
       .font-toggle {
         display: inline-flex;
         padding: 2px;
@@ -1607,6 +1650,19 @@ _INDEX_HTML = r"""<!doctype html>
             <button type="button" data-fonts="google" aria-pressed="false">Google Fonts</button>
           </div>
         </div>
+        <div class="pref-section">
+          <div>
+            <div class="pref-label">Weather location</div>
+            <div class="pref-sub">Stored only in this browser. Overrides <code>WEATHER_CITY</code>.</div>
+          </div>
+          <div class="weather-loc-controls">
+            <input id="weather-city-input" type="text" placeholder="City name (e.g. Berlin)" aria-label="Weather city" />
+            <button type="button" id="weather-city-save">Save</button>
+            <button type="button" id="weather-geo-btn">Use my location</button>
+            <button type="button" id="weather-loc-clear">Clear</button>
+            <span id="weather-loc-status" class="weather-loc-status"></span>
+          </div>
+        </div>
       </div>
     </dialog>
 
@@ -1620,6 +1676,7 @@ _INDEX_HTML = r"""<!doctype html>
       const MUTES_KEY = "paperboy_mutes";
       const THEME_KEY = "paperboy_theme";
       const FONTS_KEY = "paperboy_fonts";
+      const WEATHER_LOC_KEY = "paperboy_weather_loc";
       const GOOGLE_FONTS_URL = "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Mulish:wght@700&family=Spline+Sans+Mono:wght@500&display=swap";
 
       let digests = [];
@@ -1947,10 +2004,46 @@ _INDEX_HTML = r"""<!doctype html>
       let weatherCelsius = true;
       let weatherData = null;
 
-      async function loadWeather() {
-        const city = CONFIG.weatherCity;
-        if (!city) return;
+      function setWeatherStatus(msg) {
+        const el = document.getElementById("weather-loc-status");
+        if (el) el.textContent = msg || "";
+      }
+
+      async function fetchWeatherByCoords(lat, lon, label) {
         const bar = document.getElementById("weather-bar");
+        bar.hidden = false;
+        bar.classList.add("is-loading");
+        try {
+          const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation&daily=temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=1`;
+          const resp = await fetch(url);
+          weatherData = await resp.json();
+          weatherData._city = label;
+          renderWeather();
+          return true;
+        } catch {
+          bar.classList.remove("is-loading");
+          bar.hidden = true;
+          return false;
+        }
+      }
+
+      async function loadWeather() {
+        const bar = document.getElementById("weather-bar");
+        const input = document.getElementById("weather-city-input");
+        const localLoc = loadJson(WEATHER_LOC_KEY, null);
+        if (localLoc && typeof localLoc.lat === "number" && typeof localLoc.lon === "number") {
+          setWeatherStatus(`Using browser location (${localLoc.label || "Local"}).`);
+          await fetchWeatherByCoords(localLoc.lat, localLoc.lon, localLoc.label || "Local");
+          return;
+        }
+        const city = (localLoc && localLoc.city) || CONFIG.weatherCity;
+        if (input && localLoc && localLoc.city) input.value = localLoc.city;
+        if (!city) {
+          bar.classList.remove("is-loading");
+          bar.hidden = true;
+          setWeatherStatus("No city set.");
+          return;
+        }
         bar.hidden = false;
         bar.classList.add("is-loading");
         try {
@@ -1960,13 +2053,11 @@ _INDEX_HTML = r"""<!doctype html>
           if (!loc) {
             bar.classList.remove("is-loading");
             bar.hidden = true;
+            setWeatherStatus(`City not found: ${city}`);
             return;
           }
-          const url = `https://api.open-meteo.com/v1/forecast?latitude=${loc.latitude}&longitude=${loc.longitude}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation&daily=temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=1`;
-          const resp = await fetch(url);
-          weatherData = await resp.json();
-          weatherData._city = loc.name;
-          renderWeather();
+          setWeatherStatus(localLoc && localLoc.city ? `Saved locally: ${loc.name}` : `Using default: ${loc.name}`);
+          await fetchWeatherByCoords(loc.latitude, loc.longitude, loc.name);
         } catch {
           bar.classList.remove("is-loading");
           bar.hidden = true;
@@ -1990,12 +2081,51 @@ _INDEX_HTML = r"""<!doctype html>
         document.getElementById("weather-city").textContent = weatherData._city;
         document.getElementById("weather-desc").textContent = desc;
         updateWeatherValues();
-
-        document.getElementById("weather-unit-toggle").addEventListener("click", () => {
-          weatherCelsius = !weatherCelsius;
-          updateWeatherValues();
-        });
       }
+
+      document.getElementById("weather-unit-toggle").addEventListener("click", () => {
+        if (!weatherData?.current) return;
+        weatherCelsius = !weatherCelsius;
+        updateWeatherValues();
+      });
+
+      document.getElementById("weather-city-save").addEventListener("click", () => {
+        const val = (document.getElementById("weather-city-input").value || "").trim();
+        if (!val) {
+          setWeatherStatus("Enter a city name first.");
+          return;
+        }
+        saveJson(WEATHER_LOC_KEY, { city: val });
+        loadWeather();
+      });
+
+      document.getElementById("weather-geo-btn").addEventListener("click", () => {
+        if (!navigator.geolocation) {
+          setWeatherStatus("Geolocation is not supported by this browser.");
+          return;
+        }
+        setWeatherStatus("Requesting location…");
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            const loc = {
+              lat: Number(pos.coords.latitude.toFixed(2)),
+              lon: Number(pos.coords.longitude.toFixed(2)),
+              label: "Local",
+            };
+            saveJson(WEATHER_LOC_KEY, loc);
+            document.getElementById("weather-city-input").value = "";
+            loadWeather();
+          },
+          () => setWeatherStatus("Location permission denied or unavailable."),
+          { timeout: 10000 }
+        );
+      });
+
+      document.getElementById("weather-loc-clear").addEventListener("click", () => {
+        try { localStorage.removeItem(WEATHER_LOC_KEY); } catch {}
+        document.getElementById("weather-city-input").value = "";
+        loadWeather();
+      });
 
       function updateWeatherValues() {
         const cur = weatherData.current;

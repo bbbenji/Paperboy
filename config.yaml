@@ -38,13 +38,9 @@ topics:
   - ai
   - self-hosted
   - linux
+  - security
+  - hardware
   - world-news
-  - fpv-drones
-  - rc-cars
-  - gaming
-  - jailbreak
-  - pets
-  - chery-tiggo
 
 sources:
   hacker_news:
@@ -57,9 +53,8 @@ sources:
       - "webdev"
       - "self-hosted"
       - "local llm"
-      - "fpv drone"
-      - "jailbreak"
-      - "android root"
+      - "security"
+      - "linux"
   github:
     enabled: true
     lookback_days: 1
@@ -69,9 +64,9 @@ sources:
       - "topic:webdev"
       - "topic:self-hosted"
       - "topic:open-source"
-      - "topic:fpv"
-      - "topic:betaflight"
-      - "topic:jailbreak"
+      - "topic:ai"
+      - "topic:cli"
+      - "topic:linux"
   github_starred:
     enabled: true
     username: null # defaults to repo owner
@@ -87,10 +82,8 @@ sources:
       - selfhosted
       - linux
       - opensource
-      - fpv
-      - fpvdrone
-      - staffordshirebullterrier
-      - staffy
+      - security
+      - hardware
   reddit:
     enabled: false # requires official Reddit OAuth credentials
     user_agent: "paperboy-curator/0.1 (personal GitHub Actions digest)"
@@ -99,14 +92,9 @@ sources:
       - programming
       - selfhosted
       - webdev
-      - fpv
-      - Multicopter
-      - rccars
-      - StaffordBullTerriers
-      - jailbreak
-      - XboxSeriesX
-      - PS5
-      - androidroot
+      - linux
+      - opensource
+      - netsec
   x:
     enabled: false # requires X API Bearer token (Basic tier or higher)
     per_query_limit: 20
@@ -151,9 +139,3 @@ sources:
       - name: "devto-webdev"
         url: "https://dev.to/feed/tag/webdev"
         tags: ["webdev"]
-      - name: "oscarliang-fpv"
-        url: "https://oscarliang.com/feed/"
-        tags: ["fpv-drones"]
-      - name: "devto-gamedev"
-        url: "https://dev.to/feed/tag/gamedev"
-        tags: ["gaming"]
