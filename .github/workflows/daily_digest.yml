@@ -2,9 +2,9 @@ name: Paperboy Daily Digest
 
 on:
   schedule:
-    # 06:00 CEST (summer, UTC+2) and 06:00 CET (winter, UTC+1)
-    - cron: "0 4 * * *"
-    - cron: "0 5 * * *"
+    # 06:17 CEST (summer, UTC+2) and 06:17 CET (winter, UTC+1); off :00 to avoid GitHub cron delays
+    - cron: "17 4 * * *"
+    - cron: "17 5 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -48,7 +48,7 @@ jobs:
           fi
           HOUR="$(TZ=Europe/Warsaw date +%H)"
           echo "Current Europe/Warsaw hour: $HOUR"
-          if [ "$HOUR" = "06" ]; then
+          if [ "$((10#$HOUR))" -ge 6 ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
