@@ -15,6 +15,22 @@ A personal daily curator for news, projects, and repositories. It improves from 
 
 After the first run, Paperboy publishes a live reader at `https://<you>.github.io/Paperboy/` and generates your digest every morning.
 
+### Optional: reliable scheduling with an external cron
+
+GitHub Actions `schedule` is best-effort and regularly delays runs by 1–9 hours on free runners. For a reliable daily digest at a fixed time, use an external cron service (such as [cron-job.org](https://cron-job.org)) to trigger the workflow via `workflow_dispatch`:
+
+1. Create a **fine-grained GitHub PAT** scoped to your Paperboy fork with **Actions: Read and write** permission.
+2. Set up a cron job that sends a POST request at your preferred time:
+   - **URL:** `https://api.github.com/repos/<you>/Paperboy/actions/workflows/daily_digest.yml/dispatches`
+   - **Method:** POST
+   - **Headers:**
+     - `Authorization: Bearer <your-pat>`
+     - `Accept: application/vnd.github+json`
+     - `Content-Type: application/json`
+   - **Body:** `{"ref":"master"}`
+
+The built-in GitHub cron lines in `daily_digest.yml` still serve as a fallback.
+
 ### Optional: customize your feed
 
 Configure Paperboy with repository variables (**Settings → Secrets and variables → Actions → Variables**). You do not need to edit `config.yaml`:
