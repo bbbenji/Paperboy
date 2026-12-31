@@ -1,5 +1,6 @@
 name: Paperboy Instant Feedback
 
+# Triggered immediately when the repo owner opens a paperboy-feedback issue.
 on:
   issues:
     types: [opened]
