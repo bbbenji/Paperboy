@@ -1,5 +1,825 @@
 [
   {
+    "date": "2026-12-31",
+    "items": [
+      {
+        "id": "6c1983c7",
+        "rank": 1,
+        "title": "@leitleinkultur.mastodon.social.ap.brid.gy: @clahult Ich habe jetzt in jedem Raum einen mit espresense geflasht und Home Assistant zeigt mir das richtige…",
+        "url": "https://bsky.app/profile/leitleinkultur.mastodon.social.ap.brid.gy/post/3n5x7zdfq77d2",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 95,
+        "description": "Flashing ESP32 room beacons with ESPHome and ESPPresence for room-following music automation in Home Assistant.",
+        "reason": "Top-tier ESPHome and Home Assistant hardware hacking project.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "3a884dd5",
+        "rank": 2,
+        "title": "MaxGramser/homeassistant_espscreen: Tessera 0.4.139 · firmware 0.87.0",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.139",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 94,
+        "description": "New firmware release for Tessera bringing a floating Dock and voice assistant integration to ESP32 panels.",
+        "reason": "Exceptional fit for ESPHome and Home Assistant hardware dashboards.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "935f7657",
+        "rank": 3,
+        "title": "MaxGramser/homeassistant_espscreen: Tessera 0.4.138 · firmware 0.86.0",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.138",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 94,
+        "description": "Tessera firmware update introducing full-screen media players and 3D printer wall monitoring tiles.",
+        "reason": "Directly targets Home Assistant hardware display projects.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "38449e9f",
+        "rank": 4,
+        "title": "Tessera Turns Cheap ESP32 Panels Into Drag-and-Drop Home Assistant Touch Screens Without Touching YAML",
+        "url": "https://lockergnome.com/tessera-esp32-touch-screens-home-assistant-no-yaml",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ChrisPirillo/117877522659275793",
+        "score": 94,
+        "description": "Overview of Tessera firmware allowing cheap ESP32 LCD panels to act as drag-and-drop Home Assistant touch dashboards.",
+        "reason": "Exceptional DIY hardware project for Home Assistant and ESPHome.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f5abf5ae",
+        "rank": 5,
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51120999",
+        "score": 92,
+        "description": "Ladybird browser has officially expanded support to become available for Windows.",
+        "reason": "Major open-source project progress and alternative browser tooling.",
+        "tags": [
+          "linux",
+          "webdev",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "558c0e71",
+        "rank": 6,
+        "title": "knottyapartme/gta6-pc-port-launcher",
+        "url": "https://github.com/knottyapartme/gta6-pc-port-launcher",
+        "source": "github",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Rust-powered Windows launcher, installer, and mod manager designed for unofficial GTA 6 PC ports.",
+        "reason": "Perfect alignment with GTA6 interest and advanced modding toolchains.",
+        "tags": [
+          "gta6",
+          "gaming",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5bc1662e",
+        "rank": 7,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.78.0-nightly.20261231.257.1 (nightly)",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.78.0-nightly.20261231.257.1",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 92,
+        "description": "SolidCraft is an open-source parametric 3D CAD engine written in Rust with MCP AI agent integration.",
+        "reason": "High-quality engineering tool and open-source release.",
+        "tags": [
+          "hardware",
+          "ai-local",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0459f001",
+        "rank": 8,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.78.0",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.78.0",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Release version of SolidCraft, the Rust-based parametric 3D CAD tool with AI modeler support.",
+        "reason": "Top-tier open-source engineering software release.",
+        "tags": [
+          "hardware",
+          "ai-local",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "bb4abc6a",
+        "rank": 9,
+        "title": "skitzellez/xbox-game-vault: Game Vault 0.16.1.4365",
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4365",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Game Vault release enabling console dev mode emulation and game management on Xbox Series X|S.",
+        "reason": "Direct hit for console dev mode, emulation, and hardware modding interests.",
+        "tags": [
+          "gaming",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "9759e24a",
+        "rank": 10,
+        "title": "Home Assistant's Free Installer App Boots Mini PCs, Pis, and Proxmox VMs Without a Screwdriver or 20-Minute Wait",
+        "url": "https://lockergnome.com/home-assistant-free-installer-app-no-screwdriver-wait",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ChrisPirillo/117879679121464295",
+        "score": 92,
+        "description": "The Open Home Foundation's Apache 2.0 tool packages the Home Assistant OS upfront for instant bare-metal booting.",
+        "reason": "Major official release for Home Assistant deployment.",
+        "tags": [
+          "home-assistant",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "bed86cfb",
+        "rank": 11,
+        "title": "Want a peek at what's coming to Home Assistant? 👀 The 2027.1 beta release notes are out, you'll find them in t…",
+        "url": "https://fosstodon.org/@frenck/117877281681753533",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Release announcement for the Home Assistant 2027.1 beta testing phase.",
+        "reason": "Essential early update details for Home Assistant users.",
+        "tags": [
+          "home-assistant"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "231faa3d",
+        "rank": 12,
+        "title": "@gumbercules420.bsky.social: It gets really good if you run a local LLM on a graphics card and pass that llama.cpp/Ollama pipe to home assi…",
+        "url": "https://bsky.app/profile/gumbercules420.bsky.social/post/3n5vp4resns2m",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Running a local LLM on a dedicated graphics card via Ollama/llama.cpp to power Home Assistant voice commands privately.",
+        "reason": "Must-read practical Home Assistant and local AI setup.",
+        "tags": [
+          "home-assistant",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1be9a538",
+        "rank": 13,
+        "title": "@tokono.ma: Took some time to put together this always-on LLM sandbox on my local hardware.\n\nLinux container on my Synolog…",
+        "url": "https://superlogical.com/rex",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/tokono.ma/post/3n5vg2q3wdk2d",
+        "score": 92,
+        "description": "Setting up an always-on local LLM sandbox inside a Linux container on a Synology NAS using Docker.",
+        "reason": "Fantastic self-hosted and local AI engineering project.",
+        "tags": [
+          "self-hosted",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "492e18f8",
+        "rank": 14,
+        "title": "How to Turn MQTT Device Events into Useful Home Assistant Automations",
+        "url": "https://dev.to/deviceshelf/how-to-turn-mqtt-device-events-into-useful-home-assistant-automations-1kc6",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Practical guide on turning MQTT device events into robust Home Assistant automations.",
+        "reason": "Directly matches Home Assistant and smart home core interests.",
+        "tags": [
+          "home-assistant",
+          "mqtt",
+          "automation"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "6e89c6ab",
+        "rank": 15,
+        "title": "Mac Mini M4 Pro (48GB Unified) vs RTX 4090 for Local LLMs: VRAM, Speed & $/GB Value (2026)",
+        "url": "https://dev.to/donnbl/mac-mini-m4-pro-48gb-unified-vs-rtx-4090-for-local-llms-vram-speed-gb-value-2026-2pc5",
+        "source": "rss:devto-llm",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Hardware benchmark comparing Mac Mini M4 Pro (48GB) and RTX 4090 for local LLMs.",
+        "reason": "Directly hits local AI hardware and VRAM performance optimization.",
+        "tags": [
+          "ai-local",
+          "hardware",
+          "apple"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5ec002d4",
+        "rank": 16,
+        "title": "Wyoming: P2P voice assistant protocol for Home Assistant",
+        "url": "https://github.com/OHF-Voice/wyoming",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51124014",
+        "score": 90,
+        "description": "Wyoming P2P voice assistant protocol built for local Home Assistant integrations.",
+        "reason": "Directly matches Home Assistant and local voice automation core interests.",
+        "tags": [
+          "home-assistant",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f607bb39",
+        "rank": 17,
+        "title": "linkable-hub/linkable-hub",
+        "url": "https://github.com/linkable-hub/linkable-hub",
+        "source": "github",
+        "discussion_url": null,
+        "score": 90,
+        "description": "ESP32 firmware bridge enabling local Home Assistant Wi-Fi control for Bluetooth-only BRMesh lamps.",
+        "reason": "Excellent ESPHome and Home Assistant hardware modding project.",
+        "tags": [
+          "esphome",
+          "home-assistant",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "10bf0528",
+        "rank": 18,
+        "title": "OGShotz/leonida-space-flight",
+        "url": "https://github.com/OGShotz/leonida-space-flight",
+        "source": "github",
+        "discussion_url": null,
+        "score": 90,
+        "description": "An open Luau script mod enabling space flight and ISS exploration within GTA VI story mode.",
+        "reason": "Exceptional gameplay modding project for GTA6.",
+        "tags": [
+          "gta6",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ec77b526",
+        "rank": 19,
+        "title": "isaac-btw/AmericasLauncher: Americas Launcher v3.7.1",
+        "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v3.7.1",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Americas Launcher update targeting correct game directories for VISE mod and native plugin detection.",
+        "reason": "Essential modding utility update for GTA6 PC ports.",
+        "tags": [
+          "gta6",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7574ee2e",
+        "rank": 20,
+        "title": "@rick.bsky.social: Ik maak een Matrix scherm voor albumart op basis van een ESP32 met home assistant.",
+        "url": "https://bsky.app/profile/rick.bsky.social/post/3n5xbbsrf2s22",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Building a custom album art matrix display using an ESP32 microcontroller integrated with Home Assistant.",
+        "reason": "Excellent ESP32 hardware and Home Assistant DIY project.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "08ee10a9",
+        "rank": 21,
+        "title": "Yet another one: Intel's telemetry app caught writing 11.5GB to a laptop's SSD in one day - It also keeps a record of every program you open",
+        "url": "https://lemmy.world/post/56420913",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Intel telemetry app caught writing 11.5GB of logs to a laptop SSD in a single day and tracking opened programs.",
+        "reason": "Massive community engagement on heavy-handed telemetry and privacy violation.",
+        "tags": [
+          "hardware",
+          "linux",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a7db1708",
+        "rank": 22,
+        "title": "@hawolex.bsky.social: Got an old iPod in a drawer? It has a job again.\n\nMusic Dash is a self-hosted home for your own music: play it…",
+        "url": "https://musicdash.app",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/hawolex.bsky.social/post/3n5wowykx522r",
+        "score": 90,
+        "description": "Music Dash is a self-hosted music server that lets you stream locally and sync directly to classic iPods from the web.",
+        "reason": "Brilliant hardware hacking and self-hosted project.",
+        "tags": [
+          "self-hosted",
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "26dbd1c6",
+        "rank": 23,
+        "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+        "url": "https://github.com/sunmodza/picgrep",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51129845",
+        "score": 88,
+        "description": "Picgrep is a command-line tool providing ripgrep-like search capabilities for images using OCR and CLIP.",
+        "reason": "Practical open-source engineering tool combining CLI and AI local models.",
+        "tags": [
+          "linux",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7d323702",
+        "rank": 24,
+        "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+        "url": "https://realdetector.ai/agents",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51128500",
+        "score": 88,
+        "description": "Realdetector MCP provides reality checks and injection firewalls for autonomous AI agents.",
+        "reason": "Cutting-edge local AI tooling and model security gateway.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a4befe07",
+        "rank": 25,
+        "title": "Two wires, 27 volts, no manual: reverse engineering the BTicino MyHOME bus [video]",
+        "url": "https://media.ccc.de/v/40c3-2899-two-wires-27-volts-no-manual-reverse-engineering-the-bticino-myhome-bus",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51126132",
+        "score": 88,
+        "description": "Reverse engineering session breaking down the proprietary protocol of the BTicino MyHOME automation bus.",
+        "reason": "Fantastic hardware hacking and home automation protocol reversal.",
+        "tags": [
+          "hardware",
+          "home-assistant"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "99ced003",
+        "rank": 26,
+        "title": "adkulik/ha-waste-collection-cards",
+        "url": "https://github.com/adkulik/ha-waste-collection-cards",
+        "source": "github",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Collection of Home Assistant dashboard cards specifically tailored for tracking waste collection schedules.",
+        "reason": "Practical HACS addition for Home Assistant setups.",
+        "tags": [
+          "home-assistant",
+          "dashboard"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2e2bbccf",
+        "rank": 27,
+        "title": "ziggra4-ops/gta6-vise-vice-mobile",
+        "url": "https://github.com/ziggra4-ops/gta6-vise-vice-mobile",
+        "source": "github",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Custom UI and smartphone store simulation mod for GTA VI featuring multiple real-world phone interfaces.",
+        "reason": "Creative in-game modding project for GTA6.",
+        "tags": [
+          "gta6",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b4914956",
+        "rank": 28,
+        "title": "nxn94/AutoMorpheBuilder: youtube v21.40.166-v2.9.0-dev.7",
+        "url": "https://github.com/nxn94/AutoMorpheBuilder/releases/tag/youtube-v21.40.166-v2.9.0-dev.7",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 88,
+        "description": "AutoMorpheBuilder release automating YouTube client patching and custom APK builds.",
+        "reason": "Android patching and custom tooling release.",
+        "tags": [
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7246a53e",
+        "rank": 29,
+        "title": "Reolink OMVI 3i PoE Review: Hands-On With the Triple-Lens Tracking Camera",
+        "url": "https://www.allthethings.best/reolink-omvi-3i-poe-review-hands-on-with-the-triple-lens-tracking-camera",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@allthethingsbest/117877767760691435",
+        "score": 88,
+        "description": "Hands-on review of the Reolink OMVI 3i PoE triple-lens tracking camera with native Home Assistant support.",
+        "reason": "Practical hardware review for smart home security integrations.",
+        "tags": [
+          "home-assistant",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5d5aef14",
+        "rank": 30,
+        "title": "Meet Horizon, the Self-Hosted AI News Radar That Takes Editorial Orders in Plain Markdown",
+        "url": "https://lockergnome.com/horizon-self-hosted-ai-news-radar-markdown-profiles",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ChrisPirillo/117880445668949416",
+        "score": 88,
+        "description": "Horizon is a self-hosted AI news radar written in Python that ingests Markdown instructions and dispatches digests.",
+        "reason": "Exceptional self-hosted AI and automation tool.",
+        "tags": [
+          "self-hosted",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "eebb5ce5",
+        "rank": 31,
+        "title": "LLaDA3.0-Live-GUFF: 8.1 GB Local Full-Duplex Voice Stack",
+        "url": "https://www.orcarouter.ai/blog/llada-3-0-live-guff-quiet-release",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@little4744/117879982860250558",
+        "score": 88,
+        "description": "Release of LLaDA3.0-Live-GGUF weights providing an 8.1 GB local full-duplex voice stack.",
+        "reason": "Cutting-edge local AI voice stack model weights.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1a339a71",
+        "rank": 32,
+        "title": "@launchtavern.bsky.social: Cuddybots runs on eight local engines, including Ollama, LM Studio, llama.cpp and Strata. No account needed, a…",
+        "url": "https://cuddybots.com/",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/launchtavern.bsky.social/post/3n5xmwedtfk2m",
+        "score": 88,
+        "description": "Cuddybots is an MIT-licensed open-source chat client running on multiple local AI engines.",
+        "reason": "Open-source local AI tool.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fd682b66",
+        "rank": 33,
+        "title": "@gui.do: Umami 🇳🇱 for analytics and Glitchtip 🇩🇪 for error monitoring are both self-hosted too.\n\nAI is only used for bu…",
+        "url": "https://bsky.app/profile/gui.do/post/3n5xfjzii4k2y",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Highlighting self-hosted analytics (Umami) and error monitoring (Glitchtip) choices for privacy.",
+        "reason": "Excellent self-hosted software stack recommendations.",
+        "tags": [
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8c8d34ea",
+        "rank": 34,
+        "title": "@jonathanschndr.de: Nitro v3 went stable right before Christmas, and for Vue & Nuxt devs it's a big step forward 🚀\n\nA whole server…",
+        "url": "https://bsky.app/profile/jonathanschndr.de/post/3n5xbbdjo552v",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Nitro v3 stable release allows entire Vue and Nuxt server applications to be packaged into a single file.",
+        "reason": "Major web framework release update.",
+        "tags": [
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0275027d",
+        "rank": 35,
+        "title": "@de-nachrichten.bsky.social: Das Home Assistant Operating System ist in Version 19.0 erschienen, ein großes Update für den Unterbau. Neue b…",
+        "url": "https://stadt-bremerhaven.de/home-assistant-operating-system-19-0-ist-da",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/de-nachrichten.bsky.social/post/3n5xcykbgan2a",
+        "score": 88,
+        "description": "Home Assistant Operating System 19.0 has been released with major under-the-hood updates.",
+        "reason": "Major Home Assistant OS release announcement.",
+        "tags": [
+          "home-assistant",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d77db4bd",
+        "rank": 36,
+        "title": "@smarthomeaddict.bsky.social: New video on Smart Home Addict: How to Install Home Assistant on a UGREEN NAS (DXP4800 Plus) - Full HAOS\nhttps…",
+        "url": "https://www.youtube.com/watch?v=P9euIP3Ct5k",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/smarthomeaddict.bsky.social/post/3n5x7puuoi62l",
+        "score": 88,
+        "description": "Tutorial video demonstrating how to install Home Assistant OS on a UGREEN NAS (DXP4800 Plus).",
+        "reason": "Helpful Home Assistant NAS installation guide.",
+        "tags": [
+          "home-assistant",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "9b23336c",
+        "rank": 37,
+        "title": "Why I Built a 100% Local AI Chat Exporter for ChatGPT, Claude & Gemini (MV3, Zero Login)",
+        "url": "https://dev.to/bestpickhq/why-i-built-a-100-local-ai-chat-exporter-for-chatgpt-claude-gemini-mv3-zero-login-2nh",
+        "source": "rss:devto-webdev",
+        "discussion_url": null,
+        "score": 88,
+        "description": "A 100% local extension to export ChatGPT, Claude, and Gemini chats without formatting breakages.",
+        "reason": "Great self-contained tool solving a daily developer workflow pain.",
+        "tags": [
+          "webdev",
+          "ai-local",
+          "tools"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4e621efe",
+        "rank": 38,
+        "title": "What I learned building my first Proxmox home server as a non-sysadmin",
+        "url": "https://dev.to/awaisbilal/what-i-learned-building-my-first-proxmox-home-server-as-a-non-sysadmin-fi7",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Lessons learned from building a first Proxmox home server as a non-sysadmin.",
+        "reason": "Hands-on self-hosted hardware setup journey.",
+        "tags": [
+          "self-hosted",
+          "proxmox",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "667dc430",
+        "rank": 39,
+        "title": "Radarr and Sonarr get every search you perform sent to their hardcoded API",
+        "url": "https://lemmy.world/post/56438960",
+        "source": "rss:lemmy-selfhosted",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Discovery that Radarr and Sonarr send search queries to hardcoded APIs.",
+        "reason": "Important privacy alert for popular self-hosted media apps.",
+        "tags": [
+          "self-hosted",
+          "privacy",
+          "media"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ae987ac7",
+        "rank": 40,
+        "title": "Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485",
+        "url": "https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485",
+        "source": "rss:cnx-software",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Waveshare introduces an industrial-grade ESP32-C5 DIN rail relay featuring dual-band Wi-Fi 6 and RS485 interfaces.",
+        "reason": "Directly hits ESP32, home automation, and hardware interests.",
+        "tags": [
+          "esphome",
+          "hardware",
+          "iot"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b1444024",
+        "rank": 41,
+        "title": "Show HN: Umber, a 100x better Supabase-compatible backend written in Rust",
+        "url": "https://github.com/thisismydesign/umber",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51119421",
+        "score": 87,
+        "description": "Umber is a high-performance, Supabase-compatible backend written in Rust.",
+        "reason": "Substantial resource-efficient alternative tooling for self-hosters.",
+        "tags": [
+          "self-hosted",
+          "webdev"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2d9b0334",
+        "rank": 42,
+        "title": "Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster",
+        "url": "https://eitherway.io/posts/llm-engine-comparison",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51130729",
+        "score": 86,
+        "description": "Performance benchmark comparison of local LLM inference engines running on Apple Silicon M4 Pro.",
+        "reason": "Essential benchmarking for local AI hardware optimization.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "110d6175",
+        "rank": 43,
+        "title": "Show HN: I built a private unified video memory across my MacBook, iPhone and Pi",
+        "url": "https://news.ycombinator.com/item?id=51124486",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51124486",
+        "score": 86,
+        "description": "A private unified video memory system syncing across MacBook, iPhone, and Raspberry Pi.",
+        "reason": "Excellent self-hosted cross-device home server project.",
+        "tags": [
+          "self-hosted",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "53cb41c2",
+        "rank": 44,
+        "title": "Abdess/retrobios: Large BIOS & Firmware (>100MB)",
+        "url": "https://github.com/Abdess/retrobios/releases/tag/large-files",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 86,
+        "description": "RetroBIOS release bundling large console firmware files and game engine data packs.",
+        "reason": "Great resource for emulation and retro hardware preservation.",
+        "tags": [
+          "gaming",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1df3df4e",
+        "rank": 45,
+        "title": "Build in the open, the unglamorous part: our cloud CI bill. 💸 Every change builds a full SD card image and tes…",
+        "url": "https://mastodon.social/@huschbox/117879641674440667",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 86,
+        "description": "Technical write-up on migrating CI pipelines from expensive cloud runners to a self-hosted Intel NUC running QEMU tests.",
+        "reason": "Classic hands-on self-hosted engineering and cost-saving write-up.",
+        "tags": [
+          "self-hosted",
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "183e3f8b",
+        "rank": 46,
+        "title": "@optimcloud.bsky.social: Private LLM gateway: one OpenAI-compatible endpoint over self-hosted open weights and curated EU-hosted models…",
+        "url": "https://optimcloud.com/",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/optimcloud.bsky.social/post/3n5x7pwijeu2o",
+        "score": 86,
+        "description": "OptimCloud provides a private OpenAI-compatible LLM gateway over self-hosted open weights and EU-hosted models.",
+        "reason": "Private self-hosted AI gateway solution.",
+        "tags": [
+          "self-hosted",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "250cd950",
+        "rank": 47,
+        "title": "terminal-browser/pixel at main · zenbu-labs/terminal-browser",
+        "url": "https://ilo.im/16jd9h",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@inautilo/117880363574196970",
+        "score": 85,
+        "description": "Terminal-browser/pixel is an open-source terminal-based web browser project.",
+        "reason": "Neat open-source terminal web tooling.",
+        "tags": [
+          "webdev",
+          "linux"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "75af89bb",
+        "rank": 48,
+        "title": "@dailytechi.bsky.social: A 26 MB browser for AI agents — no Chromium inside 🌐 Blood Browser is open source with a built-in MCP server f…",
+        "url": "https://dailytechi.com/blood-browser-open-source-headless-browser-ai-agents",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/dailytechi.bsky.social/post/3n5xlnvicus2x",
+        "score": 85,
+        "description": "Blood Browser is an open-source 26MB browser for AI agents featuring a built-in MCP server.",
+        "reason": "Novel open-source browser and developer utility.",
+        "tags": [
+          "webdev",
+          "ai-local"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "9376d577",
+        "rank": 49,
+        "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds audio and visuals through controller ports at 15,700 checks per second",
+        "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A streamer uses arbitrary code execution glitches in Super Mario Bros. to stream the audio and visual data of Shakespeare's Hamlet via controller inputs.",
+        "reason": "Extreme hardware/software glitch hacking feat.",
+        "tags": [
+          "gaming",
+          "hardware",
+          "general-tech"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "0c33e5b9",
+        "rank": 50,
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51120843",
+        "score": 82,
+        "description": "A novel open-source framework adding recreational plugins and tools for autonomous AI agents.",
+        "reason": "Fascinating agentic toolchain and AI exploration.",
+        "tags": [
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "items": [
       {
