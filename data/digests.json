@@ -1,5 +1,833 @@
 [
   {
+    "date": "2027-01-01",
+    "items": [
+      {
+        "id": "8dea8568",
+        "rank": 1,
+        "title": "Home Assistant, beyond the light switch",
+        "url": "https://dr-knz.net/ha",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51133521",
+        "score": 95,
+        "description": "Hacker News deep dive into Home Assistant use cases going beyond simple light switches.",
+        "reason": "Directly matches core Home Assistant interest.",
+        "tags": [
+          "home-assistant",
+          "smart-home"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c2ed4f00",
+        "rank": 2,
+        "title": "I moved my server usage alerts from Grafana to Home Assistant This will free up resources used by Grafana, Pro…",
+        "url": "https://mastodon.social/@smarthomecircle/117884345683660228",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 92,
+        "description": "User shares migrating server usage alerts from Grafana directly into Home Assistant to save resources.",
+        "reason": "Practical Home Assistant homelab tip.",
+        "tags": [
+          "home-assistant",
+          "homelab",
+          "monitoring"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "152f950a",
+        "rank": 3,
+        "title": "Release Home Assistant OS 19.0 · home-assistant/operating-system",
+        "url": "https://github.com/home-assistant/operating-system/releases/tag/19.0",
+        "source": "mastodon",
+        "discussion_url": "https://social.stefanberger.net/@stefan/117882762430589789",
+        "score": 92,
+        "description": "Home Assistant OS 19.0 major release upgrading Docker, Linux kernel, and Buildroot base.",
+        "reason": "Major foundational Home Assistant OS release.",
+        "tags": [
+          "home-assistant",
+          "os",
+          "docker"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "cb3f1df4",
+        "rank": 4,
+        "title": "Home Assistant 2027.1 beta overview is up. New integrations now go through the Marketplace instead of core and…",
+        "url": "https://youtu.be/9uDEaB8XBdM",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.world/@smarthomejunkie/117882763865462497",
+        "score": 92,
+        "description": "Overview of Home Assistant 2027.1 beta featuring a new Marketplace, official MCP server, and MQTT network map.",
+        "reason": "Major Home Assistant version preview with MCP and architecture changes.",
+        "tags": [
+          "home-assistant",
+          "mcp",
+          "beta"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2fbedb5a",
+        "rank": 5,
+        "title": "@cruftbox.com: I built more projects in 2026 than I expected, from an ESP32 Home Assistant panel to a private daily podcast t…",
+        "url": "https://cruftbox.com/2026/12/31/what-i-built-in-2026",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/cruftbox.com/post/3n5ypkm2s3c2r",
+        "score": 92,
+        "description": "A recap of DIY home projects built in 2026, featuring an ESP32 Home Assistant panel and local tooling.",
+        "reason": "Directly matches core interest in Home Assistant and practical hardware projects.",
+        "tags": [
+          "home-assistant",
+          "esp32",
+          "diy"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4ef9e680",
+        "rank": 6,
+        "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+        "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 92,
+        "description": "An open-source firmware release enables native booting of Windows NT 4.0 Workstation on a PlayStation 2 by emulating missing MIPS instructions.",
+        "reason": "Phenomenal hardware hacking and console emulation project.",
+        "tags": [
+          "hardware",
+          "linux",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c2c6c554",
+        "rank": 7,
+        "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+        "url": "https://opengamemaster.com/",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51141341",
+        "score": 90,
+        "description": "Open Game Master is a self-hosted D&D server featuring an integrated AI Dungeon Master.",
+        "reason": "Self-hosted gaming infrastructure and AI integration.",
+        "tags": [
+          "self-hosted",
+          "gaming",
+          "ai"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "58c4fb66",
+        "rank": 8,
+        "title": "MaxGramser/homeassistant_espscreen: Tessera 0.4.140 · firmware 0.88.0",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.140",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Tessera 0.4.140 / firmware 0.88.0 release for homeassistant_espscreen fixing page dock behaviors.",
+        "reason": "Directly matches ESPHome and Home Assistant hardware display projects.",
+        "tags": [
+          "esphome",
+          "home-assistant",
+          "firmware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "27413f38",
+        "rank": 9,
+        "title": "He Braced for an SSL Battle to Free His Coway Airmega Air Purifier. It Downloaded Its Root Certificate Over Plain HTTP.",
+        "url": "https://lockergnome.com/coway-airmega-plain-http-root-certificate",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ChrisPirillo/117883776430289675",
+        "score": 90,
+        "description": "Homeowner uses a Raspberry Pi proxy to free an air purifier from cloud outages and plain HTTP root certificate issues.",
+        "reason": "Brilliant local hardware hacking and smart home rescue project.",
+        "tags": [
+          "home-assistant",
+          "hardware-hacking",
+          "smart-home"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e8b77a06",
+        "rank": 10,
+        "title": "Just cast music to my Ecobee thermostat via Home Assistant and Air Play. Now I can use it for announcements an…",
+        "url": "https://c.im/@jongranrose/117883602312282745",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Casting music and alerts to an Ecobee thermostat via Home Assistant and AirPlay using Music Assistant.",
+        "reason": "Advanced Home Assistant and smart home audio integration.",
+        "tags": [
+          "home-assistant",
+          "smart-home",
+          "audio"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1d09ff27",
+        "rank": 11,
+        "title": "Last year, I brought two LED pillars to decorate the table of @ MinistryOfChaos , and then we had a lot of iss…",
+        "url": "https://chaos.social/@MinistryOfChaos",
+        "source": "mastodon",
+        "discussion_url": "https://social.wjt.je/@wouter/117882795171675979",
+        "score": 90,
+        "description": "Replacing unstable Wi-Fi with a local Thread network for holiday LED decor and home automation.",
+        "reason": "Practical Thread network deployment for smart home hardware.",
+        "tags": [
+          "home-assistant",
+          "thread",
+          "smart-home"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c0856c63",
+        "rank": 12,
+        "title": "Home Assistant 2027.1 Is INSANE! AI Can Now Create Automations!",
+        "url": "https://youtu.be/_tPuvP74mbg",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@smarthomecircle/117882680310159137",
+        "score": 90,
+        "description": "Video walkthrough of Home Assistant 2027.1 highlighting native AI automation creation.",
+        "reason": "New Home Assistant AI capabilities overview.",
+        "tags": [
+          "home-assistant",
+          "ai",
+          "automations"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8a0e26ae",
+        "rank": 13,
+        "title": "@madwebskills.com: After 12 days of reverse engineering and development, meet TimbreX! 🎤\n\nTimbreX saves your great, old Xbox 360…",
+        "url": "https://github.com/madwebskills/timbrex",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/madwebskills.com/post/3n5zelukpj22v",
+        "score": 90,
+        "description": "TimbreX is an open-source reverse-engineered project that converts old Xbox 360 wireless Lips microphones for modern PC usage with RGB and reverb.",
+        "reason": "Exceptional hardware hacking and reverse engineering project.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "6ba11241",
+        "rank": 14,
+        "title": "@28tauri.net: like the geiger counter is a kit i built and wired to an ESP32 that just reads the clicks and then presents th…",
+        "url": "https://bsky.app/profile/28tauri.net/post/3n5z47xpc2227",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A Maker built a Geiger counter kit wired to an ESP32 sending average click readings into Home Assistant, alongside a live plane tracker.",
+        "reason": "Fantastic hands-on ESP32 and Home Assistant hardware project.",
+        "tags": [
+          "home-assistant",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "38bc266f",
+        "rank": 15,
+        "title": "@anahdfpv.bsky.social: How to tune out prop wash, and build a drone with less of it. Tip forward, fresh props, Dynamic Idle, then Dam…",
+        "url": "https://bsky.app/profile/anahdfpv.bsky.social/post/3n5xxybr7am2g",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 90,
+        "description": "An expert tuning guide detailing how to eliminate prop wash using Betaflight dynamic idle and damping settings.",
+        "reason": "High-value technical tuning guide for FPV drone enthusiasts.",
+        "tags": [
+          "fpv-drones",
+          "betaflight",
+          "tuning"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b5a59934",
+        "rank": 16,
+        "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
+        "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A roundup highlighting how AI tools are successfully being leveraged to reverse-engineer and write firmware for abandoned IoT devices.",
+        "reason": "Combines local AI with hardware hacking and reviving legacy hardware.",
+        "tags": [
+          "hardware",
+          "ai-local",
+          "esphome"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "746a938e",
+        "rank": 17,
+        "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+        "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+        "source": "rss:eurogamer",
+        "discussion_url": null,
+        "score": 90,
+        "description": "Detailed industry retrospective explaining why GTA 6 earned game of the year honors.",
+        "reason": "In-depth analysis of top-tier gaming release.",
+        "tags": [
+          "gaming",
+          "gta6"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5fe729e1",
+        "rank": 18,
+        "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+        "url": "https://lemmy.world/post/56460431",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 89,
+        "description": "Budget GTX 1650 card unlocked to full RTX 2070 core counts via salvaged silicon and a custom software tool.",
+        "reason": "Incredible hardware modding and reverse engineering feat with high community engagement.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b860a7f2",
+        "rank": 19,
+        "title": "Keeping SSH keys off my laptop",
+        "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51141224",
+        "score": 88,
+        "description": "Technical write-up and strategies for keeping SSH keys off a primary laptop.",
+        "reason": "Practical Linux and security engineering.",
+        "tags": [
+          "linux",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1e97812e",
+        "rank": 20,
+        "title": "Espix: A small Unix-like operating system for the ESP32",
+        "url": "https://github.com/RoanBrand/espix",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51128948",
+        "score": 88,
+        "description": "Espix is a small Unix-like operating system built specifically for the ESP32 microcontroller.",
+        "reason": "Embedded systems and ESP hardware hacking.",
+        "tags": [
+          "esphome",
+          "hardware",
+          "embedded"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ef8c013f",
+        "rank": 21,
+        "title": "Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM",
+        "url": "https://github.com/1timnightingale/neuroSymbolic",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51133678",
+        "score": 88,
+        "description": "Show HN for a neuro-symbolic MCP microkernel achieving 100% compliance on a local 14B model.",
+        "reason": "Cutting-edge local AI and MCP protocol integration.",
+        "tags": [
+          "ai-local",
+          "mcp"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1226eb97",
+        "rank": 22,
+        "title": "Maraco91/BloodSocket",
+        "url": "https://github.com/Maraco91/BloodSocket",
+        "source": "github",
+        "discussion_url": null,
+        "score": 88,
+        "description": "BloodSocket is a high-performance Pusher-compatible WebSocket server written in C and Blood.",
+        "reason": "High-performance systems programming and self-hosted backend.",
+        "tags": [
+          "self-hosted",
+          "websockets",
+          "c"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fb45f38a",
+        "rank": 23,
+        "title": "yDarkJS/Track-Menu",
+        "url": "https://github.com/yDarkJS/Track-Menu",
+        "source": "github",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Custom music player and immersive vehicle audio system mod for GTA VI on PS5.",
+        "reason": "Directly aligns with GTA 6 modding interest.",
+        "tags": [
+          "gta6",
+          "modding",
+          "audio"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "25eb830f",
+        "rank": 24,
+        "title": "xDaniau/Rental-Mansory",
+        "url": "https://github.com/xDaniau/Rental-Mansory",
+        "source": "github",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Mod for GTA VI single-player converting rental agencies into luxury tuning showrooms with custom cars.",
+        "reason": "GTA 6 vehicle modding and single-player custom content.",
+        "tags": [
+          "gta6",
+          "modding",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ea61e058",
+        "rank": 25,
+        "title": "badabing2005/PixelFlasher: Release v12.6.0.0",
+        "url": "https://github.com/badabing2005/PixelFlasher/releases/tag/v12.6.0.0",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 88,
+        "description": "PixelFlasher v12.6.0.0 release adding localization support, wireless ADB normalization, and build fixes.",
+        "reason": "Essential utility for Android root and flashing enthusiasts.",
+        "tags": [
+          "android",
+          "root",
+          "firmware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "cabd2480",
+        "rank": 26,
+        "title": "Release 3.10.1 · andrew-codechimp/HA-Battery-Notes",
+        "url": "https://github.com/andrew-codechimp/HA-Battery-Notes/releases/tag/3.10.1",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@huizebruin/117883292534361984",
+        "score": 88,
+        "description": "Release 3.10.1 of HA-Battery-Notes with year-in-review stats for battery tracking integration.",
+        "reason": "Popular Home Assistant community integration update.",
+        "tags": [
+          "home-assistant",
+          "integration"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "725360ec",
+        "rank": 27,
+        "title": "Release v6.2.2 · frenck/spook",
+        "url": "https://github.com/frenck/spook/releases/tag/v6.2.2",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@huizebruin/117883292455852533",
+        "score": 88,
+        "description": "Release v6.2.2 of Spook, the Home Assistant integration audit ghost.",
+        "reason": "Popular Home Assistant companion tool update.",
+        "tags": [
+          "home-assistant",
+          "integration"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "eb390ba5",
+        "rank": 28,
+        "title": "How well does your heating work before and when you come home? Easy to spot with my Temperature Range Card in…",
+        "url": "https://mastodon.social/@web_martin/117882834087648414",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Showcase of a Temperature Range Card in Home Assistant for monitoring heating performance.",
+        "reason": "Useful Home Assistant dashboard customization.",
+        "tags": [
+          "home-assistant",
+          "dashboard"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f86c3b8e",
+        "rank": 29,
+        "title": "The best value outdoor string lights? (with a little work)",
+        "url": "https://rumble.com/v7kv98g-the-best-value-outdoor-string-lights-with-a-little-work.html",
+        "source": "mastodon",
+        "discussion_url": "https://toot.wales/@HomeIsWhereTheSmartIs/117882293689695150",
+        "score": 88,
+        "description": "DIY guide and video on integrating budget outdoor string lights into WLED and Home Assistant.",
+        "reason": "Practical smart lighting DIY project.",
+        "tags": [
+          "home-assistant",
+          "wled",
+          "diy"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "af270abe",
+        "rank": 30,
+        "title": "Nothing happened yesterday, and I can prove it. The hardening pass is closed, checked piece by piece: key-only…",
+        "url": "https://mastodon.social/@SonjaOnFire/117884165554665820",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Comprehensive server hardening pass review covering key-only SSH, fail2ban, CSP headers, and dependency audits.",
+        "reason": "Essential Linux server security and administration checklist.",
+        "tags": [
+          "linux",
+          "security",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "792a4d68",
+        "rank": 31,
+        "title": "@anahdfpv.bsky.social: Turtle mode flips your drone back over after a crash. Disarm, turtle switch on, arm, push roll or pitch gently…",
+        "url": "https://bsky.app/profile/anahdfpv.bsky.social/post/3n5y6j34gmh2c",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 88,
+        "description": "A technical breakdown on how to use Betaflight turtle mode to un-flip a crashed FPV drone safely.",
+        "reason": "Practical Betaflight configuration and flying advice.",
+        "tags": [
+          "fpv-drones",
+          "betaflight"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "bbaaabbd",
+        "rank": 32,
+        "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+        "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 88,
+        "description": "A hardware porting project bringing 3D hardware acceleration and ioquake3 to NetBSD on the Wii U.",
+        "reason": "Fantastic low-level hardware hacking and console homebrew project.",
+        "tags": [
+          "hardware",
+          "linux",
+          "retro"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e0d8de49",
+        "rank": 33,
+        "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Federal agencies confirm that AI laboratory discoveries have identified vulnerabilities in legacy public-key cryptography.",
+        "reason": "High-impact cryptographic security news involving AI.",
+        "tags": [
+          "general-tech",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "02e79683",
+        "rank": 34,
+        "title": "v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2",
+        "source": "rss:ollama-releases",
+        "discussion_url": null,
+        "score": 88,
+        "description": "Ollama v0.41.0-rc2 release candidate fixes multibyte character deletion issues in the TUI selector.",
+        "reason": "Release notes for local AI tooling directly match user preference.",
+        "tags": [
+          "ai-local",
+          "release"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "38543544",
+        "rank": 35,
+        "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+        "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 86,
+        "description": "A clever hardware project building a mobile robot Christmas tree equipped with SLAM navigation to evade cats.",
+        "reason": "Hands-on robotics and automation build.",
+        "tags": [
+          "hardware",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d78c5a43",
+        "rank": 36,
+        "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
+        "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 86,
+        "description": "The open-source Nouveau Linux graphics driver reaches 60 percent performance parity with Nvidia binary drivers.",
+        "reason": "Major open-source Linux graphics milestone.",
+        "tags": [
+          "linux",
+          "hardware",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a9bb8718",
+        "rank": 37,
+        "title": "Grok 5",
+        "url": "https://spacexsi.com/news/grok-5",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51138528",
+        "score": 85,
+        "description": "Hacker News discussion on the latest Grok 5 release and capabilities.",
+        "reason": "Popular AI industry news with high engagement.",
+        "tags": [
+          "ai",
+          "news"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d82ec249",
+        "rank": 38,
+        "title": "FreeBSD Is Ready for 2038",
+        "url": "https://vivianvoss.net/blog/freebsd-2038",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51132961",
+        "score": 85,
+        "description": "Technical status update confirming FreeBSD is fully ready for the 2038 timestamp limit.",
+        "reason": "Core Linux/Unix systems engineering topic.",
+        "tags": [
+          "linux",
+          "freebsd"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "faf60818",
+        "rank": 39,
+        "title": "AI-driven Reverse engineering the VT-340 and VT-330 graphics terminals",
+        "url": "https://github.com/rbanffy/vt340-reverse-engineering",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51136761",
+        "score": 85,
+        "description": "Using AI-driven tools to reverse engineer vintage VT-340 and VT-330 graphics terminals.",
+        "reason": "Reverse engineering and retro hardware hacking.",
+        "tags": [
+          "reverse-engineering",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "22da534d",
+        "rank": 40,
+        "title": "Reverse Engineering Apple Mail",
+        "url": "https://www.rahul.ws/blog/re-apple-mail",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51129745",
+        "score": 85,
+        "description": "Technical write-up detailing the reverse engineering of Apple Mail internals.",
+        "reason": "Software reverse engineering.",
+        "tags": [
+          "reverse-engineering",
+          "macos"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "ea0cd82a",
+        "rank": 41,
+        "title": "grkpi/ir4krinner-lumix",
+        "url": "https://github.com/grkpi/ir4krinner-lumix",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Custom Home Assistant integration and card for Krinner Lumix candles via infrared emitters.",
+        "reason": "Niche Home Assistant hardware integration.",
+        "tags": [
+          "home-assistant",
+          "custom-integration"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "1b1c4bad",
+        "rank": 42,
+        "title": "hitrich/prodspan",
+        "url": "https://github.com/hitrich/prodspan",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Prodspan is a self-hosted analytics tool for tracing customer feedback and releases against product roadmaps.",
+        "reason": "Practical self-hosted webdev tool.",
+        "tags": [
+          "self-hosted",
+          "webdev",
+          "analytics"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "8fec8fa9",
+        "rank": 43,
+        "title": "cirsiron/HomeSlate",
+        "url": "https://github.com/cirsiron/HomeSlate",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "HomeSlate is an open-source self-hosted family agent and digital wall calendar dashboard running via Docker.",
+        "reason": "Great self-hosted dashboard project for homelabs.",
+        "tags": [
+          "self-hosted",
+          "docker",
+          "homelab"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2bb88df5",
+        "rank": 44,
+        "title": "ystctctc/QBreeze",
+        "url": "https://github.com/ystctctc/QBreeze",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "QBreeze is a lightweight alternative Vue-based Web UI for qBittorrent aimed at NAS users.",
+        "reason": "Useful self-hosted NAS utility.",
+        "tags": [
+          "self-hosted",
+          "docker",
+          "nas"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "3bb5c6e7",
+        "rank": 45,
+        "title": "ONYXORBIT/onyx-orbit-vps",
+        "url": "https://github.com/ONYXORBIT/onyx-orbit-vps",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Onyx Orbit is an open-source game and bot server panel running containers inside Docker.",
+        "reason": "Self-hosted server management panel.",
+        "tags": [
+          "self-hosted",
+          "docker",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e11c0d30",
+        "rank": 46,
+        "title": "Texas A&M Turns Nickel Loss into a Tool for 3D Printing Nitinol",
+        "url": "https://3dprintingindustry.com/news/texas-am-turns-nickel-loss-into-a-tool-for-3d-printing-nitinol-290779",
+        "source": "rss:3dprintingindustry",
+        "discussion_url": null,
+        "score": 84,
+        "description": "University researchers demonstrate 3D printing of graded nitinol shape-memory alloys with stepwise thermal actuation.",
+        "reason": "Advanced material science and hardware fabrication breakthrough.",
+        "tags": [
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "17610d5e",
+        "rank": 47,
+        "title": "Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Activated Muscles",
+        "url": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848",
+        "source": "rss:3dprintingindustry",
+        "discussion_url": null,
+        "score": 80,
+        "description": "Development of a soft robotic frog utilizing 3D printed light-activated artificial muscles without a motor or battery.",
+        "reason": "Innovative soft robotics and fabrication project.",
+        "tags": [
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "7009a6af",
+        "rank": 48,
+        "title": "@littlebluecouch.bsky.social: the ling-tai and jailbreak arms let me get him under the 75000 break point. (there are thresholds at, iirc, 68…",
+        "url": "https://bsky.app/profile/littlebluecouch.bsky.social/post/3n5ysuffj3k25",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 75,
+        "description": "Technical weight threshold optimization breakdown for armored core mech building.",
+        "reason": "Deep-dive mechanical optimization details appealing to gaming mechanics.",
+        "tags": [
+          "gaming",
+          "optimization"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "9b665bf5",
+        "rank": 49,
+        "title": "German Researchers Cut Concrete Use by More Than 25% With Powder Bed 3D Printing",
+        "url": "https://3dprintingindustry.com/news/german-researchers-cut-concrete-use-by-more-than-25-with-powder-bed-3d-printing-290776",
+        "source": "rss:3dprintingindustry",
+        "discussion_url": null,
+        "score": 75,
+        "description": "German researchers utilize powder bed 3D concrete printing to cut structural material usage by over 25%.",
+        "reason": "Innovative 3D printing construction technique.",
+        "tags": [
+          "hardware"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "4a918e37",
+        "rank": 50,
+        "title": "permacomputing 101 (2025)",
+        "url": "https://100r.co/site/permacomputing_101.html",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 72,
+        "description": "An overview of permacomputing concepts focused on long-lasting, low-impact hardware and software longevity.",
+        "reason": "Aligns with alternative software tooling and hardware longevity.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "items": [
       {
