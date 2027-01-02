@@ -1,5 +1,821 @@
 [
   {
+    "date": "2027-01-02",
+    "items": [
+      {
+        "id": "78fe9d29",
+        "rank": 1,
+        "title": "mb26-dev/esphome-xiaomi-lightbar-ble",
+        "url": "https://github.com/mb26-dev/esphome-xiaomi-lightbar-ble",
+        "source": "github",
+        "discussion_url": null,
+        "score": 95,
+        "description": "An ESPHome component for controlling the Xiaomi monitor light bar via ESP32-S3 BLE advertising.",
+        "reason": "Direct match for ESPHome and hardware hacking.",
+        "tags": [
+          "esphome",
+          "home-assistant"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5020c5bc",
+        "rank": 2,
+        "title": "skitzellez/xbox-game-vault: Game Vault 0.16.1.4376",
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4376",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 95,
+        "description": "Game Vault version release designed for Xbox Series X|S running in Developer Mode alongside emulators.",
+        "reason": "Directly aligns with strongly liked console dev mode interest.",
+        "tags": [
+          "jailbreak",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c3cbd76e",
+        "rank": 3,
+        "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti",
+        "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 95,
+        "description": "An enthusiast hardware mod successfully upgrades an auction-find RTX 2080 Ti to 22GB of VRAM.",
+        "reason": "Top-tier hardware modification and PCB hacking feat.",
+        "tags": [
+          "hardware",
+          "modding",
+          "gpu"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d8e2f6bd",
+        "rank": 4,
+        "title": "Build Your Own AI Security Cameras, With No Monthly Bill",
+        "url": "https://dev.to/burton_cummings/build-your-own-ai-security-cameras-with-no-monthly-bill-8ah",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 95,
+        "description": "A project guide on building a private, self-hosted AI security camera system without monthly cloud subscription fees.",
+        "reason": "Exceptional self-hosted AI project combining local cameras and automation.",
+        "tags": [
+          "self-hosted",
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "40a07dac",
+        "rank": 5,
+        "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust",
+        "url": "https://github.com/0xARYA/bet365-solver",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51152264",
+        "score": 92,
+        "description": "Reverse engineering effort targeting bet365's custom bytecode virtual machine and integrity headers in Rust.",
+        "reason": "Advanced reverse engineering and VM analysis.",
+        "tags": [
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4f44c5b2",
+        "rank": 6,
+        "title": "Moonotype Turns a 445 KiB Font Into a Lua Runtime Fueled by Trailing Spaces",
+        "url": "https://lockergnome.com/moonotype-font-runs-lua-programs-trailing-spaces",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ChrisPirillo/117890210506868838",
+        "score": 92,
+        "description": "An open-source experiment turns a 445 KiB OpenType font into an executable Lua runtime capable of running 3D mazes.",
+        "reason": "Brilliant and unconventional systems/web hacking project.",
+        "tags": [
+          "webdev",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e2b167b9",
+        "rank": 7,
+        "title": "@danox.bsky.social: Got a bunch of stuff running on Home Assistant in my house and now I can control things through a lil chat bot…",
+        "url": "https://bsky.app/profile/danox.bsky.social/post/3n63rxhodlc25",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Setting up a local chat bot named Marvin using a Qwen model in Ollama with custom scripts to control Home Assistant.",
+        "reason": "Fantastic local AI and Home Assistant integration project.",
+        "tags": [
+          "home-assistant",
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "2541ab1d",
+        "rank": 8,
+        "title": "@nicepete.bsky.social: since chamberlain/myq deemed it necessary to turn my *garage door opener* into training data simply for existi…",
+        "url": "https://bsky.app/profile/nicepete.bsky.social/post/3n63bxhhh2k2b",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 92,
+        "description": "Blocking Chamberlain MyQ in the firewall after cloud data policy changes and installing a tiny ESP32 board to control the garage via Home Assistant.",
+        "reason": "Prime example of defeating cloud lock-in with ESP32 and Home Assistant.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "7128eb06",
+        "rank": 9,
+        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://ooopsie.dev/",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51146566",
+        "score": 90,
+        "description": "An interactive out-of-order pipeline simulator and visualizer for various CPU architectures.",
+        "reason": "Exceptional hands-on hardware engineering tool.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "699c12b7",
+        "rank": 10,
+        "title": "Outperforming Rust's HashMap with 300 Lines of C",
+        "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51153896",
+        "score": 90,
+        "description": "A performance engineering article showing how 300 lines of C can outperform Rust's standard HashMap.",
+        "reason": "Core low-level systems programming and performance.",
+        "tags": [
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "adbc9769",
+        "rank": 11,
+        "title": "Reverse Engineering the ESP32 Radios",
+        "url": "https://www.reddit.com/r/ReverseEngineering/s/EXoLoCVyAi",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51151203",
+        "score": 90,
+        "description": "Technical writeup detailing the reverse engineering process of ESP32 radio peripherals.",
+        "reason": "Direct ESP32 and hardware hacking fit.",
+        "tags": [
+          "hardware",
+          "esphome"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a1016aeb",
+        "rank": 12,
+        "title": "@chrispirillo.mastodon.social.ap.brid.gy: Sean Hodgins built an open-source ESP32 Christmas ornament with stacked scintillator bars that rings a brass b…",
+        "url": "https://lockergnome.com/sean-hodgins-esp32-christmas-ornament-cosmic-ray-muon-bell",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/chrispirillo.mastodon.social.ap.brid.gy/post/3n63uspt2ujx2",
+        "score": 90,
+        "description": "Sean Hodgins builds an open-source ESP32 Christmas ornament that rings a brass bell when a cosmic-ray muon passes through.",
+        "reason": "Incredible hardware hacking and ESP32 project.",
+        "tags": [
+          "hardware",
+          "open-source",
+          "esphome"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "3225ffc0",
+        "rank": 13,
+        "title": "@nicepete.bsky.social: ratcloud.llc/products/rat...\n\nit’s literally called rage against the garage door opener and it syncs right up…",
+        "url": "https://ratcloud.llc/products/ratgdo32",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/nicepete.bsky.social/post/3n63d4lz47c2b",
+        "score": 90,
+        "description": "Using an ESP32 board ($62 ratgdo/ratcloud) to locally control a garage door opener and sync directly with Home Assistant.",
+        "reason": "Super practical ESP32 Home Assistant hardware mod.",
+        "tags": [
+          "home-assistant",
+          "esphome",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "734fbf2b",
+        "rank": 14,
+        "title": "Passively Detecting Airplanes with Weather Radar",
+        "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A practical engineering write-up detailing how to use passive radar principles to detect airplanes using ambient radio signals.",
+        "reason": "Exceptional hardware hacking and RF engineering project.",
+        "tags": [
+          "hardware",
+          "rf"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d83dfe56",
+        "rank": 15,
+        "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+        "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left",
+        "source": "rss:hackaday",
+        "discussion_url": null,
+        "score": 90,
+        "description": "An open-source, 3D-printable XYZ nanopositioner designed for nanoscale positioning precision.",
+        "reason": "Open-source hardware project combining 3D printing and precise mechanics.",
+        "tags": [
+          "hardware",
+          "3d-printing"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b8c445a5",
+        "rank": 16,
+        "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+        "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 90,
+        "description": "An open-source driver project enables running external desktop GPUs on Apple Silicon M4 hardware via USB4.",
+        "reason": "Incredible hardware hacking and open-source driver engineering.",
+        "tags": [
+          "hardware",
+          "linux",
+          "apple"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fd203824",
+        "rank": 17,
+        "title": "Host a Terraria Server Without Port Forwarding (CGNAT Fix)",
+        "url": "https://dev.to/hoangtuvungcao/host-a-terraria-server-without-port-forwarding-cgnat-fix-5a02",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A practical guide on how to host a Terraria game server behind CGNAT using a TCP tunnel without port forwarding.",
+        "reason": "Excellent self-hosting guide solving a common networking hurdle.",
+        "tags": [
+          "self-hosted",
+          "networking"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e84e216c",
+        "rank": 18,
+        "title": "7 settings your compose.yaml is missing on a home server",
+        "url": "https://dev.to/max_homelab/7-settings-your-composeyaml-is-missing-on-a-home-server-35gh",
+        "source": "rss:devto-selfhosted",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A practical sysadmin guide outlining seven essential settings often missing from home server Docker Compose files.",
+        "reason": "Directly hits core self-hosted Docker configuration interests.",
+        "tags": [
+          "self-hosted",
+          "docker",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4eca8e7c",
+        "rank": 19,
+        "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 90,
+        "description": "A developer successfully compiles and runs a sub-1MB language model on a TI-84 graphing calculator.",
+        "reason": "Brilliant embedded AI hack on constrained calculator hardware.",
+        "tags": [
+          "hardware",
+          "ai-local",
+          "embedded"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "08693665",
+        "rank": 20,
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51152038",
+        "score": 88,
+        "description": "A lightweight C implementation that detects speech without relying on AI, packed into just 18 KiB.",
+        "reason": "Low-level C engineering and minimal resource usage.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "f37e390b",
+        "rank": 21,
+        "title": "UriFuentes/gta6-expanded-weapon-icons",
+        "url": "https://github.com/UriFuentes/gta6-expanded-weapon-icons",
+        "source": "github",
+        "discussion_url": null,
+        "score": 88,
+        "description": "A Windows mod for GTA 6 showing custom weapon attachments directly on the HUD weapon wheel icons.",
+        "reason": "GTA6 modding utility.",
+        "tags": [
+          "gta6",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "35b3ec50",
+        "rank": 22,
+        "title": "@2guystek.tv: MikroMan 1.2 is out! 🎉\n\nIt's the new name for MikroTik Manager: a free, open source, self-hosted way to run yo…",
+        "url": "https://mikroman.io",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/2guystek.tv/post/3n63wipp6ok2i",
+        "score": 88,
+        "description": "MikroMan 1.2 is released as a free, open-source, self-hosted management tool for MikroTik networks with multi-site and failover support.",
+        "reason": "Great self-hosted network management software update.",
+        "tags": [
+          "self-hosted",
+          "open-source",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "e4924414",
+        "rank": 23,
+        "title": "@0daynews.com: HaloPSA Halo2Shell is now listed as exploited in CISA's KEV, with a January 3 due date. Self-hosted admins sho…",
+        "url": "https://0daynews.com/articles/2027-01-01-halopsa-halo2shell-cisa-kev-january-3-deadline",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/0daynews.com/post/3n63swxt7pg2d",
+        "score": 88,
+        "description": "HaloPSA vulnerability listed as exploited in CISA's KEV catalog, urging self-hosted admins to update immediately.",
+        "reason": "Critical security alert for self-hosted administrators.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "5a41f7d4",
+        "rank": 24,
+        "title": "@huntingjacq.bsky.social: Eight exploited flaws in six self-hosted tools, and three have no fixed release\n\nVulnCheck added eight vulnera…",
+        "url": "https://blog.jayakrishnancp.com/post/vulncheck-eight-exploited-flowise-minio-chromadb-jan1",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/huntingjacq.bsky.social/post/3n63prq5pf22u",
+        "score": 88,
+        "description": "VulnCheck adds eight exploited flaws in self-hosted tools like Flowise, MinIO, ChromaDB, and Langflow to its list.",
+        "reason": "Critical vulnerability update for self-hosted homelab apps.",
+        "tags": [
+          "self-hosted",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "4f9b09a4",
+        "rank": 25,
+        "title": "@silentmountain.dev: Your shopping list, in the order you actually walk through the store 🛒\nI built Smart Groceries for Home Assist…",
+        "url": "https://github.com/jenseo/ha-smart-groceries",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/silentmountain.dev/post/3n636yfbpnk2n",
+        "score": 88,
+        "description": "A developer builds Smart Groceries for Home Assistant, sorting shopping lists by store section and working offline.",
+        "reason": "Fantastic custom Home Assistant integration project.",
+        "tags": [
+          "home-assistant",
+          "open-source"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fbe32d07",
+        "rank": 26,
+        "title": "I wanted to understand LLM inference, so I started building an engine from scratch",
+        "url": "https://dev.to/adityavardhanjain/i-wanted-to-understand-llm-inference-so-i-started-building-an-engine-from-scratch-be2",
+        "source": "rss:devto-llm",
+        "discussion_url": null,
+        "score": 88,
+        "description": "A developer's personal write-up on building an LLM inference engine from scratch to understand internals.",
+        "reason": "Hands-on systems engineering project write-up matching core tastes.",
+        "tags": [
+          "ai-local",
+          "programming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "fa2293be",
+        "rank": 27,
+        "title": "Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot",
+        "url": "https://lemmy.world/post/56520789",
+        "source": "rss:lemmy-technology",
+        "discussion_url": null,
+        "score": 88,
+        "description": "A technical blog post detailing 'Nopilot,' a utility for disabling nonconsensual code reviews and telemetry from GitHub Copilot.",
+        "reason": "Hands-on developer tooling and privacy mitigation write-up.",
+        "tags": [
+          "webdev",
+          "linux",
+          "security"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b64b9104",
+        "rank": 28,
+        "title": "Dust Off That PS3 Disc: Calypso Turns Twisted Metal (2012) Into a Native PC Port With Online Play",
+        "url": "https://lockergnome.com/calypso-turns-ps3-twisted-metal-disc-into-native-pc-port",
+        "source": "mastodon",
+        "discussion_url": "https://mastodon.social/@ChrisPirillo/117890030419346647",
+        "score": 88,
+        "description": "An open-source tool built on ps3recomp turns Twisted Metal (2012) into a native PC port with online play.",
+        "reason": "Fantastic game preservation and native porting project.",
+        "tags": [
+          "gaming",
+          "open-source",
+          "linux"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "676a053b",
+        "rank": 29,
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148915",
+        "score": 85,
+        "description": "TRELLIS.3 is a high-engagement technical repository featured prominently on Hacker News.",
+        "reason": "Strong community interest in cutting-edge tech.",
+        "tags": [
+          "ai",
+          "general-tech"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "488cddd9",
+        "rank": 30,
+        "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+        "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148809",
+        "score": 85,
+        "description": "A technical video presentation on running Wi-Fi drivers entirely within userspace instead of the kernel.",
+        "reason": "Low-level Linux and driver architecture.",
+        "tags": [
+          "linux",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a0cac509",
+        "rank": 31,
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51156201",
+        "score": 85,
+        "description": "The cancelled StarCraft Ghost game has been largely restored by the community.",
+        "reason": "Console preservation and game modding history.",
+        "tags": [
+          "gaming",
+          "jailbreak"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "d35edeeb",
+        "rank": 32,
+        "title": "Show HN: Temperature Range Card* for Home Assistant",
+        "url": "https://github.com/mawmawmawm/temp-range-card",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51147654",
+        "score": 85,
+        "description": "A custom Temperature Range Card designed specifically for Home Assistant dashboards.",
+        "reason": "Direct Home Assistant integration tool.",
+        "tags": [
+          "home-assistant"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "af687730",
+        "rank": 33,
+        "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+        "url": "https://github.com/iamjackg/mi1gba",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148773",
+        "score": 85,
+        "description": "A project running Monkey Island 1 on a Game Boy Advance via a SCUMM interpreter.",
+        "reason": "Hardware constraints and retro gaming hacking.",
+        "tags": [
+          "gaming",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a6201793",
+        "rank": 34,
+        "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+        "url": "https://news.ycombinator.com/item?id=51153304",
+        "source": "hacker_news",
+        "discussion_url": "https://news.ycombinator.com/item?id=51153304",
+        "score": 85,
+        "description": "Investigation into Claude fraud modules utilizing prompt injection to discourage developer writeups.",
+        "reason": "Reverse engineering and AI security analysis.",
+        "tags": [
+          "ai-local",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "548099e1",
+        "rank": 35,
+        "title": "hongliangfrog/hearth",
+        "url": "https://github.com/hongliangfrog/hearth",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A privacy-first, local-first Android app and multi-agent hub functioning as a home AI butler.",
+        "reason": "Combines local AI, self-hosting, and smart home concepts.",
+        "tags": [
+          "home-assistant",
+          "ai-local",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "b2d1e9ba",
+        "rank": 36,
+        "title": "littleGabriel/honeypot-kit",
+        "url": "https://github.com/littleGabriel/honeypot-kit",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An automated Linux honeypot kit featuring a fake SSH daemon, HTTP decoys, and auto-banning capabilities.",
+        "reason": "Practical Linux security administration tool.",
+        "tags": [
+          "linux",
+          "self-hosted"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "26c61853",
+        "rank": 37,
+        "title": "StarRhinoTally15/gta6-install-pc-port",
+        "url": "https://github.com/StarRhinoTally15/gta6-install-pc-port",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A desktop utility packaged to assist with unofficial PC port files and setup for Grand Theft Auto VI.",
+        "reason": "Directly matches GTA6 interest.",
+        "tags": [
+          "gta6",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "65a2c186",
+        "rank": 38,
+        "title": "MorningBoulder/gta-6-mod-menu",
+        "url": "https://github.com/MorningBoulder/gta-6-mod-menu",
+        "source": "github",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An external mod menu and trainer for Grand Theft Auto VI story mode on PC.",
+        "reason": "GTA6 trainer and modding tool.",
+        "tags": [
+          "gta6",
+          "gaming"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "78717660",
+        "rank": 39,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.80.0",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.80.0",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 85,
+        "description": "SolidCraft is an open-source parametric 3D CAD tool written in Rust with MCP support for AI agents.",
+        "reason": "Rust engineering and AI tooling.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "aaf129a2",
+        "rank": 40,
+        "title": "tangency-labs/solidcraft: SolidCraft v0.79.0-nightly.20270101.259.1 (nightly)",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.79.0-nightly.20270101.259.1",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Nightly release of SolidCraft, an open-source parametric 3D CAD tool written in Rust.",
+        "reason": "Rust engineering project.",
+        "tags": [
+          "hardware",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a10ced4f",
+        "rank": 41,
+        "title": "j-hc/revanced-magisk-module: Release",
+        "url": "https://github.com/j-hc/revanced-magisk-module/releases/tag/20221144",
+        "source": "github_release",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Magisk module release providing automated ReVanced patching and MicroG integration for Android.",
+        "reason": "Android rooting and custom modding tool.",
+        "tags": [
+          "jailbreak",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "0d03231e",
+        "rank": 42,
+        "title": "ok, so tonight we could start the new Qwen4-35B on a small old laptop machine with intel core i5, 16 gb RAM on…",
+        "url": "https://marchine.tail8bb7a3.ts.net/@marchine/statuses/01MB9Y970E2V9JV94BC7EK73PP",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Running the new Qwen4-35B model on an old Intel i5 laptop with 16GB RAM and no VRAM using IQ3-S quantization.",
+        "reason": "Practical local LLM hardware experiment on modest specs.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "a63b1b06",
+        "rank": 43,
+        "title": "Why Black Rectangles in PDFs Still Leak Hidden Text — And How Client-Side Pixel Flattening Fixes It https:// d…",
+        "url": "https://dev.to/alzzabox/why-black-rectangles-in-pdfs-still-leak-hidden-text-and-how-client-side-pixel-flattening-fixes-it-1jnf",
+        "source": "mastodon",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An analysis of why black rectangles in PDFs still leak hidden text and how client-side pixel flattening fixes it.",
+        "reason": "Deep technical security/privacy write-up.",
+        "tags": [
+          "webdev",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "79b42c04",
+        "rank": 44,
+        "title": "@lauriewired.bsky.social: I don’t think there was a single project before this that could reasonably compress frames faster than ~300 mi…",
+        "url": "https://themaister.net/blog/2025/06/16/i-designed-my-own-ridiculously-fast-game-streaming-video-codec-pyrowave",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/lauriewired.bsky.social/post/3n63v67rfdv2z",
+        "score": 85,
+        "description": "A deep dive into an MIT open-source project capable of extreme high-speed frame compression.",
+        "reason": "Fascinating low-level engineering performance write-up.",
+        "tags": [
+          "open-source",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "85215be0",
+        "rank": 45,
+        "title": "@bijak.bsky.social: Production Engineering: Tackling bottlenecks in Self-Hosted Multi-AI Agent VPS: Traefik, Coolify & n8n Setup.…",
+        "url": "https://tinyurl.com/29go2pql",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/bijak.bsky.social/post/3n63pudugwo2d",
+        "score": 85,
+        "description": "A production engineering guide tackling bottlenecks in a self-hosted multi-AI agent setup using Traefik, Coolify, and n8n.",
+        "reason": "Comprehensive self-hosted architecture and automation guide.",
+        "tags": [
+          "self-hosted",
+          "ai-local"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "04739028",
+        "rank": 46,
+        "title": "@golangoss.bsky.social: github-actions-gateway by @actions-gateway (⭐️ 7)\n\nMulti-tenant Kubernetes operator for self-hosted GitHub Act…",
+        "url": "https://github.com/actions-gateway/github-actions-gateway",
+        "source": "bluesky",
+        "discussion_url": "https://bsky.app/profile/golangoss.bsky.social/post/3n63gfieqdb2l",
+        "score": 85,
+        "description": "github-actions-gateway is a multi-tenant Kubernetes operator for self-hosted GitHub Actions runners with scale-to-zero workers.",
+        "reason": "Advanced self-hosted CI/CD infrastructure tool.",
+        "tags": [
+          "self-hosted",
+          "linux"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "37945450",
+        "rank": 47,
+        "title": "@juniorsir.bsky.social: 47 to 221 tok/s from an eGPU on a MacBook Air is wild — that setup basically deletes the 'Macs can't do local…",
+        "url": "https://bsky.app/profile/juniorsir.bsky.social/post/3n63qexiqos2y",
+        "source": "bluesky",
+        "discussion_url": null,
+        "score": 85,
+        "description": "Achieving 47 to 221 tokens per second from an eGPU on a MacBook Air for local LLM inference.",
+        "reason": "Impressive hardware benchmark for local AI setups.",
+        "tags": [
+          "ai-local",
+          "hardware"
+        ],
+        "exploration": false
+      },
+      {
+        "id": "c1e06044",
+        "rank": 48,
+        "title": "Lisp interpreter in SQL",
+        "url": "https://explainextended.com/2025/12/31/happy-new-year-17",
+        "source": "rss:lobsters",
+        "discussion_url": null,
+        "score": 85,
+        "description": "An impressive hobbyist implementation of a Lisp interpreter written entirely in SQL.",
+        "reason": "Clever, unorthodox programming project matching hacker interests.",
+        "tags": [
+          "webdev",
+          "programming"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "98d69909",
+        "rank": 49,
+        "title": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer",
+        "url": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A custom modder project turning an air fryer into a working PC case resembling the meme KFC Console.",
+        "reason": "Clever and eccentric hardware modding project.",
+        "tags": [
+          "hardware",
+          "modding"
+        ],
+        "exploration": true
+      },
+      {
+        "id": "f721b667",
+        "rank": 50,
+        "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+        "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+        "source": "rss:tomshardware",
+        "discussion_url": null,
+        "score": 85,
+        "description": "A solid copper, fanless PC case weighing 52 pounds capable of passively cooling a mid-range gaming setup.",
+        "reason": "Extreme hardware engineering and passive cooling design.",
+        "tags": [
+          "hardware"
+        ],
+        "exploration": true
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "items": [
       {
